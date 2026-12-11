@@ -1,0 +1,6009 @@
+{
+  "attribution": {
+    "source": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "extract": "iraq-261206.osm.pbf"
+  },
+  "sources": [
+    {
+      "name": "4S Restaurant & Cafe",
+      "type": "website",
+      "url": "https://4s-restaurant-cafe.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Acibadem",
+      "type": "website",
+      "url": "https://acibadem.ar/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ademix",
+      "type": "website",
+      "url": "https://ademix.com.tr/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Adgar Reklam Agency",
+      "type": "website",
+      "url": "https://www.adgarreklam.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Albasso Real Estate",
+      "type": "website",
+      "url": "https://albasso-real-estate.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Amazon Cafe & Rest.",
+      "type": "website",
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g21273432-d21271027-Reviews-AmaZon_Cafe_Restaurant-Batifa_Duhok_Province.html",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Anas Phone",
+      "type": "website",
+      "url": "https://anasphone.carrd.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Ararat Technical Institute",
+      "type": "website",
+      "url": "https://araratpti.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Azeen Real Estate - Fastaqar",
+      "type": "website",
+      "url": "https://www.fastaqar.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "azikler company / kütahya ceramic",
+      "type": "website",
+      "url": "https://www.azikler.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Bani rest",
+      "type": "website",
+      "url": "https://www.bani.rest/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Bianco style",
+      "type": "website",
+      "url": "http://www.biancostyle.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Bite burger & pizza",
+      "type": "website",
+      "url": "https://bite--iq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "BM Softwares",
+      "type": "website",
+      "url": "https://bm-softwares.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Buna Company",
+      "type": "website",
+      "url": "https://www.bunaagency.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "CADMUS™ International School",
+      "type": "website",
+      "url": "https://cadmusduhok.sabis.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Cafe Mazi Lounge",
+      "type": "website",
+      "url": "http://www.al-aminholding.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "cantal group duhok",
+      "type": "website",
+      "url": "https://cantalgroup.com/en",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Companya Jirki",
+      "type": "website",
+      "url": "http://www.jirkico.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "D-FHONE",
+      "type": "website",
+      "url": "http://www.dlshad_ms/webs.com",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "DBC - Dara Business Complec",
+      "type": "website",
+      "url": "https://www.daracompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Dilgash Gift",
+      "type": "website",
+      "url": "https://www.dilgash.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Dilshad Palace",
+      "type": "website",
+      "url": "http://www.dilshad-palace.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Dimanzzo",
+      "type": "website",
+      "url": "https://dimanzzo.com/menu",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Diyana Office",
+      "type": "website",
+      "url": "https://maps.app.goo.gl/PcmFBDRzhYKHKCav6",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Donut World Duhok",
+      "type": "website",
+      "url": "https://www.donutworld.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Duhok Passports Directorate",
+      "type": "website",
+      "url": "http://www.krgpod.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Duhok Tower",
+      "type": "website",
+      "url": "https://www.duhok-tower.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Floranya",
+      "type": "website",
+      "url": "https://floranya.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Frank Cafe",
+      "type": "website",
+      "url": "http://frank-rest.cafe/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Friet zone",
+      "type": "website",
+      "url": "https://menu.frietzone.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "‏galye avrike restaurant & cafe",
+      "type": "website",
+      "url": "https://menu.mubatech.com/avrike",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "gozar caffe",
+      "type": "website",
+      "url": "http://boyka.kordish/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "GRNJIN Dental Center",
+      "type": "website",
+      "url": "https://grnjincenter.com/ar",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "GWM - NAI Duhok",
+      "type": "website",
+      "url": "https://gwm.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Hik Vision Company",
+      "type": "website",
+      "url": "https://www.hikvision.com/en",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ICT Centre",
+      "type": "website",
+      "url": "http://ict.uoz.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "iHawarM",
+      "type": "website",
+      "url": "https://www.viber.com/iHawarM",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Ishik Girls College",
+      "type": "website",
+      "url": "http://ronakiduhok.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kale Seramik Duhok",
+      "type": "website",
+      "url": "https://www.kale.com.tr/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Karam phone",
+      "type": "website",
+      "url": "http://insta.karam.phone/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kavin Group",
+      "type": "website",
+      "url": "https://kavin-group.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "KHATON - خاتون",
+      "type": "website",
+      "url": "https://links.4mbsoft.com/khaton.iq",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Korek Telecom - کورەك تیلیکۆم - كورك تيليكوم",
+      "type": "website",
+      "url": "http://www.korektel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Lalav Group Duhok",
+      "type": "website",
+      "url": "https://lalav.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Lamassu Studio",
+      "type": "website",
+      "url": "https://www.lamassu24.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Lawyer Dr Siyamand Mzory",
+      "type": "website",
+      "url": "https://drsiyamandmzory.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "linbabycompany",
+      "type": "website",
+      "url": "https://www.linbabycompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Line Agency",
+      "type": "website",
+      "url": "https://lineagencyiq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Malta Venue",
+      "type": "website",
+      "url": "https://maltacomplex.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Minus Plus Cafe",
+      "type": "website",
+      "url": "https://sites.google.com/view/minusplus1/home",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Mix House Cafe & Rest",
+      "type": "website",
+      "url": "https://mix-house-cafe.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Mo five",
+      "type": "website",
+      "url": "https://www.mofive.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Monaco Restaurant",
+      "type": "website",
+      "url": "https://60d8cd33.monacorest.pages.dev/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Nmlie Rest.",
+      "type": "website",
+      "url": "http://www.nmlie.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Nohdralive",
+      "type": "website",
+      "url": "https://www.nohdralive.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "NOVA Studio",
+      "type": "website",
+      "url": "https://www.novastudio.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "NRT Duhok",
+      "type": "website",
+      "url": "https://www.nrttv.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Opera House restaurant & cafe",
+      "type": "website",
+      "url": "https://operah0use.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Opera Restaurant & Cafe",
+      "type": "website",
+      "url": "https://oddmenu.com/ku/p/opera-restaurant-cafe",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Pargaha Lawand",
+      "type": "website",
+      "url": "http://www.instagrm.com/pargaha_lwand",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Parwar Luxury Cars",
+      "type": "website",
+      "url": "https://www.parwarluxurycars.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "perla Pizza & Roll",
+      "type": "website",
+      "url": "https://perlapizza.lovable.app/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Peshangaha Ahmad",
+      "type": "website",
+      "url": "https://snapchat.com/t/UAk1pLXW",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Pizza For You",
+      "type": "website",
+      "url": "https://www.snapchat.com/add/pizzaforyou24",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "procida company",
+      "type": "website",
+      "url": "https://procidacompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Rawanduz Private Institute - Zakho",
+      "type": "website",
+      "url": "https://rwandz.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Register Office",
+      "type": "website",
+      "url": "https://duhokcihan.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "RF LIVE CAFE",
+      "type": "website",
+      "url": "https://rff-livecafe.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Rixos World Hotel",
+      "type": "website",
+      "url": "https://www.rixos.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "RT Bank",
+      "type": "website",
+      "url": "https://www.rtb.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Rudaw Phone - رووداو فون",
+      "type": "website",
+      "url": "http://www.rudawbazar.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Rupak Group - Duhok",
+      "type": "website",
+      "url": "http://@rupak.group/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Rupak Group Zakho",
+      "type": "website",
+      "url": "https://rupak.group/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Semel Directorate of Education",
+      "type": "website",
+      "url": "https://www.findglocal.com/IQ/Dohuk/341506722588806/Parwarda-semel",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Semel General Hospital",
+      "type": "website",
+      "url": "http://www.semel-hospital.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "SHAHEEN TRAVEL AGENCY , BRANCH 1",
+      "type": "website",
+      "url": "https://shaheentravelagnecy.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Shekh group company",
+      "type": "website",
+      "url": "http://shekhgroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sipan Sweets",
+      "type": "website",
+      "url": "https://sipansweets.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sizar company",
+      "type": "website",
+      "url": "https://www.sizar.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Skekhan Phone",
+      "type": "website",
+      "url": "https://sltanzaxo.wixsite.com/website",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "SMART Oil",
+      "type": "website",
+      "url": "https://www.smart-oil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "SMT 1 Super Market",
+      "type": "website",
+      "url": "https://smtmarketiq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sulav Electric Company",
+      "type": "website",
+      "url": "https://www.electric.sulavco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "super decor company شركة سوبر ديكور",
+      "type": "website",
+      "url": "https://sd-superdecor.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Taj movie",
+      "type": "website",
+      "url": "https://www.bleard.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "TarinNet OFFICE",
+      "type": "website",
+      "url": "https://tarinnet.info/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Tav Travel",
+      "type": "website",
+      "url": "https://www.tavtravel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "The Address Company",
+      "type": "website",
+      "url": "https://www.theaddresshomee.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "The American International School - Duhok",
+      "type": "website",
+      "url": "https://ais.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "The Lutheran World Federation (LWF)",
+      "type": "website",
+      "url": "https://www.lutheranworld.org/what-we-do/humanitarian-and-development-work/where-we-work/iraq",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Tishk Private Insitute",
+      "type": "website",
+      "url": "https://www.tishk.edu.krd/en",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Viking Restaurant",
+      "type": "website",
+      "url": "https://vikingsrestaurant.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Viya institute",
+      "type": "website",
+      "url": "http://www.viya-group.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Voss Restaurant & Cafe",
+      "type": "website",
+      "url": "https://www.vossrest.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Waar Office;Doctor Saleem Andraws",
+      "type": "website",
+      "url": "https://linktr.ee/saleem.andraws",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Werar Tech",
+      "type": "website",
+      "url": "https://www.werartech.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "XARNGEHA GARA",
+      "type": "website",
+      "url": "https://snapchat.com/t/ZMGO5Jm5",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "YBS",
+      "type": "website",
+      "url": "https://www.ybservice.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Zakho visa فيزا زاخو",
+      "type": "website",
+      "url": "https://www.gatewayglobe.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ZANA COSMETIC",
+      "type": "website",
+      "url": "https://snapchat.com/t/AqoBDs3W",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "zeri land real estate",
+      "type": "website",
+      "url": "https://zeriland.blogspot.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Zozk Group",
+      "type": "website",
+      "url": "https://zozkgroup.bio.link/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "احمد حسن",
+      "type": "website",
+      "url": "https://fb.com/1ehmed",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "أدوات رياضية",
+      "type": "website",
+      "url": "http://www.nihad98.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "آسياسيل",
+      "type": "website",
+      "url": "https://www.asiacell.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "المصرف الأهلي العراقي",
+      "type": "website",
+      "url": "https://www.nbi.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "باروف",
+      "type": "website",
+      "url": "https://www.barovco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بيتزا اڤرو",
+      "type": "website",
+      "url": "https://pizzaavro.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بيشانكه ها دهوك بو ئه لكترونياتا",
+      "type": "website",
+      "url": "https://www.zewacompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "تاج فون",
+      "type": "website",
+      "url": "https://maps.apple.com/?_ext=EiYpdW9FU9iRQkAxuDSCgW1XRUA580Rrr%2F6SQkBBLDnZyN5YRUBQBA%3D%3D&address=zaxo+public+markets%2C+Iraq&ll=37.144071%2C42.688383&q=My+Location&t=m",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ثري فيس",
+      "type": "website",
+      "url": "https://www.3phase-co.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "جهى گهورينا رونيت ترمبيلا",
+      "type": "website",
+      "url": "https://www.google.com/maps/place/%D8%B1%D9%88%D9%86%DA%AF%D9%88%D9%87%D9%88%D8%B1%D9%8A%D9%86%D8%A7+%D8%B7%D8%B1%D9%85%D8%A8%D9%8A%D9%84%D8%A7%E2%80%AD/@37.1276009,42.6767932,17z/data=!3m1!4b1!4m6!3m5!1s0x40091fee805c9ffb:0xd0ba4a954e25ab47!8m2!3d37.1276",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "جیهان مۆتۆرز",
+      "type": "website",
+      "url": "https://cihanmotors.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "حلاق روژ",
+      "type": "website",
+      "url": "https://maps.google.com/?q=37.160740%2C42.688129",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "حلويات مير",
+      "type": "website",
+      "url": "http://meer.sweets.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "درینگەها ڤین",
+      "type": "website",
+      "url": "https://www.linktr.ee/dringaha_vin",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دەزگەها ڕوانگە",
+      "type": "website",
+      "url": "https://www.rwanga.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ريكخراوا هاريكار يا نة حكومي",
+      "type": "website",
+      "url": "https://www.harikar.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆیا ئەمریکی یا کوردستانێ",
+      "type": "website",
+      "url": "https://auk.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆیا دهۆک",
+      "type": "website",
+      "url": "https://uod.ac/?lang=ku",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆیا زاخۆ",
+      "type": "website",
+      "url": "https://web.uoz.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانكۆيا نەورۆز - دهۆک",
+      "type": "website",
+      "url": "http://web.nawroz.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ساز للخدمات المركبات",
+      "type": "website",
+      "url": "https://sasiraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ستائر ايوب",
+      "type": "website",
+      "url": "http://www.stirayoub.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ستائر ايوب",
+      "type": "website",
+      "url": "http://www.stairayoub.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سمارتك",
+      "type": "website",
+      "url": "https://smartech-company.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سندی کوزماتیك",
+      "type": "website",
+      "url": "https://www.sindicosmatic/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شاهـ فون",
+      "type": "website",
+      "url": "http://www.zakho.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة العدل",
+      "type": "website",
+      "url": "http://www.linbaby.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة أيتاش",
+      "type": "website",
+      "url": "http://www.aytashiraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة دوبلكس للعقارات",
+      "type": "website",
+      "url": "https://duplex-re.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة شاخي رش",
+      "type": "website",
+      "url": "http://www.shaxirash.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة شينال",
+      "type": "website",
+      "url": "https://shinalco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة عبدالغفار صبري عبدالله للتجارة العامة",
+      "type": "website",
+      "url": "https://www.ghaffarcompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة نفط نرويجي دي ان وو",
+      "type": "website",
+      "url": "https://www.dno.no/en/about-dno",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة هيرلين",
+      "type": "website",
+      "url": "https://www.heerlenstore.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة ويندميل",
+      "type": "website",
+      "url": "https://windmillco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "عصمت ماركيت",
+      "type": "website",
+      "url": "https://kurdfon.blogspot.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "عمارة",
+      "type": "website",
+      "url": "http://mbconstruction-ltd.com/projects-4",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "عيادة جگرخوين",
+      "type": "website",
+      "url": "http://www.zakhohealth.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فاملی مۆلا دهۆک",
+      "type": "website",
+      "url": "https://kavin-group.com/project/43",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فندق هاكار",
+      "type": "website",
+      "url": "http://www.hakarhotel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "قرطاسية دلال",
+      "type": "website",
+      "url": "https://dalal-office.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "قوتابخانه",
+      "type": "website",
+      "url": "http://www.zaxo.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "قوتابخانەی بنەڕەتیی کاژین",
+      "type": "website",
+      "url": "http://www.duhok.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "متين بازار",
+      "type": "website",
+      "url": "https://www.snapchat.com/add/metin.a33",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مجمع مرسين",
+      "type": "website",
+      "url": "https://mersin-towers.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مجموعة شركات 4ستين",
+      "type": "website",
+      "url": "https://www.4stin.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "محطّة دهوك العالميَّة العامَّة",
+      "type": "website",
+      "url": "https://kavin-group.com/project/42",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مرطبات دلگەش",
+      "type": "website",
+      "url": "https://refreshments-dilgash.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مصرف أر تي",
+      "type": "website",
+      "url": "http://www.rtbank.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مطعم زينال هوستا",
+      "type": "website",
+      "url": "https://menu.zaynalusta.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مطعم و کافي مونتانا",
+      "type": "website",
+      "url": "https://www.menu.montanarestcafe.com/home",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "معرض سوبر سبوت زاخو",
+      "type": "website",
+      "url": "https://supersput.co.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "معهد مودرن ادجيوكيشن",
+      "type": "website",
+      "url": "https://modern-inst.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "معهد وار",
+      "type": "website",
+      "url": "https://www.waarinstitute.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مكتب أحمد آكو",
+      "type": "website",
+      "url": "https://ahmedako.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مكتب المحامي علي احمد الاتروشي",
+      "type": "website",
+      "url": "https://instabio.cc/4122409USg27S",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مكتب عشتار",
+      "type": "website",
+      "url": "https://ashtarduhok.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پانزينخانا روناهي ويل",
+      "type": "website",
+      "url": "https://ronahi-company.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پەیمانگەها بەهدینان",
+      "type": "website",
+      "url": "https://bahdinan.shahid.ac/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پەیمانگەها تەکنیکی دهوك یا تایبەت",
+      "type": "website",
+      "url": "https://dhk-pti.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پەیمانگەها تەکنیکی زاخو",
+      "type": "website",
+      "url": "https://www.dpu.edu.krd/website/en/Zakho_Technical_Inistitute.html",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پەیمانگەها تەکنیکی یا زاخۆ",
+      "type": "website",
+      "url": "https://www.dpu.edu.krd/page/en/436",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پەیمانگەها راست یا تایبەت",
+      "type": "website",
+      "url": "https://rpi.rast.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كابني",
+      "type": "website",
+      "url": "https://capni-iraq.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كاركه ها شوكو هارت",
+      "type": "website",
+      "url": "http://www.chocoheart.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كوليژ و په‌يمانگه‌ها ته‌كنيكى زاخو",
+      "type": "website",
+      "url": "https://dpu.edu.krd/academic/institues/zakho-technical-institute",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كومپانيا چرانى يا بازرگانيا گشتى",
+      "type": "website",
+      "url": "http://www.chranico.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کومەلگەها ڤین یا نوژداری",
+      "type": "website",
+      "url": "http://www.vinmedlab.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کوچکا شە موی",
+      "type": "website",
+      "url": "http://www.kochkashamoy.tech/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "يكيتلر ڤه گوهاستنا كه لو به لا",
+      "type": "website",
+      "url": "https://www.yigitlernakliyat.com.tr/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Golden Store",
+      "type": "website",
+      "url": "https://snapchat.com/t/WJztbINd",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Pizza Napoli",
+      "type": "website",
+      "url": "http://napoli.ueuo.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زیوە کوسمتیک",
+      "type": "website",
+      "url": "https://bio.link/ziwacosmetic",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نەخۆشخانەی ئامێزی تایبەت",
+      "type": "website",
+      "url": "https://www.amezhospital.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ڕێستۆرانتی لۆڤان",
+      "type": "website",
+      "url": "http://lovan.ueuo.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "36.19574432716496, 44.0290791253897",
+      "type": "website",
+      "url": "http://lgkhoshnaw.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "@narinbrnj",
+      "type": "website",
+      "url": "https://fb.me/narinbrnj",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Abu Afif Sweets",
+      "type": "website",
+      "url": "https://abuafif.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Accounting Building",
+      "type": "website",
+      "url": "https://cihanuniversity.edu.iq/home-university",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Adham Home warehouse",
+      "type": "website",
+      "url": "https://www.adham-furniture.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Adham Real estate",
+      "type": "website",
+      "url": "https://www.adhamrealestate.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Adiabin Agency",
+      "type": "website",
+      "url": "https://adiabin.com/ku",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Ahmad Phone",
+      "type": "website",
+      "url": "https://tollaservices.netlify.app/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Alhmim Company Erbil",
+      "type": "website",
+      "url": "https://alhmeem.blogspot.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Ali Network",
+      "type": "website",
+      "url": "https://bio.link/alinetwork",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "AliKamal.93",
+      "type": "website",
+      "url": "https://www.snapchat.com/add/alikamal.93",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ALORA SKY COMPANY",
+      "type": "website",
+      "url": "https://alorasky.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "American Stratford University",
+      "type": "website",
+      "url": "https://stratford.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Apostrophe",
+      "type": "website",
+      "url": "https://www.apostrophe.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Aram Village",
+      "type": "website",
+      "url": "https://aram-village.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Art Dent",
+      "type": "website",
+      "url": "https://www.artdent.dental/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Asst Prof Dr Abdulkadr Alany Clinic",
+      "type": "website",
+      "url": "https://linktr.ee/dralany",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Assyrian Culture Club",
+      "type": "website",
+      "url": "http://www.assyriancc.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Automation Industrial Technology Engineering Dept. (AITE)",
+      "type": "website",
+      "url": "https://epu.edu.iq/erbil-technology-college/automation-industrial-technology-department",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Baghy shaqlawa real estate Newroz city",
+      "type": "website",
+      "url": "https://baghyshaqlawa.net/en/branches/nawroz-city-branch",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Barista",
+      "type": "website",
+      "url": "https://www.baristacoffeeshop.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Barley Rsto Cafe Erbil",
+      "type": "website",
+      "url": "https://web.mynu.app/menu/63942b7b69e31343ecbc92e8",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Barz Private School | کۆمەڵگەی بارزی ناحکومی",
+      "type": "website",
+      "url": "https://barz.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Bateel Boutique Erbil",
+      "type": "website",
+      "url": "https://bateel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Bazargay Shorsh",
+      "type": "website",
+      "url": "http://www.shorshmarket.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Berlin Sky Travel Agency",
+      "type": "website",
+      "url": "https://linktr.ee/BerlinSkyTravelAgency",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Beyzade",
+      "type": "website",
+      "url": "http://www.beyzadebaklava.com/eng",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "BigChefs Erbil",
+      "type": "website",
+      "url": "https://bigchefs.com.tr/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "BR SIMO Erbil",
+      "type": "website",
+      "url": "https://brsimo.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "British International University - Erbil",
+      "type": "website",
+      "url": "https://www.britishuniversity.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Cappuccino ankawa",
+      "type": "website",
+      "url": "https://www.cappuccinorestaurant.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "charazat ahmad malazada",
+      "type": "website",
+      "url": "https://malazada.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Chawe pasawan",
+      "type": "website",
+      "url": "http://chawepasawan.wix.com/cctv",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Chiya",
+      "type": "website",
+      "url": "https://www.korekmountainresort.com/restaurant-menu",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Cihan College School",
+      "type": "website",
+      "url": "http://www.cihancollegeschool.org/component/content/en.html",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Cihan Institute",
+      "type": "website",
+      "url": "https://cihaninstitute.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "CLUE COMPANY",
+      "type": "website",
+      "url": "https://www.cluecompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Construction and Materials Technology Engineering Dept. (CMTE)",
+      "type": "website",
+      "url": "https://epu.edu.iq/erbil-technology-college/construction-and-materials-technology-department",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Corleone",
+      "type": "website",
+      "url": "http://www.corleone-erbil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Creative Team",
+      "type": "website",
+      "url": "http://creativeteam.tech/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "DAC for General Trading Ltd.",
+      "type": "website",
+      "url": "https://www.dac-iq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Danar Company",
+      "type": "website",
+      "url": "https://danar.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "DC Steakhouse",
+      "type": "website",
+      "url": "https://www.erbilsteakhouse.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Deanship of Erbil Technology College",
+      "type": "website",
+      "url": "https://epu.edu.iq/erbil-technology-college",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Dedeman Erbil",
+      "type": "website",
+      "url": "https://www.dedeman.com/oteller/dedeman-erbil",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Department of Software Engineering",
+      "type": "website",
+      "url": "https://feng.koyauniversity.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "DIL Technology",
+      "type": "website",
+      "url": "https://www.diltechnology.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "DLBEEN HQ",
+      "type": "website",
+      "url": "https://dlbeen.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "DOOSAN GASHA COMPANY",
+      "type": "website",
+      "url": "https://gashamachinery.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Dover bo gashtw guzar",
+      "type": "website",
+      "url": "http://dover.airr/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "DOZ International | ڕێکخراوی دۆز",
+      "type": "website",
+      "url": "https://www.doz.international/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Dr Dldar Hazhar",
+      "type": "website",
+      "url": "https://www.drdldarhazhar.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "DR. ELAF Dental Clinic",
+      "type": "website",
+      "url": "https://drelaf.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Dune Café",
+      "type": "website",
+      "url": "http://dunecafehouse.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "E.W.G",
+      "type": "website",
+      "url": "https://eaglewgroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "E4T Comapny",
+      "type": "website",
+      "url": "https://www.e4tco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ElectroMall",
+      "type": "website",
+      "url": "https://electromall.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Eleven Brands",
+      "type": "website",
+      "url": "https://snapchat.com/add/eleven_brands",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Elias Market",
+      "type": "website",
+      "url": "https://www.snapchat.com/add/mhk-it",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Emergency Management Centre",
+      "type": "website",
+      "url": "https://emc-hospitals.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Erbil Technical Administrative Institute - Accounting Department",
+      "type": "website",
+      "url": "https://instabio.cc/safw0n",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Espressolab",
+      "type": "website",
+      "url": "https://espressolab.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Fly Miran",
+      "type": "website",
+      "url": "https://miranaviation.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Frotia",
+      "type": "website",
+      "url": "https://frotia.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Galiawa Group - Education",
+      "type": "website",
+      "url": "https://www.ggeiraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Gas Rayan",
+      "type": "website",
+      "url": "https://solo.to/an4s_tech",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Give Soon",
+      "type": "website",
+      "url": "https://www.givesoon.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Goethe Institute Erbil",
+      "type": "website",
+      "url": "https://www.goethe.de/ins/iq/ar/lp.html",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Golden Cars Co.",
+      "type": "website",
+      "url": "https://goldencars-iq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Golden Shop Mobile",
+      "type": "website",
+      "url": "http://www.goldenshopme.tk/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "GOLDEN SKY LINKS",
+      "type": "website",
+      "url": "https://www.gsltelecom.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Golden Taj",
+      "type": "website",
+      "url": "https://golden-taj.site.je/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "gorenjo",
+      "type": "website",
+      "url": "http://nesprsso.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Guest House",
+      "type": "website",
+      "url": "https://www.ftm.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "gus shorsh 1",
+      "type": "website",
+      "url": "http://www.shorshfood.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Guvenc Restaurant",
+      "type": "website",
+      "url": "https://guvenc-restaurant.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Haci Kerim Restaurant",
+      "type": "website",
+      "url": "https://www.hkr.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "haji hussein real estate",
+      "type": "website",
+      "url": "https://www.hajihussin.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Haji hussin Real Estate",
+      "type": "website",
+      "url": "https://hajihussein.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Hama Haji Karim",
+      "type": "website",
+      "url": "https://linkfly.to/hamaaa",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Hardee's",
+      "type": "website",
+      "url": "https://www.hardees.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Hawler Medical University/ Medicine College",
+      "type": "website",
+      "url": "https://hmu.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Health Link Pharmacy",
+      "type": "website",
+      "url": "http://hlinkpharmacy.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Hemn group Companies",
+      "type": "website",
+      "url": "https://www.hemngroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ICE LAND 3 Restaurant & Cafe",
+      "type": "website",
+      "url": "https://icelandrestaurant.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "iCenter",
+      "type": "website",
+      "url": "http://www.nciraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Infinity Green Power - Solar",
+      "type": "website",
+      "url": "http://alhadbaa.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Information and Communication Technology Engineering Dept. (ICTE)",
+      "type": "website",
+      "url": "https://epu.edu.iq/erbil-technology-college/information-and-communication-technology",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "International University of Erbil",
+      "type": "website",
+      "url": "https://ue.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "iQ Cars",
+      "type": "website",
+      "url": "https://www.iqcars.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Iraq",
+      "type": "website",
+      "url": "https://www.snapchat.com/add/ahmad_muhsin",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Isa Cosmetics",
+      "type": "website",
+      "url": "https://www.isa-cosmetics.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Jan Club",
+      "type": "website",
+      "url": "https://cangrillerbil.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Julie Moda",
+      "type": "website",
+      "url": "https://www.juliemoda.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "kanichnar supermarket & fast food",
+      "type": "website",
+      "url": "https://t.snapchat.com/71UJtv5m;https://t.snapchat.com/szTm7Zch",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kany institute for Computer Science ",
+      "type": "website",
+      "url": "https://www.kanypci.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "KGE (Kurdish German European Business Alliances)",
+      "type": "website",
+      "url": "http://kge-businessalliances.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Khasm Time",
+      "type": "website",
+      "url": "https://khasm-time.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kosan Holding",
+      "type": "website",
+      "url": "https://www.kosanh.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kovan's Store",
+      "type": "website",
+      "url": "https://www.snapchat.com/add/kovankurdi88?locale=en-IQ&share_id=9cU5_7jw6so",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Koya University Central Library",
+      "type": "website",
+      "url": "http://library.koyauniversity.org:8080/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "KRD Trading Company",
+      "type": "website",
+      "url": "http://www.krd.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kunafa plus",
+      "type": "website",
+      "url": "https://kunafaplus.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kunafa Plus Two",
+      "type": "website",
+      "url": "https://tr.foursquare.com/v/kunafa-plus-2/601694a4a38d5406d3e100b9",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kurdistan Fondation",
+      "type": "website",
+      "url": "https://kurdistanfoundation.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "LaJour Beauty Studio",
+      "type": "website",
+      "url": "https://lajour-irq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Lana Classy",
+      "type": "website",
+      "url": "http://www.lanaclassy.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Link Company",
+      "type": "website",
+      "url": "https://www.linkdata.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Lizzano Caffe & Rest",
+      "type": "website",
+      "url": "https://tr.foursquare.com/v/lizzano-caffe--rest/603120386e210231d0716377",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Lokman Hekim Erbil Diagnostic and Imaging Center",
+      "type": "website",
+      "url": "https://lokmanhekim.com.tr/hastane/erbil-tani-ve-goruntuleme-merkezi",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "M Center VIP",
+      "type": "website",
+      "url": "http://www.mcentervip.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Manager Security Company",
+      "type": "website",
+      "url": "https://managersecurity.com/index.html",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Mansur Cars",
+      "type": "website",
+      "url": "https://jehanitablo.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "MAP 26 SORAN MANUCIPALITY",
+      "type": "website",
+      "url": "https://openstreetmap.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "MapCom",
+      "type": "website",
+      "url": "https://www.mapcom.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Mapline Digital Management Agency",
+      "type": "website",
+      "url": "https://maplineagency.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Maral Co",
+      "type": "website",
+      "url": "https://www.maral-company.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "market azhy",
+      "type": "website",
+      "url": "http://www.tawer.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Mars Rooftop",
+      "type": "website",
+      "url": "https://menu.mbitsolutions.net/rest/mars_roof",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "MaTin company",
+      "type": "website",
+      "url": "https://protex.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Max lighting Co",
+      "type": "website",
+      "url": "http://www.vmax.ae/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Medical Laboratory Technology Department & Physiotherapy Department",
+      "type": "website",
+      "url": "https://epu.edu.iq/erbil-technical-health-and-medical-college",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Mediterranean Shipping Company (MSC), Erbil Office",
+      "type": "website",
+      "url": "https://www.msc.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "MG Motor - GK Auto",
+      "type": "website",
+      "url": "https://www.mgiraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "momen balak",
+      "type": "website",
+      "url": "https://www.snapchat.com/add/momen_balak?locale=en-US&share_id=T0LPo4UzeXU",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Montana Cafe",
+      "type": "website",
+      "url": "https://montana.origami-iq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Moonline travel and tourism",
+      "type": "website",
+      "url": "https://www.moonlinetravel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Mr Classic",
+      "type": "website",
+      "url": "https://mrclassic.shop/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Musk Land. Limited",
+      "type": "website",
+      "url": "https://muskland.me/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Muzgin shop ( For logistic and construction , Hardware tools store )",
+      "type": "website",
+      "url": "https://www.fast.works/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Nemachin Royal Branch Of Iraq",
+      "type": "website",
+      "url": "https://royaliraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Niagara Hotel Erbil",
+      "type": "website",
+      "url": "https://niagaraerbil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Octa Carpet",
+      "type": "website",
+      "url": "https://octacarpet.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Ordery Group",
+      "type": "website",
+      "url": "https://www.orderyy.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Ovanya",
+      "type": "website",
+      "url": "https://ovanya.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Panorama View",
+      "type": "website",
+      "url": "https://panoramaview.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Passawan Company For Security",
+      "type": "website",
+      "url": "http://www.passawan.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Pavan Laundry",
+      "type": "website",
+      "url": "https://linktr.ee/pavanlaundry",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Petroleum Technology Dept. (PT) & Mechanics and Energy Dept. (ME)",
+      "type": "website",
+      "url": "https://epu.edu.iq/erbil-technology-college/petroleum-technology-department",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Pirmam for information technology",
+      "type": "website",
+      "url": "https://www.pirmam.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Pirmam Group - Internet Service Provider",
+      "type": "website",
+      "url": "https://pirmamgroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Pizza & Lahm Bel Ajin Sharakam",
+      "type": "website",
+      "url": "https://www.snapchat.com/add/pizza_Sharakam",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Prosthetic and Orthotics Department",
+      "type": "website",
+      "url": "https://epu.edu.iq/erbil-technical-health-and-medical-college/prosthetic-and-orthotics-department",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Quaint Hotel",
+      "type": "website",
+      "url": "http://www.quaint-hotel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "R.M.G Laboratory",
+      "type": "website",
+      "url": "https://rmgiraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Radisson",
+      "type": "website",
+      "url": "http://radissonhotels.com/erbil",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "RASH posh IT",
+      "type": "website",
+      "url": "http://kawansherwani.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "RAZWAN BARBER",
+      "type": "website",
+      "url": "https://instabio.cc/RAZWANIT",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Resimo Iraq",
+      "type": "website",
+      "url": "https://resimo.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "retexture workshop",
+      "type": "website",
+      "url": "https://retextureworkshop.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "RIGT",
+      "type": "website",
+      "url": "https://www.rigt.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Road and Surveying Dept.",
+      "type": "website",
+      "url": "https://epu.edu.iq/erbil-technology-college/survey-department",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Road Construction Department (RC)",
+      "type": "website",
+      "url": "https://epu.edu.iq/erbil-technology-college/road-construction-department",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Roma Pizza",
+      "type": "website",
+      "url": "https://poplme.co/hash/DQc18LFc/1/s",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Romance",
+      "type": "website",
+      "url": "https://discordapp.com/channels/@me/882681379995934732/884025002201063455",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Ruya Al Sihiya Co.",
+      "type": "website",
+      "url": "https://www.ruyaalsihiya.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sadaf Group",
+      "type": "website",
+      "url": "https://sadaf-group.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Salahaddin University - Research Center",
+      "type": "website",
+      "url": "https://su.edu.krd/research-center/about-research-center",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sardar Group",
+      "type": "website",
+      "url": "https://www.sardargroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "savino hawler",
+      "type": "website",
+      "url": "http://www.savino-pharma.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Scientific Research، Language and Pedagogy Center",
+      "type": "website",
+      "url": "https://epu.edu.iq/directorate-general-of-scientific-research-center",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Seven Chefs",
+      "type": "website",
+      "url": "https://share.google/F7krC6bavq7IzO6qk",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sewar Gourmet",
+      "type": "website",
+      "url": "https://www.sewargourmet.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Shahla School for Girls",
+      "type": "website",
+      "url": "https://mustafaballak.tk/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sharez company Warehouse",
+      "type": "website",
+      "url": "https://sharezmedicine.com/w_pp",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "shopping enjoy",
+      "type": "website",
+      "url": "https://www.shoppingenjoy.online/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sidra Coffee",
+      "type": "website",
+      "url": "https://sidracoffee.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sky Cosmos Restaurant",
+      "type": "website",
+      "url": "https://skycosmosrestaurant.biew.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Smart Scientific Systems (ERPNEXT) Nano Solutions",
+      "type": "website",
+      "url": "http://www.sss-me.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "So Delicious Restaurant 2",
+      "type": "website",
+      "url": "https://www.so-delicious.in/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Spacecraft",
+      "type": "website",
+      "url": "https://spacecraftiq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Studio David",
+      "type": "website",
+      "url": "https://studiodavid.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sultan Tech Company",
+      "type": "website",
+      "url": "https://www.sultan-tech.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sup cod3",
+      "type": "website",
+      "url": "https://www.supcod3.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Swedish Rehab Center - Pink Line",
+      "type": "website",
+      "url": "https://swerehcen.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "teammart",
+      "type": "website",
+      "url": "https://team-mart.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Tnet Fiber company",
+      "type": "website",
+      "url": "https://tnetfiber.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "TOLA LINES",
+      "type": "website",
+      "url": "https://www.tolalines.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Torino Pizza - Erbil",
+      "type": "website",
+      "url": "https://torino-pizza.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "TSC Company | Head Office",
+      "type": "website",
+      "url": "https://tsc-iq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Turkish Airlines",
+      "type": "website",
+      "url": "https://www.turkishairlines.com/en-int",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "UKH - School of Medicine Campus",
+      "type": "website",
+      "url": "https://www.ukh.edu.krd/schools/school-of-medicine",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "UKH - School of medicine campus",
+      "type": "website",
+      "url": "https://www.ukh.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Union Bank of Iraq",
+      "type": "website",
+      "url": "https://unionbank.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "United Refinery",
+      "type": "website",
+      "url": "https://unitedrefinery.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Universal Technical and Vocational Institute",
+      "type": "website",
+      "url": "https://www.utvet.edu.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "USA Bazaar",
+      "type": "website",
+      "url": "https://www.usabazaar.net/home",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Vuca agency",
+      "type": "website",
+      "url": "https://vucaagency.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "wazaraty xwendny bala",
+      "type": "website",
+      "url": "http://www.mhe-krg.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "West Vet",
+      "type": "website",
+      "url": "https://west.vet/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Westeye Hospital",
+      "type": "website",
+      "url": "http://westeyehospitals.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Win International School - Erbil",
+      "type": "website",
+      "url": "https://www.win.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "WRO",
+      "type": "website",
+      "url": "http://www.wroiraq.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "yougov",
+      "type": "website",
+      "url": "https://mena.yougov.com/en",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Zain",
+      "type": "website",
+      "url": "http://www.iq.zain.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Zangschool",
+      "type": "website",
+      "url": "http://www.google.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Zerin bo gashtw guzar",
+      "type": "website",
+      "url": "http://www.zerintravel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Zooland Erbil",
+      "type": "website",
+      "url": "https://instabio.cc/3042404bz3jXu",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئاری گەیمینگ",
+      "type": "website",
+      "url": "https://arigaming.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئاڕ ئێم ئاڕ سۆفت",
+      "type": "website",
+      "url": "https://rmr-soft.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئای زۆن",
+      "type": "website",
+      "url": "https://www.izoneiraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئایتی لۆبی",
+      "type": "website",
+      "url": "https://www.itlobby.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئم ئم بازار",
+      "type": "website",
+      "url": "http://www.mainmindco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئوردنی مەرکەزی جۆز ئیچن",
+      "type": "website",
+      "url": "https://jeciraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئۆتۆ ئێراق",
+      "type": "website",
+      "url": "https://www.autoiraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئۆركا تێك",
+      "type": "website",
+      "url": "http://orcatech.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئۆرکا مید کەیر",
+      "type": "website",
+      "url": "http://orca-midecarr.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئۆسکار مێمبران",
+      "type": "website",
+      "url": "http://www.oscaroraman.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئەلموستەشاروون",
+      "type": "website",
+      "url": "http://almustasharun.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئەمیدئیست",
+      "type": "website",
+      "url": "https://www.amideast.org/iraq",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئەکادیمیای ئۆکسبریج",
+      "type": "website",
+      "url": "https://bioa-erbil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "اخصائية معالجة اسنان الاطفال",
+      "type": "website",
+      "url": "https://pediatric1dentist.blogspot.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "أدهم لايتينك",
+      "type": "website",
+      "url": "https://www.adham-group.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ارسن اغا",
+      "type": "website",
+      "url": "https://www.agalaw.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ارسيلا",
+      "type": "website",
+      "url": "https://arcellatelecom.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ارو فاستبةي",
+      "type": "website",
+      "url": "http://fastpay.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "اسماك المسكوف",
+      "type": "website",
+      "url": "https://restaurant-83784.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "الـثـقـة",
+      "type": "website",
+      "url": "http://www.althiqa.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "البيت الخليجي للعطور - العراق",
+      "type": "website",
+      "url": "https://albaitalkhaleeji.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "الدكتور آرام بختيار",
+      "type": "website",
+      "url": "https://draram.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "الدكتورة اريانا خالص",
+      "type": "website",
+      "url": "http://proximalclinics.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "الشركة ئات لایف تایم",
+      "type": "website",
+      "url": "https://www.atlifetime.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "العالمية للتكنولوجيا",
+      "type": "website",
+      "url": "http://www.globaltech-iq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "المحطة",
+      "type": "website",
+      "url": "https://the-station.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "الملكية الاردنية للطيران - مكتب اربيل",
+      "type": "website",
+      "url": "https://www.rj.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "المنار العقارية مدينة لالاف",
+      "type": "website",
+      "url": "https://manar2003.com/en",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "الموريات للسياحة و السفر",
+      "type": "website",
+      "url": "http://www.almuriat.biz/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بابان",
+      "type": "website",
+      "url": "http://flybaban.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بابیلۆن میدیا",
+      "type": "website",
+      "url": "http://www.babylongroup.info/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "باغی شەقڵاوە",
+      "type": "website",
+      "url": "https://baghyshaqlawa.net/en",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بانکی بازرگانی ئێراقی",
+      "type": "website",
+      "url": "https://tbi.com.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "برايت أرو",
+      "type": "website",
+      "url": "http://www.brightarrow.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بنزنس مەگەزین",
+      "type": "website",
+      "url": "http://www.businessmagazineiraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بنکەی تەندرووستی زانکۆ",
+      "type": "website",
+      "url": "https://www.anjamakam.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "به نزينخانه زه ڤيان",
+      "type": "website",
+      "url": "http://zavyanoil.info/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بڵاوکاریی ئێم ئێم",
+      "type": "website",
+      "url": "https://educarevision.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بيك للاتصالات",
+      "type": "website",
+      "url": "https://www.paikltd.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بەرگەر کینگ",
+      "type": "website",
+      "url": "https://www.burgerking.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بەشی ئەندازیاریی جیۆموگناتیسی",
+      "type": "website",
+      "url": "https://colleges.su.edu.krd/engineering",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "تارین",
+      "type": "website",
+      "url": "http://www.tarinrestaurant.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ترۆی بۆ بەرهەمهێنان",
+      "type": "website",
+      "url": "https://www.troyproduction.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "تۆپ تەیست",
+      "type": "website",
+      "url": "http://l.ead.me/toptaste",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "تیم مارت - هەریر",
+      "type": "website",
+      "url": "http://www.teammart.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "تیم مارت - کەسنەزان",
+      "type": "website",
+      "url": "http://wwww.team-mart.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "جاگوار و لاندڕۆڤەر",
+      "type": "website",
+      "url": "http://www.jaguarlandroveriraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "جلوبەرگی چوار وەرزە",
+      "type": "website",
+      "url": "https://seasons-4-fashion.business.site/?_target%3Fm=true",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "جوانکاری رابەر",
+      "type": "website",
+      "url": "http://fb/rabar.chewaey",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "جیهانی کامێرا",
+      "type": "website",
+      "url": "https://cameraworldco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "حلويات الخاصكي اربيل",
+      "type": "website",
+      "url": "https://www.alkhassaki.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "حلويات ركن الكيك",
+      "type": "website",
+      "url": "https://linktr.ee/CakeCorner_erbil",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "خواردنگەی ئەلەند",
+      "type": "website",
+      "url": "http://www.alanseakehouse.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "خواردنگەی ساج ڕیف",
+      "type": "website",
+      "url": "http://www.sajalreef.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "خواردنگەی لا بۆلیڤارد",
+      "type": "website",
+      "url": "https://leboulevarderbil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "خواردنگەی هیرۆر",
+      "type": "website",
+      "url": "https://www.hiror.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "خواردنگەی چیزڵ",
+      "type": "website",
+      "url": "https://www.cheezle.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "خواردنگەی ڤالهالا",
+      "type": "website",
+      "url": "https://valhallaerbil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "داهێنەر",
+      "type": "website",
+      "url": "http://www.dahinar.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دايت نيوترشن",
+      "type": "website",
+      "url": "https://www.dietnutrition.life/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دشتی سناط",
+      "type": "website",
+      "url": "https://www.dashticompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دیوانی چاودێری دارایی هەرێمی کوردستان",
+      "type": "website",
+      "url": "https://www.bsa.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ديكوراس",
+      "type": "website",
+      "url": "https://www.dekoras-company.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دەرمانخانەی دەلانی زانکۆ",
+      "type": "website",
+      "url": "https://www.dalany.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دەرمانخانەی ساندرا",
+      "type": "website",
+      "url": "http://sandrapharmacy/facebook.com",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دەریا ئێکسپرێس",
+      "type": "website",
+      "url": "https://daryaexpress.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانا ئۆتۆ سه‌نته‌ر",
+      "type": "website",
+      "url": "https://www.zanaauto.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆی بەیان",
+      "type": "website",
+      "url": "https://bnu.edu.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆی سۆران",
+      "type": "website",
+      "url": "https://www.soran.edu.iq/ku",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆی سەلاحەدین-هەولێر",
+      "type": "website",
+      "url": "https://su.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆی نۆڵج",
+      "type": "website",
+      "url": "https://www.knowledge.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆی نێودەوڵەتی تیشک",
+      "type": "website",
+      "url": "https://tiu.edu.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆی پزیشکی هەولێر - کۆلێژی زانستە تەندروستییەکان",
+      "type": "website",
+      "url": "https://hmu.edu.krd/en/colleges/college-of-health-sciences",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆی پزیشکی هەولێر- کۆلێژی دەرمانسازی",
+      "type": "website",
+      "url": "http://www.pha.hmu.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆی پۆلیتەکنیکیی هەولێر",
+      "type": "website",
+      "url": "https://epu.edu.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زعفران",
+      "type": "website",
+      "url": "https://www.goldenlivingco.com/zaafaran",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زيرينگرى تارا",
+      "type": "website",
+      "url": "http://tara.gold_jewellery/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زين اوتو",
+      "type": "website",
+      "url": "https://www.zaingroup-me.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سمارت لنك",
+      "type": "website",
+      "url": "https://www.smartlink-isp.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سوپه ر نوڤا بو كه پر",
+      "type": "website",
+      "url": "http://www.supernovaa.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سوڵتان",
+      "type": "website",
+      "url": "http://www.sultanms.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سکای کەلەکنێت",
+      "type": "website",
+      "url": "http://www.skykalaknet.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سێبیرانی نوێ",
+      "type": "website",
+      "url": "http://harkinet.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سەرۆکایەتی زانکۆی سەلاحەدین - هەولێر",
+      "type": "website",
+      "url": "https://su.edu.krd/ku",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سەن ئۆیل",
+      "type": "website",
+      "url": "https://sunvalleyoil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سەنتەری ئایتی",
+      "type": "website",
+      "url": "http://www.itcenter.shalawkoy.me/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شرکة",
+      "type": "website",
+      "url": "http://www.ekbun.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة الاوسط - فرع الهينكل",
+      "type": "website",
+      "url": "https://www.numerusgroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة الحياة الذهبية",
+      "type": "website",
+      "url": "https://www.goldenlivingco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة الريان",
+      "type": "website",
+      "url": "https://www.elryan.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة اوفتك",
+      "type": "website",
+      "url": "https://www.offtec.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة ايڤولڤينگ يونڤيرس",
+      "type": "website",
+      "url": "https://www.evolving-universe.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة باسلان للاجهزة والمستلزمات الطبية",
+      "type": "website",
+      "url": "https://www.baslan-ltd.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة بهرجان",
+      "type": "website",
+      "url": "http://www.behrajan.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة بيخمة",
+      "type": "website",
+      "url": "https://www.bekhmagroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شرکة بەم لایت",
+      "type": "website",
+      "url": "https://www.bamlight.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة تور بلانر للسياحة والسفر",
+      "type": "website",
+      "url": "http://www.tourplannerco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة زماله",
+      "type": "website",
+      "url": "https://www.zamala.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة زينوفارما اتجارة الادوية",
+      "type": "website",
+      "url": "https://xenofarma.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة سبارك للتجارة عامة",
+      "type": "website",
+      "url": "https://www.spark-iraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة سربن للتجارة العامة",
+      "type": "website",
+      "url": "https://www.sarbancompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة سيناتيل ـ مجموعة سينا",
+      "type": "website",
+      "url": "http://www.sina-group.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة شمس الثريا",
+      "type": "website",
+      "url": "http://www.althuraya-iraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شرکة فیرتون",
+      "type": "website",
+      "url": "http://www.virtonco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة مافور",
+      "type": "website",
+      "url": "https://www.maffour.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة ماميسا",
+      "type": "website",
+      "url": "http://mamiconstruction.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة هزار كروب",
+      "type": "website",
+      "url": "http://www.fairtradetaxi.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة هنداف السفر و السیاحة",
+      "type": "website",
+      "url": "http://www.hindav.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة كرونجي",
+      "type": "website",
+      "url": "https://karwanchigroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة كوسار",
+      "type": "website",
+      "url": "https://www.kosarcompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شرکة یام",
+      "type": "website",
+      "url": "https://www.yamcompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شريكة ساينتفك ليفل",
+      "type": "website",
+      "url": "http://www.scientificlevel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شه ريكه ى جي - سيرفيس/ رافينول",
+      "type": "website",
+      "url": "https://www.ravenol.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شوێنی هندرێن بۆس",
+      "type": "website",
+      "url": "https://handrenboss.blogspot.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شیف روند",
+      "type": "website",
+      "url": "https://www.snapchat.com/add/chefrawand",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "صحراء أخضر",
+      "type": "website",
+      "url": "https://gdiraq.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "عقارات حاجي سلام",
+      "type": "website",
+      "url": "http://www.hajisalam.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "عيادة الدكتور نبز يونس",
+      "type": "website",
+      "url": "http://www.drnabaz.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فاست پەی و فاست تیڤی",
+      "type": "website",
+      "url": "https://fast-pay.cash/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فاملی مۆڵ",
+      "type": "website",
+      "url": "https://www.familymallarbil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فاكەڵتى ئەندازيارى",
+      "type": "website",
+      "url": "http://www.koyauniversity.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فرع موبر",
+      "type": "website",
+      "url": "https://www.mopar.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فريش هوليدي",
+      "type": "website",
+      "url": "http://www.freshholidaytravel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فۆرشگای زەمین",
+      "type": "website",
+      "url": "https://zamin.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فيصل 2",
+      "type": "website",
+      "url": "https://www.gamestop.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فێرپلاست",
+      "type": "website",
+      "url": "https://ferplast.com.tr/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فەرمانگەی ڕێکخراوە ناحکومییەکان",
+      "type": "website",
+      "url": "http://www.krgngo.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "قاوەخانەی ئەرەبیکا",
+      "type": "website",
+      "url": "https://arabicacoffeeiraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "قنصلية المملكة المتحدة",
+      "type": "website",
+      "url": "https://www.gov.uk/world/organisations/british-consulate-general-erbil",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "قوتابخانه ى ليزاى نا حكومى",
+      "type": "website",
+      "url": "http://lizapce.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "قوتابخانەی ئاڵای کوردستان",
+      "type": "website",
+      "url": "https://allaykurdistan.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "قوتابخانەی مەعارفی نێودەوڵەتی - هەولێر",
+      "type": "website",
+      "url": "http://www.maarifschools.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "قوتابخانەی نێودەوڵەتی میدیا",
+      "type": "website",
+      "url": "https://www.csm.school/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "قوتابخانەی هەرێمی بنەرەتی تێڪەڵاو",
+      "type": "website",
+      "url": "http://www.snapchat.com/add/rezhna_x",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "لەنە سیتی",
+      "type": "website",
+      "url": "https://www.aryo-group.com/index.php/en",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مؤسسة بارزانی الخیریة",
+      "type": "website",
+      "url": "https://www.bcf.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ماجیدی مۆڵ",
+      "type": "website",
+      "url": "https://majidimall.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مارکت رسول",
+      "type": "website",
+      "url": "http://www.rasulkarem.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مارکێتی خۆشناو تاڵەبانی",
+      "type": "website",
+      "url": "http://www.fb.com\\xoshnawmm/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مارکێتی ڕەهەند",
+      "type": "website",
+      "url": "https://makah.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مالی میعاد گۆرانی",
+      "type": "website",
+      "url": "https://khabatnew.blogspot.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ماڵی ئیستەنبۆڵ",
+      "type": "website",
+      "url": "https://www.homeistanbul.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مجمع الخیاط",
+      "type": "website",
+      "url": "https://alkhayat-group.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مجمع الطبية ريكاي فرمانبران",
+      "type": "website",
+      "url": "https://regayfarmanbaran.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "محطة كورد نفت",
+      "type": "website",
+      "url": "https://kurdneft.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "محل ئازادى",
+      "type": "website",
+      "url": "https://fruit-and-vegetable-wholesaler-457.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مختبر هيو",
+      "type": "website",
+      "url": "https://www.hue.dental/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مدرسة سيدرز الدولية",
+      "type": "website",
+      "url": "http://cedarsschool.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مدرسة و روضة كوشش الإنكليزية",
+      "type": "website",
+      "url": "https://koshish.edu.krd/ko",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مرکز ثقافە",
+      "type": "website",
+      "url": "https://cabinet.gov.krd/?l=13",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مریشکی تێکساس",
+      "type": "website",
+      "url": "http://texaschickenarabia.com/iraq",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مریشکی کنتاکی",
+      "type": "website",
+      "url": "https://www.kfc.gr/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مستشفى الجمال ئیفر بیوتی",
+      "type": "website",
+      "url": "http://everbeautyhospital.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مصرف بغداد",
+      "type": "website",
+      "url": "https://www.bankofbaghdad.com.iq/ar/اتصل-بنا",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مطعم السافایر",
+      "type": "website",
+      "url": "https://web.mynu.app/qr/798173008013",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مطعم طبلية",
+      "type": "website",
+      "url": "https://www.tablea-restaurant.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "معرض هواوي - العالمية للتكنولوجيا",
+      "type": "website",
+      "url": "https://consumer.huawei.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "معرض کامران",
+      "type": "website",
+      "url": "http://www.kamaranco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "معمل حەلقوم",
+      "type": "website",
+      "url": "http://www.dilshadbakir.4t.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "معهد بايتخت التقني الخاص",
+      "type": "website",
+      "url": "http://paitaxt.com/ku",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "معهد لادو الدولي بكردستان",
+      "type": "website",
+      "url": "https://ladoelite.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ممثلية وزارة التربية الإتحادية في أربيل",
+      "type": "website",
+      "url": "https://www.moedu.gov.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "منظمة يد العون",
+      "type": "website",
+      "url": "https://dastihawkary.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "منظمي زيان الصحي",
+      "type": "website",
+      "url": "http://www.zhianorganization.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "موبايل مير",
+      "type": "website",
+      "url": "http://www.taherkanabi.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مكتب مهندس مقداد",
+      "type": "website",
+      "url": "http://miqdadcomputers.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مكسما",
+      "type": "website",
+      "url": "https://www.powermaxma.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مۆتێلی هەنوف",
+      "type": "website",
+      "url": "http://www.hanoufmotel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "میلان مۆل",
+      "type": "website",
+      "url": "http://www.milan-mall.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ميلانو فاشن",
+      "type": "website",
+      "url": "http://www.milanofashion.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "میوانخانەی بورجی شاهین",
+      "type": "website",
+      "url": "http://www.shahinhotels.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "میوانخانەی دیڤان",
+      "type": "website",
+      "url": "https://www.divan.com.tr/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "میوانخانەی دیڤان",
+      "type": "website",
+      "url": "https://www.divan.com.tr/hotel/divan-erbil-hotel",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "میوانخانەی نێودەوڵەتی شەقراوە",
+      "type": "website",
+      "url": "http://shaqlawainthotel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "میوانخانەی هەدێن",
+      "type": "website",
+      "url": "https://www.hadenhotel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "میوانخانەی کارلۆڤی ڤاری",
+      "type": "website",
+      "url": "http://www.karlovyhotel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "میوانخانەی کانیۆن",
+      "type": "website",
+      "url": "https://canyonhotelerbil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "میکا ئیکس کافیشن",
+      "type": "website",
+      "url": "http://megaco.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مەکتەبی سیاسی یەکێتیی نیشتیمانیی کوردستان",
+      "type": "website",
+      "url": "https://www.pukmedia.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نادر أمير خان الجاف",
+      "type": "website",
+      "url": "http://www.aljaf.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ناوەندی هیوا",
+      "type": "website",
+      "url": "http://www.hiwa-center.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ناوەندی کاپتن کەریم",
+      "type": "website",
+      "url": "https://www.careem.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نقابة محامين كوردستان",
+      "type": "website",
+      "url": "http://www.kba.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نوفا فريش للمياه معدنية",
+      "type": "website",
+      "url": "http://novafreshwater.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نووسینگەی خانوبەرەی باغی شەقڵاوە",
+      "type": "website",
+      "url": "https://baghyshaqlawa.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نووسینگەی دریم هۆڵیدەی",
+      "type": "website",
+      "url": "https://dreamholidaysgroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نووسینگەی گەشتوگوزایی فارئەوەی",
+      "type": "website",
+      "url": "http://www.faraway-travels.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نووسینگەی گەیشتیاریی سەن لاین",
+      "type": "website",
+      "url": "http://sunlinetorizm.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نۆرینگەی دکتۆر ئەژی ڕواندزی",
+      "type": "website",
+      "url": "https://surgical-center-59.business.site/?m=true",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نيسپريسو",
+      "type": "website",
+      "url": "http://nespresso.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نەخۆشخانەی CMC",
+      "type": "website",
+      "url": "https://www.cmcph.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نەخۆشخانەی سویدیی تایبەت",
+      "type": "website",
+      "url": "http://www.swedish-hospital.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نەخۆشخانەی سەنتەری دڵ-هەولێر",
+      "type": "website",
+      "url": "https://erbilcardiaccenter.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نەخۆشخانەی مێدیکاڵ هێڵپ",
+      "type": "website",
+      "url": "http://www.medicalhelphospital.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نەخۆشخانەی مەریەمانە",
+      "type": "website",
+      "url": "https://maryamanahospital.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نەخۆشخانەی نێودەوڵەتی ژین",
+      "type": "website",
+      "url": "https://www.zheen-hospital.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "هایپەرمارکێتی ئاماس",
+      "type": "website",
+      "url": "http://amas-market.cf/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "هەنگوینی چرۆ",
+      "type": "website",
+      "url": "http://www.chrohoney.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "وه ستا شوكت",
+      "type": "website",
+      "url": "http://www.shawkatrepairshop.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "وێنگەری ڕەعد",
+      "type": "website",
+      "url": "http://www.raadphoto.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "وەزارەتی بازرگانی و پیشەسازی",
+      "type": "website",
+      "url": "https://www.mtikrg.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "وەزارەتی ناوخۆ",
+      "type": "website",
+      "url": "https://gov.krd/moi",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "وەزارەتی پێشمەرگە",
+      "type": "website",
+      "url": "https://gov.krd/mopa",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "وەزارەتی گواستنەوە و گەیاندن",
+      "type": "website",
+      "url": "https://gov.krd/motac",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پاسیی ئەلیکترۆنی",
+      "type": "website",
+      "url": "http://e-shield.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پۆشاکی راسا",
+      "type": "website",
+      "url": "http://poshaki.rasa/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پەرتووکفرۆشی تەفسیر",
+      "type": "website",
+      "url": "https://www.al-tafseer.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پەرلەمانی کوردستان - عێراق",
+      "type": "website",
+      "url": "https://www.parliament.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پەڕاوگەی دانیاڵ",
+      "type": "website",
+      "url": "https://aria-band-office.blogspot.com/p/blog-page_22.html",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پەڕتووکخانەی هەڤاڵ",
+      "type": "website",
+      "url": "https://www.havalbookstore.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پەیمانگای تەکنیکی هەیبەت سوڵتان",
+      "type": "website",
+      "url": "https://www.hsti.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پەیمانگای نۆبڵ",
+      "type": "website",
+      "url": "http://www.nobleinst.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "چێشتخانەی پاکستانی",
+      "type": "website",
+      "url": "http://pakfoodcenter.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "چەرەساتی موسی",
+      "type": "website",
+      "url": "https://mousanuts.store/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ڕۆیاڵ مۆڵ",
+      "type": "website",
+      "url": "http://www.royalmall-erbil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ڕێستورانت و فرۆشگای کیتۆ",
+      "type": "website",
+      "url": "https://keto-restaurant-and-shop.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ڕێکخراوی ڕابیتەی مرۆیی",
+      "type": "website",
+      "url": "https://www.hlo-iq.org/ku",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ڤێنۆم ڤەیپ",
+      "type": "website",
+      "url": "http://www.venomvape.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كؤمبانياي سةن باوةر بؤ بازركاني كةل و بةلي ئؤتؤمبيل",
+      "type": "website",
+      "url": "https://www.sunpowerc.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کارگەی شیرنەمەنی ڕویا",
+      "type": "website",
+      "url": "http://www.sweetruya.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کاغەزی دیواری نیوستایل",
+      "type": "website",
+      "url": "http://www.kurdistan3d.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كافيين",
+      "type": "website",
+      "url": "https://caff.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کافێی چی چی",
+      "type": "website",
+      "url": "https://tchetchecafe.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كاوان فؤن",
+      "type": "website",
+      "url": "http://instabio.cc/21216QEP6Zi",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كريستال",
+      "type": "website",
+      "url": "https://www.cristalhospitality.com/hotels/cristal-erbil-hotel",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كود جويس سوبر ماركيت",
+      "type": "website",
+      "url": "https://qaisary.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کوردستان",
+      "type": "website",
+      "url": "http://wwww.k.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کوردسکریپت",
+      "type": "website",
+      "url": "https://www.kurdscript.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كولد ماس",
+      "type": "website",
+      "url": "https://gold-mass.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كومپانيا نوال وزيو",
+      "type": "website",
+      "url": "https://www.newal.com.tr/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كومپانياى متسوبيشي فوسو",
+      "type": "website",
+      "url": "https://autoalmulla.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کونسوڵخانەی تورکیا",
+      "type": "website",
+      "url": "https://erbil-bk.mfa.gov.tr/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کونسوڵگەری گشتیی ئەڵمانیا",
+      "type": "website",
+      "url": "https://irak.diplo.de/iq-de/vertretungen/generalkonsulat1",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کونسڵخانەی کۆماری عەرەبی میسر",
+      "type": "website",
+      "url": "https://www.mfa.gov.eg/arabic/embassies/egyptian_consulate_iraq/contactus/pages/default.aspx",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆلێژی تەکنیکیی شەقڵاوە",
+      "type": "website",
+      "url": "https://www.shaqlawati.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆلێژی هونەرە جوانەکان - زانکۆی سەلاحەددین",
+      "type": "website",
+      "url": "https://colleges.su.edu.krd/finearts",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆلێژی پەروەردەی بنەڕەتی",
+      "type": "website",
+      "url": "https://colleges.su.edu.krd/basiceducation",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆلێژی یاسا",
+      "type": "website",
+      "url": "https://colleges.su.edu.krd/law",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای ئۆسکار",
+      "type": "website",
+      "url": "https://www.oscarorman.site/ku",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای ئەبستراکت مێدیکاڵ",
+      "type": "website",
+      "url": "https://abstractmedical.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای ئەربیل مان‌پاوەر",
+      "type": "website",
+      "url": "https://www.erbilmanpower.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای ئەربیلا",
+      "type": "website",
+      "url": "http://www.arbillia.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای الحیدری ئەتڵەس",
+      "type": "website",
+      "url": "https://alhaidary.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای بەکرێدانی ئۆتۆمبێلیی ئەدڤانتچ",
+      "type": "website",
+      "url": "https://www.advantage-erbil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای حەیات",
+      "type": "website",
+      "url": "https://www.pepsierbil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای خلیل گۆران - موەلیدەی پیرکنس و ڤالڤۆ",
+      "type": "website",
+      "url": "http://www.gorangroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای دوێر",
+      "type": "website",
+      "url": "https://www.dwersoft.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای دڵسۆز",
+      "type": "website",
+      "url": "https://www.delsoz.com/web",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای سیاوەش",
+      "type": "website",
+      "url": "https://syawish.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای سەرچاوەی پزیشکی",
+      "type": "website",
+      "url": "http://sourcemedi.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای عیراقی نوێ",
+      "type": "website",
+      "url": "https://abudawood.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای فاڵکۆن",
+      "type": "website",
+      "url": "https://falconiraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای مەتین سوولە",
+      "type": "website",
+      "url": "http://www.mateensoleh.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای مەحروس",
+      "type": "website",
+      "url": "https://www.tourmahroos.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای نێکست تێک",
+      "type": "website",
+      "url": "https://www.nextech.pro/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كۆمپانیای هـنداڤ",
+      "type": "website",
+      "url": "http://www.hindavtravel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای ھەڤەند بۆ بازرگانی گشتی",
+      "type": "website",
+      "url": "https://www.havand.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای ڕامیگۆ",
+      "type": "website",
+      "url": "https://rameego.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای ڕواندز",
+      "type": "website",
+      "url": "http://rawandzhd.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای ژیریا بۆ بارزگانی دەرمان",
+      "type": "website",
+      "url": "http://www.zhyria.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای کشتوکاڵی سەردەم",
+      "type": "website",
+      "url": "http://modern-agricultureco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای گەشتوگوزاریی ئۆردینەری",
+      "type": "website",
+      "url": "https://ordinary.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای گەیتوەی",
+      "type": "website",
+      "url": "https://www.the-gw.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كۆمیتەی نێو نەتەوەیی خاچی سوور بنكەی هەولێر بۆ بوژانەوەی چارەسەركردنی سروشتی",
+      "type": "website",
+      "url": "https://www.icrc.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆگای سێبەردان",
+      "type": "website",
+      "url": "http://www.kogaisebardan.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کیونێت",
+      "type": "website",
+      "url": "https://www.qnet.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "گراند ماجیدی مۆڵ",
+      "type": "website",
+      "url": "https://grand.majidimall.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "گروپی کاردۆ",
+      "type": "website",
+      "url": "https://kardogroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "گروپی کۆمپانیاکانی هاوکاری",
+      "type": "website",
+      "url": "https://hawkary.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "گومرگی نوێی هەولێر",
+      "type": "website",
+      "url": "http://www.erbilfdc.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "گوڵان مۆڵ",
+      "type": "website",
+      "url": "https://www.gulanmallerbil.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "گيج وبلانسى باره كى",
+      "type": "website",
+      "url": "https://baraki.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "گەس شۆڕش",
+      "type": "website",
+      "url": "https://www.shorshfoods.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "گەڕەکی هەرکی تاوەر",
+      "type": "website",
+      "url": "https://myaccount.google.com/email",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "یوکەی پیتزا",
+      "type": "website",
+      "url": "https://ukpizzaandmore.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "یەلۆ پەیج",
+      "type": "website",
+      "url": "http://www.yellowpages.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Box Cafe",
+      "type": "website",
+      "url": "https://boxcafe.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "College of Media",
+      "type": "website",
+      "url": "https://media-college.uokirkuk.edu.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Golden Byte Center",
+      "type": "website",
+      "url": "https://goldenbytecenter.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "WOW Cosmetics",
+      "type": "website",
+      "url": "https://www.wowcosmetics.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "الشك",
+      "type": "website",
+      "url": "http://www.marwan.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "اللجنة الأولومبية فرع كركوك",
+      "type": "website",
+      "url": "https://noc-irq.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بناطيل سوران",
+      "type": "website",
+      "url": "http://soranjeans.facbook.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بورصة كركوك للموبايلات",
+      "type": "website",
+      "url": "http://bkmob.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "تكنولوجيا المعلومات",
+      "type": "website",
+      "url": "https://www.itechkurd.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "تي مول",
+      "type": "website",
+      "url": "https://tmallkirkuk.blogspot.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "حلاقة كراند كركوك",
+      "type": "website",
+      "url": "https://grand.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "حلاقة كوارتز للرجال",
+      "type": "website",
+      "url": "http://www.quartz.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆی قەڵەم",
+      "type": "website",
+      "url": "https://alqalam.edu.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شبكة العائلة للبث الرقمي",
+      "type": "website",
+      "url": "http://www.familynetwork.xyz/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة الجيل الجديد - مركز صيانة نوكيا",
+      "type": "website",
+      "url": "https://www.masteriraq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة شوق الفجر",
+      "type": "website",
+      "url": "http://shouqfajr.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شركة نوا للاتصالات - الفرع الرئيسي",
+      "type": "website",
+      "url": "http://www.nawa-company.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "لويال كوزمتك",
+      "type": "website",
+      "url": "https://loyalcosmetic.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "محافظة كركوك",
+      "type": "website",
+      "url": "https://www.kirkuk.gov.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "محل كهربائيات محمد ملاعلي",
+      "type": "website",
+      "url": "https://muhamaddubzy.blogspot.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "محلات أحمدي",
+      "type": "website",
+      "url": "http://ahmedi.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مركز الامان العراقي فرع تازه",
+      "type": "website",
+      "url": "https://www.amanfinance.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مركز مجيد الكوفي",
+      "type": "website",
+      "url": "http://www.alkufi.com.tr/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مصرف الرشيد",
+      "type": "website",
+      "url": "https://rasheedbank.gov.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "معرض هيوا للاجهزة الكهربائية المنزلية",
+      "type": "website",
+      "url": "http://www.lgcompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "موبايلات يلماز وأولادها",
+      "type": "website",
+      "url": "http://yılmaz.mobilya.kirkuk/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مول تايم سنتر",
+      "type": "website",
+      "url": "https://www.timecentermall.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مكتب الفخم للنراكيل",
+      "type": "website",
+      "url": "https://m.me/alfakhim",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نانەوایی تەپە",
+      "type": "website",
+      "url": "http://www.tappabakery.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كلية أصول الدين الجامعة الأهلية",
+      "type": "website",
+      "url": "http://www.uaucollage.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كلية الزراعة",
+      "type": "website",
+      "url": "https://uokirkuk.edu.iq/agriculture",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای سەرقەڵا",
+      "type": "website",
+      "url": "http://www.sarqala.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "(هبي) عيادة أسنان الأطفال",
+      "type": "website",
+      "url": "http://www.hapydc.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "1Min Coffee",
+      "type": "website",
+      "url": "https://www.snapchat.com/add/1mincoffee",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "87 Cafe",
+      "type": "website",
+      "url": "https://87-cafe.com/menu",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Ajeb Store",
+      "type": "website",
+      "url": "https://www.ajebstore.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "anwar haji hssen",
+      "type": "website",
+      "url": "http://anwar/haji.hssen",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "AP Soft Company",
+      "type": "website",
+      "url": "https://apsoft.tech/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Arina Center",
+      "type": "website",
+      "url": "https://arinacenter.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "barham phone",
+      "type": "website",
+      "url": "https://www.google.iq/maps/place/Barham+phone/@35.555808,45.4419378,556m/data=!3m1!1e3!4m6!3m5!1s0x40002d54e332d913:0xc1c23c1b30a6ea0f!8m2!3d35.5588451!4d45.445818!16s%2Fg%2F11h_dwjltg",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "bobacha Bubble Tea",
+      "type": "website",
+      "url": "https://compiled.social/bobacha",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Brusknet",
+      "type": "website",
+      "url": "http://www.brusknet.net/en/contact.html",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Byblos bank",
+      "type": "website",
+      "url": "http://byblosbank.com.lb/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Cambridge International High School - Sulaymaniyah",
+      "type": "website",
+      "url": "https://www.cis-kurdistan.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Cedars International School",
+      "type": "website",
+      "url": "https://www.cedarsschool.com/about-3",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "City Center",
+      "type": "website",
+      "url": "http://www.citycentersul.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Computer Department",
+      "type": "website",
+      "url": "https://sci.univsul.edu.iq/SCI-Depts/Computer",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Copthorne Baranan",
+      "type": "website",
+      "url": "https://www.millenniumhotels.com/en/sulaimani/copthorne-hotel-baranan",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Cybergate سایبەرگەیت",
+      "type": "website",
+      "url": "https://www.cyber-gate.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Delta Technick - GPS - دەلتا تكنيك",
+      "type": "website",
+      "url": "https://dttracking.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Dilnia Insurance Sales Office",
+      "type": "website",
+      "url": "https://www.dilnia.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Dukan Technical Institute",
+      "type": "website",
+      "url": "https://www.dukan-ti.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Fardo Travel",
+      "type": "website",
+      "url": "https://fardotravel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Fuga Iraq",
+      "type": "website",
+      "url": "https://fugamobilya.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Getty Tech Sulaimani",
+      "type": "website",
+      "url": "https://gettytech.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "hama james",
+      "type": "website",
+      "url": "http://snapchat/hamagyan2020.com",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Hi company",
+      "type": "website",
+      "url": "http://hicompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "highcrest",
+      "type": "website",
+      "url": "https://www.highcresthotel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "IFIR - فیدراسیۆنی پەنابەران",
+      "type": "website",
+      "url": "https://ifir.info/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "interior iron steel metal materials store warehouse Ibrahim's shop",
+      "type": "website",
+      "url": "https://plus.google.com/101989211603864845389",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "iSystems Ltd",
+      "type": "website",
+      "url": "https://www.isystems.tech/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Jan Coffee",
+      "type": "website",
+      "url": "https://www.jancoffee.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kale Fastfood",
+      "type": "website",
+      "url": "https://linkp.net/kalefastfood",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kamaran auto",
+      "type": "website",
+      "url": "http://kamaranauto.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kompanyai dayholiday gasht",
+      "type": "website",
+      "url": "http://www.dayholiday.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kubak",
+      "type": "website",
+      "url": "https://kubak.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Kubak",
+      "type": "website",
+      "url": "https://kubakgroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "La Vapiano Cafe & Rest",
+      "type": "website",
+      "url": "https://lavapiano.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Leader's Dream",
+      "type": "website",
+      "url": "https://www.leadersdream.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Lutka",
+      "type": "website",
+      "url": "https://lutka.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "markete wena",
+      "type": "website",
+      "url": "https://zarayannews.blogspot.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Maryam's Couture",
+      "type": "website",
+      "url": "https://maryamcouture.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Mathematic Department",
+      "type": "website",
+      "url": "https://sci.univsul.edu.iq/SCI-Depts/mathematics",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "mobile talaban",
+      "type": "website",
+      "url": "http://talaban.mohamad/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "moka&more",
+      "type": "website",
+      "url": "https://www.mokaandmore.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "NewCity Supermarket",
+      "type": "website",
+      "url": "https://fb.com/ncsupermarket",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Opt iQ",
+      "type": "website",
+      "url": "https://iqonline.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "polikliniki qazi muhamad",
+      "type": "website",
+      "url": "http://www.hatwanhospital.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Poney Kidswear",
+      "type": "website",
+      "url": "https://poney.com.my/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Qandil Swedish Humanitarian Organization",
+      "type": "website",
+      "url": "https://www.qandil.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Rahand Company",
+      "type": "website",
+      "url": "http://rahandcompany.rf.gd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Ramada by Wyndham Hotel",
+      "type": "website",
+      "url": "https://ramadasulaymaniyah-salimstreet.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Rangdan Company",
+      "type": "website",
+      "url": "https://www.rangdan.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Rezhwan Phone",
+      "type": "website",
+      "url": "https://rezhwan.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Safra Company",
+      "type": "website",
+      "url": "https://www.safracompany.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Saib City Management Office",
+      "type": "website",
+      "url": "http://saibcity.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sangar Tech",
+      "type": "website",
+      "url": "https://sangartech.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "SHAD COLLECTION DEPARTMENT- Runaki Project",
+      "type": "website",
+      "url": "https://runaki.gov.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sharpsoft Company",
+      "type": "website",
+      "url": "https://sharpsoftco.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Sherko",
+      "type": "website",
+      "url": "https://www.sherkoboreklam.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Star Smart International Educational Community",
+      "type": "website",
+      "url": "https://starsmartschool.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Suli Shipping",
+      "type": "website",
+      "url": "https://www.trendyol.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Suly Soft",
+      "type": "website",
+      "url": "https://suly-soft.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Travus For Travel and Tourism",
+      "type": "website",
+      "url": "https://travus.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "USA2KU",
+      "type": "website",
+      "url": "https://www.usa2ku.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Void Group",
+      "type": "website",
+      "url": "http://void.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "zarangary razyar",
+      "type": "website",
+      "url": "https://linktr.ee/Zarangary_razyar",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "Zhir1196",
+      "type": "website",
+      "url": "https://shwti.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ZMC company",
+      "type": "website",
+      "url": "https://www.zmcexpress.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئاسمان کروب",
+      "type": "website",
+      "url": "https://www.groupyasman.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئامادەیی شەهید دانای کوڕان",
+      "type": "website",
+      "url": "https://ckb.wikipedia.org/wiki/%D9%82%DB%95%D8%B2%D8%A7%DB%8C_%D8%B4%D8%A7%D8%B1%DB%95%D8%B2%D9%88%D9%88%D8%B1",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئامادەیی وایزی ناحکومی",
+      "type": "website",
+      "url": "https://www.wise-edu.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئۆفیسی سەرەکی جوڵانەوەی نەوەی نوێ",
+      "type": "website",
+      "url": "https://www.ngmovement.com/En",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئۆنڵاین گارد",
+      "type": "website",
+      "url": "https://onlineguard.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئینستیتیوتی کەلەپووری کورد",
+      "type": "website",
+      "url": "https://khi.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئەلکترۆ ئاکار",
+      "type": "website",
+      "url": "https://www.rak-group.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئەپڵیکەیشنی باڤۆن",
+      "type": "website",
+      "url": "http://www.bavon.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئەکادیمیای پزیشکی دونیا",
+      "type": "website",
+      "url": "http://dmakurdistan.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ئەیمەن بۆ کۆمپیوتەر",
+      "type": "website",
+      "url": "https://www.twitter.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ابل للكرد",
+      "type": "website",
+      "url": "https://www.appleforkurd.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "اعدادیة زرنگ",
+      "type": "website",
+      "url": "http://www.meo-krg.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "أفيرا للصحة والجمال",
+      "type": "website",
+      "url": "http://www.avera-care.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "الحرف للإعلانات",
+      "type": "website",
+      "url": "https://www.harfpromo.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "الدكتور : گرميان ياور",
+      "type": "website",
+      "url": "https://dr-garmyan-yawar.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "الصیانه هاوجین",
+      "type": "website",
+      "url": "http://www.hawzhin-gsm.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "الملك",
+      "type": "website",
+      "url": "http://www.pashacafe.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "انديشة",
+      "type": "website",
+      "url": "http://www.endeshe.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "اي دي ميديا",
+      "type": "website",
+      "url": "https://www.admedia.agency/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بانکی یەکەمی عێراق",
+      "type": "website",
+      "url": "https://fib.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بلس زة ئيج",
+      "type": "website",
+      "url": "https://plustheedge.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "بیرکۆد سۆفت بۆ تەکنەلۆجیای زانیاری",
+      "type": "website",
+      "url": "https://bircode.tech/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "تيشكنت",
+      "type": "website",
+      "url": "https://www.tishknet.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "تيليهوم",
+      "type": "website",
+      "url": "http://www.telehome.me/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "تەلاری جوایا",
+      "type": "website",
+      "url": "https://dr-zana-qasab.webflow.io/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "تەلاری میران",
+      "type": "website",
+      "url": "http://idontknow.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "خوێندنگەی نێوده‌وڵه‌تی سلێمانی",
+      "type": "website",
+      "url": "https://iscsuli.sabis.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دارالتواضع",
+      "type": "website",
+      "url": "https://www.daraltavazo.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دولفين سى",
+      "type": "website",
+      "url": "https://dolphinsea.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دکتۆر دانا عەبدولمەجید",
+      "type": "website",
+      "url": "https://www.fb.com/european.plastic.clinic",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دکتۆر دیار عەبدولواحید ساڵح",
+      "type": "website",
+      "url": "https://www.drdiyar.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دیکوروم",
+      "type": "website",
+      "url": "http://www.decorumiq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دەرمانخانەی ئاسودە",
+      "type": "website",
+      "url": "http://zarayannews.blogspot.com/?m=1",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دەرمانخانەی نوا",
+      "type": "website",
+      "url": "http://nwa.pharmacy.co.uk/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دەزگای ژیان بۆ مافەكانی مرۆڤ",
+      "type": "website",
+      "url": "https://www.jiyan-foundation.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "دەستەی کوردستانی بۆ دیراساتی ستراتیجی و توێژینەوەی زانستی",
+      "type": "website",
+      "url": "https://www.kissr.edu.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆی ئەمریکی عێراق - سلێمانی",
+      "type": "website",
+      "url": "https://www.auis.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "زانکۆی گەرمیان",
+      "type": "website",
+      "url": "https://garmian.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ستارت سنتر",
+      "type": "website",
+      "url": "https://www.startcenter.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سمارت تێک گروپ",
+      "type": "website",
+      "url": "http://www.stgroup-iq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سیڵ نیت",
+      "type": "website",
+      "url": "https://www.cell-net.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سەنتەری بلۆگەر",
+      "type": "website",
+      "url": "http://www.bl-c.blogspot.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سەنتەری میسی",
+      "type": "website",
+      "url": "http://kurdmovie.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "سەنتەری ھەتـاو",
+      "type": "website",
+      "url": "https://hataw.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شؤرومى بةختياري، جبال موبايل",
+      "type": "website",
+      "url": "https://www.jibalmobile.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شاری پزیشکیی فارووق",
+      "type": "website",
+      "url": "https://www.farukmedicalcity.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "شیرینی چۆکلێت سارای",
+      "type": "website",
+      "url": "https://chocolatesarayi.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "عقارات ژیار",
+      "type": "website",
+      "url": "http://zhyar.business.site/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فانسی نێت",
+      "type": "website",
+      "url": "https://www.fancynet.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فرولێلا",
+      "type": "website",
+      "url": "https://www.frulela.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فۆتۆکۆپی ئیمان",
+      "type": "website",
+      "url": "http://eman.photocopyng/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فینو کرووب",
+      "type": "website",
+      "url": "http://www.vino-group.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "فەرمانگەی پاسپۆرت و نشینگەی سلێمانی",
+      "type": "website",
+      "url": "https://www.sulypassport.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "لامو ميوزيك",
+      "type": "website",
+      "url": "https://lamomusic.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "لايت وكى",
+      "type": "website",
+      "url": "http://www.light-way.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ماجدی مۆڵ",
+      "type": "website",
+      "url": "https://slemani.majidimall.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مارکێتی سەرکۆ",
+      "type": "website",
+      "url": "http://facebook/hamayk.com",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مالی خوم",
+      "type": "website",
+      "url": "http://www.amanjhome.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ماڵی خانمان",
+      "type": "website",
+      "url": "http://insta/malli.xanman",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ماڵی زیرەک کۆمپانیای MOF Eng",
+      "type": "website",
+      "url": "https://www.mof-eng.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "متجر برادوست",
+      "type": "website",
+      "url": "http://bradostceneter.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مركز الإجتماعي رابرين",
+      "type": "website",
+      "url": "https://www.reach-iraq.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مركز صيانة LG خوشناو في السليمانية",
+      "type": "website",
+      "url": "https://www.lg.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "منداڵپارێزی كوردستان",
+      "type": "website",
+      "url": "https://www.ksc-kcf.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "منظمة طلاب كردستان - K.S.O",
+      "type": "website",
+      "url": "http://www.zankokurd.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مكتب روني للدراسات",
+      "type": "website",
+      "url": "http://www.ronyeducation.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مۆبایلی گۆگڵ",
+      "type": "website",
+      "url": "http://www.faceboo.com/google.moble1",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "میوانخانەی لالەزار",
+      "type": "website",
+      "url": "http://www.lale-zar.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مەخزەنى ئاوی جام",
+      "type": "website",
+      "url": "https://www.jaamwater.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "مەیپڵ",
+      "type": "website",
+      "url": "http://www.maplekurdistan.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "نۆرینگەی ش",
+      "type": "website",
+      "url": "http://www.zarayannews/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "هالی استار",
+      "type": "website",
+      "url": "http://www.halleystar.me/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "هۆتێل و سپای میهراکۆ",
+      "type": "website",
+      "url": "https://mihrakohotel.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "وايه رمه ني هاوژين",
+      "type": "website",
+      "url": "http://www.autorepairhawzhin.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ورك سايت",
+      "type": "website",
+      "url": "https://worksitekurd.webs.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "وینه گر نایس",
+      "type": "website",
+      "url": "https://fb.com/nice.photo.ku",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "وەرشە ی کۆمپیتەر و مۆبایل",
+      "type": "website",
+      "url": "http://ebrahim-kali.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "وەرشەی چاککردنی موبایلی ئارام",
+      "type": "website",
+      "url": "https://www.apple.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پارێزەران/ ئامانج عارف و ئاكۆ عارف",
+      "type": "website",
+      "url": "http://arf-law.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "پەیمانگای تەکنیکی و پیشەیی ڕاپەڕین",
+      "type": "website",
+      "url": "https://rtvi.edu.iq/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ڕێستۆرانتی دەفەرموو",
+      "type": "website",
+      "url": "https://www.defermokebap.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ڕێستۆرانتی شێف ئەیاد",
+      "type": "website",
+      "url": "https://www.chefeyad.net/en/sulaimani",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ڕێکخراوی خۆبەخشانی کوردستان",
+      "type": "website",
+      "url": "https://kurdistanvolunteers.site123.me/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ڕێکخراوی ڕیچ",
+      "type": "website",
+      "url": "https://www.reach-iraq.org/website/en/index.php",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ڕەوەز فۆن",
+      "type": "website",
+      "url": "http://faecbook./rawazphone@gmail.com",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "ڤیوپایەنیر",
+      "type": "website",
+      "url": "https://www.viewpioneer.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "كؤمپانياى سپيدوةى",
+      "type": "website",
+      "url": "https://speedwaybilling.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کافتریای بەشە ناوخۆیی کوڕان",
+      "type": "website",
+      "url": "https://www.abc.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کافێ ١١",
+      "type": "website",
+      "url": "https://www.cafe11.pub/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کافێی ڤیکتۆریا",
+      "type": "website",
+      "url": "https://m.mynu.app/qr/656612",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کاوان بۆ کامێرا و مۆبایل",
+      "type": "website",
+      "url": "https://www.fb.com/kawan.it",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆلێژی پەروەردەی بنەڕەت",
+      "type": "website",
+      "url": "https://www.uor.edu.krd/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمسیۆنی هەڵبژاردنی عەربەت",
+      "type": "website",
+      "url": "https://www.ihec.iq/kr",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای ئای کیو",
+      "type": "website",
+      "url": "https://iq.group/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای ئینفۆ ئاڕ ئاڕ",
+      "type": "website",
+      "url": "https://inforr.co.uk/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای دەرمانسازی پایۆنیر",
+      "type": "website",
+      "url": "http://www.pioneerpharma.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای قاڵاو",
+      "type": "website",
+      "url": "http://www.qallaw.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای لان نێتوۆرک",
+      "type": "website",
+      "url": "http://www.lannetco.net/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای ھەڵەبجە گروپ",
+      "type": "website",
+      "url": "https://www.halabjagroup.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپانیای وان بۆ تەکنەلۆجیای نێتوۆرک",
+      "type": "website",
+      "url": "http://www.wannt.co/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمپیوتەری زیۆس",
+      "type": "website",
+      "url": "http://www.zeushard.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆمیسیاری باڵای نەتەوەیەکگرتووەکان بۆ کاروباری پەنابەران",
+      "type": "website",
+      "url": "https://www.unhcr.org/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کۆپانیای ئێکسترانێت",
+      "type": "website",
+      "url": "https://www.extranet-iq.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "کەوانتەری هاوکار",
+      "type": "website",
+      "url": "https://www.fb.com/hawkar.kitchen",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "گراند بۆ خزمەتگوزاری ئۆتۆمبێل",
+      "type": "website",
+      "url": "http://www.grandautoservice.com/",
+      "discover_careers": true,
+      "enabled": false
+    },
+    {
+      "name": "گرووپی کۆمپانیاکانی ڕاک",
+      "type": "website",
+      "url": "http://www.rak-co.com/",
+      "discover_careers": true,
+      "enabled": false
+    }
+  ]
+}

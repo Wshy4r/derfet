@@ -1,0 +1,40 @@
+{
+  "as_of": "2026-12-07",
+  "k": 3,
+  "posts": [
+    {
+      "id": "reporting", "post": {"source": "Website A", "text": "Junior Business Intelligence Analyst\nOrganization: Example Data Studio\nLocation: Erbil\nRequirements: Business intelligence reporting and data-driven decision support\nExperience querying relational databases\nDeadline: 24 December 2026\nApply: https://example.org/jobs/bi"},
+      "expected": {"kind": "job", "language": "en", "deadline": "2026-12-24", "location": "Hewlêr", "requirements": ["Business intelligence reporting and data-driven decision support", "Experience querying relational databases"], "scam": false, "duplicate_group": "reporting"}
+    },
+    {
+      "id": "repost", "post": {"source": "Channel B", "text": "Hiring: Junior Business Intelligence Analyst\nCompany: Example Data Studio\nLocation: Hawler\nApply by 24/12/2026\nApply: https://example.org/jobs/bi?utm_source=repost"},
+      "expected": {"deadline": "2026-12-24", "location": "Hewlêr", "scam": false, "duplicate_group": "reporting"}
+    },
+    {
+      "id": "sorani", "post": {"text": "بورسیە بۆ خوێندکاران\nشوێن: ئەڵمانیا\nپێداویستییەکان: بەکالۆریۆس و ئینگلیزی\nدوا ڕۆژ: ٢٠ کانوونی یەکەم ٢٠٢٦"},
+      "expected": {"kind": "scholarship", "language": "ckb", "deadline": "2026-12-20", "location": "Germany", "requirements": ["بەکالۆریۆس و ئینگلیزی"], "scam": false, "duplicate_group": null}
+    },
+    {
+      "id": "badini", "post": {"text": "دەرفەتا راهێنانێ\nجهێ: دهۆک\nشەرتێن: ئینگلیزی\nدوماهیا: ٢١ کانونا ئێکێ ٢٠٢٦"},
+      "expected": {"kind": "training", "language": "kmr", "deadline": "2026-12-21", "location": "Dihok", "requirements": ["ئینگلیزی"], "scam": false, "duplicate_group": null}
+    },
+    {
+      "id": "arabic", "post": {"text": "وظيفة محاسب مبتدئ\nالجهة: مؤسسة المثال\nالموقع: أربيل\nآخر موعد: ٣١ ديسمبر ٢٠٢٦\nالمتطلبات: خبرة في المحاسبة وإكسل"},
+      "expected": {"kind": "job", "language": "ar", "deadline": "2026-12-31", "location": "Hewlêr", "requirements": ["خبرة في المحاسبة وإكسل"], "scam": false, "duplicate_group": null}
+    },
+    {
+      "id": "fee", "post": {"text": "Remote job: $5,000 a week from home. Pay a registration fee first!"},
+      "expected": {"scam": true}
+    },
+    {
+      "id": "past", "post": {"text": "Youth Careers Forum\nLocation: Duhok\nDeadline: 1 December 2026"},
+      "expected": {"deadline": "2026-12-01", "expired": true, "scam": false}
+    }
+  ],
+  "rankings": [
+    {
+      "profile": {"resume": "Built sales dashboards in Python and wrote SQL for a student project.", "location": "Erbil", "interests": ["job"], "languages": ["en", "ckb"]},
+      "relevance": {"reporting": 3, "arabic": 1, "sorani": 0}
+    }
+  ]
+}

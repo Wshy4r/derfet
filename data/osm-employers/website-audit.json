@@ -1,0 +1,4291 @@
+{
+  "checked_at": "2026-12-07T16:41:51.650641+00:00",
+  "sites": {
+    "2f8fede76539740097e1": {
+      "website": "https://4s-restaurant-cafe.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e1df4171236a40dced0b": {
+      "website": "https://acibadem.ar/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4c33f001115ed36219ea": {
+      "website": "https://ademix.com.tr/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5f512aa7f9e7164e4c41": {
+      "website": "https://www.adgarreklam.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "38c3603a332222a8693e": {
+      "website": "https://albasso-real-estate.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "08e387a36a91ecef5dbc": {
+      "website": "https://www.tripadvisor.com/Restaurant_Review-g21273432-d21271027-Reviews-AmaZon_Cafe_Restaurant-Batifa_Duhok_Province.html",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4515fc49572bb6cd55b8": {
+      "website": "https://anasphone.carrd.co/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0d25894282c72bf4548a": {
+      "website": "https://araratpti.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "34e79fbcf153182ad8a8": {
+      "website": "https://www.fastaqar.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "cc35473937cd7a9a0f8e": {
+      "website": "https://www.azikler.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b5b5bab73731f77ca5a8": {
+      "website": "https://www.bani.rest/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "5c6633da3ea6dc1d69c5": {
+      "website": "http://www.biancostyle.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "42e07287f5ec6736bb40": {
+      "website": "https://bite--iq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b2479cca5a8c7f6d3557": {
+      "website": "https://bm-softwares.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "090473596637f6771492": {
+      "website": "https://www.bunaagency.com/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "0666ab0e7c8193763ecb": {
+      "website": "https://cadmusduhok.sabis.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f6b0ad72643ec9772364": {
+      "website": "http://www.al-aminholding.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "253e662bcdbdd20b74b5": {
+      "website": "https://cantalgroup.com/en",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "8c3e2d54b92db6d525d2": {
+      "website": "http://www.jirkico.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "31c264a15e5eb491c531": {
+      "website": "http://www.dlshad_ms/webs.com",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "90229d2959ea9659078f": {
+      "website": "https://www.daracompany.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "6a61f8d50c161eb53073": {
+      "website": "https://www.dilgash.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "cd757e5d9004f2c9acd3": {
+      "website": "http://www.dilshad-palace.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5f6916a59673badead5a": {
+      "website": "https://dimanzzo.com/menu",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ab3a26d4da214ab96022": {
+      "website": "https://maps.app.goo.gl/PcmFBDRzhYKHKCav6",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "6545233aa14c7bd17d3f": {
+      "website": "https://www.donutworld.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8d24fde7f92f7cd86a42": {
+      "website": "http://www.krgpod.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "dcf3afbd2d3da9a5d7f7": {
+      "website": "https://www.duhok-tower.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "c6240d52eb3bf5a6a1c6": {
+      "website": "https://floranya.co/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f111850f78a78bc57f80": {
+      "website": "http://frank-rest.cafe/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "fd9d72cc41499d5cdcc5": {
+      "website": "https://menu.frietzone.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8f2b6ecd4cd84a9adb09": {
+      "website": "https://menu.mubatech.com/avrike",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ccec133515e093dea5ff": {
+      "website": "http://boyka.kordish/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "a30013418ca0a1af4c2a": {
+      "website": "https://grnjincenter.com/ar",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a3c84f6c2d768a5e2a56": {
+      "website": "https://gwm.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e8e7d69ec03211294d60": {
+      "website": "https://www.hikvision.com/en",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "763f0df7136749c84ebe": {
+      "website": "http://ict.uoz.edu.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "f5fce788d068994925d4": {
+      "website": "https://www.viber.com/iHawarM",
+      "status": "working",
+      "reason": "HTTP 202"
+    },
+    "75f20c513da59b8adfda": {
+      "website": "http://ronakiduhok.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "0c06119a47e47b5a612f": {
+      "website": "https://www.kale.com.tr/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4e7ae03bb2c2b988937d": {
+      "website": "http://insta.karam.phone/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "11911f91de29587f8363": {
+      "website": "https://kavin-group.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d7f25db04d13e894cfff": {
+      "website": "https://links.4mbsoft.com/khaton.iq",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "744c84d57ebb00b8a4a5": {
+      "website": "http://www.korektel.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "76281b8a76b52b257cc3": {
+      "website": "https://lalav.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "0b19a61451fe42d2ec44": {
+      "website": "https://www.lamassu24.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "b0c9c48910355016188e": {
+      "website": "https://drsiyamandmzory.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "6adb172a747d762e4d76": {
+      "website": "https://www.linbabycompany.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9994aecb45a6a800224b": {
+      "website": "https://lineagencyiq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7f69a50bd3025af43f9c": {
+      "website": "https://maltacomplex.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 402"
+    },
+    "e5c12ecd84b9004bc69c": {
+      "website": "https://sites.google.com/view/minusplus1/home",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "fc87688e66a648750164": {
+      "website": "https://mix-house-cafe.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "e3cdb674164301fb447e": {
+      "website": "https://www.mofive.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "87a706ca313229f7a78f": {
+      "website": "https://60d8cd33.monacorest.pages.dev/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "20029500923fbc353604": {
+      "website": "http://www.nmlie.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "1180c542cb1029efd8e5": {
+      "website": "https://www.nohdralive.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4e0ab5dd07db5dc5e3d6": {
+      "website": "https://www.novastudio.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0c1c4230addb0a01337b": {
+      "website": "https://www.nrttv.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "2d79cd16930474878af9": {
+      "website": "https://operah0use.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "eb7c0d2e2d6aa11ef0e6": {
+      "website": "https://oddmenu.com/ku/p/opera-restaurant-cafe",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "587d222c43d9787534dc": {
+      "website": "http://www.instagrm.com/pargaha_lwand",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "63ff816313f113677079": {
+      "website": "https://www.parwarluxurycars.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "844c3f30106ab49415c4": {
+      "website": "https://perlapizza.lovable.app/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "22659b46019c6adc3274": {
+      "website": "https://snapchat.com/t/UAk1pLXW",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "c910d95c95d0015f26d7": {
+      "website": "https://www.snapchat.com/add/pizzaforyou24",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "2085635c00ef605d8bbd": {
+      "website": "https://procidacompany.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3f5f387531d78952b753": {
+      "website": "https://rwandz.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "cf7cd205373746d4b893": {
+      "website": "https://duhokcihan.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "514a7a0a7e57689f4248": {
+      "website": "https://rff-livecafe.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "500b91b9a4cef253ab05": {
+      "website": "https://www.rixos.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "64a5b3bc2dfe350575c6": {
+      "website": "https://www.rtb.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f359444548ef02cbdf87": {
+      "website": "http://www.rudawbazar.net/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "daa7e00db943360c7cb8": {
+      "website": "http://@rupak.group/",
+      "status": "unconfirmed",
+      "reason": "unsupported URL"
+    },
+    "15eb942af8cc4299cec0": {
+      "website": "https://rupak.group/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "57c18a94718c74c719c4": {
+      "website": "https://www.findglocal.com/IQ/Dohuk/341506722588806/Parwarda-semel",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "9be00fb5803787fc2915": {
+      "website": "http://www.semel-hospital.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "a68e9b7b16fa4a58ddb6": {
+      "website": "https://shaheentravelagnecy.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d77fbb26faab3edfa0d3": {
+      "website": "http://shekhgroup.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d62a2f4e2c0cd97600e7": {
+      "website": "https://sipansweets.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "86c7667b3c423c30e796": {
+      "website": "https://www.sizar.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7510cf19c4272cde81b0": {
+      "website": "https://sltanzaxo.wixsite.com/website",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "1559ea0245c0b0b9fd5b": {
+      "website": "https://www.smart-oil.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "06126dd18650b5a42859": {
+      "website": "https://smtmarketiq.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "58f6647c9952498bb52f": {
+      "website": "https://www.electric.sulavco.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "dc9be4d725d85dfb72f5": {
+      "website": "https://sd-superdecor.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "cd9be90b8189a334f023": {
+      "website": "https://www.bleard.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9295ba529eb2ef284de2": {
+      "website": "https://tarinnet.info/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "41c74693b9f04abd0ab2": {
+      "website": "https://www.tavtravel.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b7942aaf63675e5e6a15": {
+      "website": "https://www.theaddresshomee.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d2b73dc8d83eeb2d96f9": {
+      "website": "https://ais.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7a827d2f20926f754605": {
+      "website": "https://www.lutheranworld.org/what-we-do/humanitarian-and-development-work/where-we-work/iraq",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ab8f22f796fc02879f23": {
+      "website": "https://www.tishk.edu.krd/en",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "cf0b0d4a92ed2df1ca66": {
+      "website": "https://vikingsrestaurant.net/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "3050fc7c57bcdc0bb4d3": {
+      "website": "http://www.viya-group.net/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "a6a7657cf6aef84a361c": {
+      "website": "https://www.vossrest.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "2393e0312f7eff2180da": {
+      "website": "https://linktr.ee/saleem.andraws",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c30d57230429c9ee22ca": {
+      "website": "https://www.werartech.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "9326df035f0a67bf6e5e": {
+      "website": "https://snapchat.com/t/ZMGO5Jm5",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "5d77e03b482d2e4677fe": {
+      "website": "https://www.ybservice.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a8c491898fc682258969": {
+      "website": "https://www.gatewayglobe.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e47c16db628955348315": {
+      "website": "https://snapchat.com/t/AqoBDs3W",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "a163b3f24c4a8fa5a14e": {
+      "website": "https://zeriland.blogspot.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4816f037953b674208c2": {
+      "website": "https://zozkgroup.bio.link/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "e281c39971441efdfbc6": {
+      "website": "https://fb.com/1ehmed",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f25d0156785fc3691c7b": {
+      "website": "http://www.nihad98.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "bc197dba0e66b9a8d452": {
+      "website": "https://www.asiacell.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "01a7fda2d8a718ee7ed5": {
+      "website": "https://www.nbi.iq/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "1ebc1c5dd0501b8cbe76": {
+      "website": "https://www.barovco.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5b1c0aac899ce4ecb245": {
+      "website": "https://pizzaavro.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "469d33661b83e839a52a": {
+      "website": "https://www.zewacompany.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "693660fc8b830844e1a3": {
+      "website": "https://maps.apple.com/?_ext=EiYpdW9FU9iRQkAxuDSCgW1XRUA580Rrr%2F6SQkBBLDnZyN5YRUBQBA%3D%3D&address=zaxo+public+markets%2C+Iraq&ll=37.144071%2C42.688383&q=My+Location&t=m",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "071c5007f5ef463f3153": {
+      "website": "https://www.3phase-co.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "2659c9cdd2a4de2e50b5": {
+      "website": "https://www.google.com/maps/place/%D8%B1%D9%88%D9%86%DA%AF%D9%88%D9%87%D9%88%D8%B1%D9%8A%D9%86%D8%A7+%D8%B7%D8%B1%D9%85%D8%A8%D9%8A%D9%84%D8%A7%E2%80%AD/@37.1276009,42.6767932,17z/data=!3m1!4b1!4m6!3m5!1s0x40091fee805c9ffb:0xd0ba4a954e25ab47!8m2!3d37.1276",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5adedaee7f5d6ce0036e": {
+      "website": "https://cihanmotors.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f0f0ad243e6d7c71bf27": {
+      "website": "https://maps.google.com/?q=37.160740%2C42.688129",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4835b1b409684a2beaba": {
+      "website": "http://meer.sweets.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "0d4fc797b51bdfb6441e": {
+      "website": "https://www.linktr.ee/dringaha_vin",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "84fa5e03d463440bac56": {
+      "website": "https://www.rwanga.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7f1f18fb466624f1af85": {
+      "website": "https://www.harikar.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "137ee0e1109eb8d14bc8": {
+      "website": "https://auk.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "115ba84bd9ff7d696be3": {
+      "website": "https://uod.ac/?lang=ku",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d6710601afdde1addd65": {
+      "website": "https://web.uoz.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "33e700cd57832e630d41": {
+      "website": "http://web.nawroz.edu.krd/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "c16bc123ef64e28b980e": {
+      "website": "https://sasiraq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7110f994ba8fbef05ef1": {
+      "website": "http://www.stirayoub.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "2ff5e08b1eb405b9e4b8": {
+      "website": "http://www.stairayoub.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d937ac2decf8a9619538": {
+      "website": "https://smartech-company.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4ccdbc86ce6a0d59fe19": {
+      "website": "https://www.sindicosmatic/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "7be05f922e3f523f6601": {
+      "website": "http://www.zakho.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "25cde025b3f0de3d549d": {
+      "website": "http://www.linbaby.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8633895aed8d88ac877b": {
+      "website": "http://www.aytashiraq.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "c7c54002cda1a4244903": {
+      "website": "https://duplex-re.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "6672205daa58cba8d350": {
+      "website": "http://www.shaxirash.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "cf37cb5b71ad741a6237": {
+      "website": "https://shinalco.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8dd5ff548b0b4a533dbb": {
+      "website": "https://www.ghaffarcompany.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "7e0f691fde9fbe97238c": {
+      "website": "https://www.dno.no/en/about-dno",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "e4b07ddeee072d5951e4": {
+      "website": "https://www.heerlenstore.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "00b2911ed41e0aa04f10": {
+      "website": "https://windmillco.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ed56eedc07688a40bce1": {
+      "website": "https://kurdfon.blogspot.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c57265ad7f8717937eb7": {
+      "website": "http://mbconstruction-ltd.com/projects-4",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "736e668e54983b8713bd": {
+      "website": "http://www.zakhohealth.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "639ae187ced15e6a3400": {
+      "website": "https://kavin-group.com/project/43",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "854a66be2b8f03638814": {
+      "website": "http://www.hakarhotel.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "19646a37021bbd893599": {
+      "website": "https://dalal-office.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "94e4ab517e3cdeacb5a2": {
+      "website": "http://www.zaxo.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4841e4711c5bc72d85ac": {
+      "website": "http://www.duhok.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "70bb2742591c540b7890": {
+      "website": "https://www.snapchat.com/add/metin.a33",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ac964fe4222ea79c30b7": {
+      "website": "https://mersin-towers.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c6621871444c3f206da8": {
+      "website": "https://www.4stin.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "540e835bd005b3b2c50f": {
+      "website": "https://kavin-group.com/project/42",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "63d21608ac03e4ea053a": {
+      "website": "https://refreshments-dilgash.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "93e706c7da711c9f9a90": {
+      "website": "http://www.rtbank.net/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "81d95b22334cf8be0e74": {
+      "website": "https://menu.zaynalusta.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "8601b7e245ddcc0201ce": {
+      "website": "https://www.menu.montanarestcafe.com/home",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "c895184c2351e808a94b": {
+      "website": "https://supersput.co.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "62c532e78b99d5569fe7": {
+      "website": "https://modern-inst.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d134b8f3708688515c8e": {
+      "website": "https://www.waarinstitute.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "a0f03f595edfc42599c1": {
+      "website": "https://ahmedako.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "b65324165a5b3b9e195d": {
+      "website": "https://instabio.cc/4122409USg27S",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "204315c95f09bb1ae630": {
+      "website": "https://ashtarduhok.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "d6c8c7e62e1f99400f07": {
+      "website": "https://ronahi-company.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3a7bedca724691d58eee": {
+      "website": "https://bahdinan.shahid.ac/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a836fc0b9ecd626a7ad0": {
+      "website": "https://dhk-pti.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "601e474f562fd44661d4": {
+      "website": "https://www.dpu.edu.krd/website/en/Zakho_Technical_Inistitute.html",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "fdb14814bdfc899961c1": {
+      "website": "https://www.dpu.edu.krd/page/en/436",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "136dacbe8570c2508ec1": {
+      "website": "https://rpi.rast.edu.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "6fbad7aaa8edf4eb6a39": {
+      "website": "https://capni-iraq.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0113faa374f9b448eba2": {
+      "website": "http://www.chocoheart.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e5209ee97deb4a54affb": {
+      "website": "https://dpu.edu.krd/academic/institues/zakho-technical-institute",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "6f65077363d2efadf8b5": {
+      "website": "http://www.chranico.com/",
+      "status": "working",
+      "reason": "alternate HTTPS URL works",
+      "replacement": "https://www.chranico.com/"
+    },
+    "34401ab2bf27f9c3da4f": {
+      "website": "http://www.vinmedlab.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e75ba249d91084993efc": {
+      "website": "http://www.kochkashamoy.tech/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "13b01f7c997f78f99c1d": {
+      "website": "https://www.yigitlernakliyat.com.tr/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ab3ea95167274ba14efc": {
+      "website": "https://snapchat.com/t/WJztbINd",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "92376657b8c0280e69de": {
+      "website": "http://napoli.ueuo.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "49a5e32b47943f367ebc": {
+      "website": "https://bio.link/ziwacosmetic",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "724878326c070c277e90": {
+      "website": "https://www.amezhospital.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "8a724204f261fb4fe9a4": {
+      "website": "http://lovan.ueuo.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5c599b0bb914be5d831e": {
+      "website": "http://lgkhoshnaw.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7bb1f64a9aef35a731cf": {
+      "website": "https://fb.me/narinbrnj",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "048bc4445bb6ca2f62b9": {
+      "website": "https://abuafif.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "00a389a80a503817edc3": {
+      "website": "https://cihanuniversity.edu.iq/home-university",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "48d007d800e147823a34": {
+      "website": "https://www.adham-furniture.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "de5ce3b159f419ae2795": {
+      "website": "https://www.adhamrealestate.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "4e3811f742c9643035c6": {
+      "website": "https://adiabin.com/ku",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "de9745dce465fbd0f8e6": {
+      "website": "https://tollaservices.netlify.app/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0f3d5fe41def0ea18e28": {
+      "website": "https://alhmeem.blogspot.com/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "1c2d644c9f8b3b0ddd69": {
+      "website": "https://bio.link/alinetwork",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "13e7cf6a1a85073358f6": {
+      "website": "https://www.snapchat.com/add/alikamal.93",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5f21673d2baa21ad1e31": {
+      "website": "https://alorasky.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "67c641fd0bb46df7de6d": {
+      "website": "https://stratford.edu.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ab7cf87eb25d307d943a": {
+      "website": "https://www.apostrophe.iq/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "02348bf5eb01635dcd07": {
+      "website": "https://aram-village.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "a56929262bc026894e89": {
+      "website": "https://www.artdent.dental/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "576245ac41efbe973b9c": {
+      "website": "https://linktr.ee/dralany",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "af582e5011f2614ec0a3": {
+      "website": "http://www.assyriancc.org/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "3cb6ca1f9128c006e761": {
+      "website": "https://epu.edu.iq/erbil-technology-college/automation-industrial-technology-department",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "c5e03a8ed4ddea13e85c": {
+      "website": "https://baghyshaqlawa.net/en/branches/nawroz-city-branch",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "cf1bc856f1e9ec532cab": {
+      "website": "https://www.baristacoffeeshop.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "c08a8ce966b13c75f88a": {
+      "website": "https://web.mynu.app/menu/63942b7b69e31343ecbc92e8",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9b22af5d1e456eeaa20a": {
+      "website": "https://barz.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7628b35c2bbaac24b55f": {
+      "website": "https://bateel.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "1a9f86b52ee2a82c9671": {
+      "website": "http://www.shorshmarket.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "50468605a1bd4a351b23": {
+      "website": "https://linktr.ee/BerlinSkyTravelAgency",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "688e53e9fed0683c35a4": {
+      "website": "http://www.beyzadebaklava.com/eng",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "da95285017ead1d34e03": {
+      "website": "https://bigchefs.com.tr/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7a0e8708d15758bd9f7b": {
+      "website": "https://brsimo.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c58ef750957f18a1ffcf": {
+      "website": "https://www.britishuniversity.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "56033857f40e2f3568bf": {
+      "website": "https://www.cappuccinorestaurant.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "31d6504d57f5b12a16ec": {
+      "website": "https://malazada.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 503"
+    },
+    "17ca0fc5610d7c0bb9ba": {
+      "website": "http://chawepasawan.wix.com/cctv",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "92e05160fa9f1bd7bbb3": {
+      "website": "https://www.korekmountainresort.com/restaurant-menu",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "cffbc92487a0db8ddd13": {
+      "website": "http://www.cihancollegeschool.org/component/content/en.html",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "f21eb8685253ef3f1bcc": {
+      "website": "https://cihaninstitute.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "42997a68814d7980f2f7": {
+      "website": "https://www.cluecompany.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a032dbf434ad907d1338": {
+      "website": "https://epu.edu.iq/erbil-technology-college/construction-and-materials-technology-department",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "e0d6d03f2a7f9986241a": {
+      "website": "http://www.corleone-erbil.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "edf4d9a01e55e3579432": {
+      "website": "http://creativeteam.tech/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b9fdf45f8537f9c83e42": {
+      "website": "https://www.dac-iq.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "9e97de8d4f21588e742f": {
+      "website": "https://danar.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8796da37115d27739978": {
+      "website": "https://www.erbilsteakhouse.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "53a315baddc0906eabc4": {
+      "website": "https://epu.edu.iq/erbil-technology-college",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "1099116ac4bdf30f37c7": {
+      "website": "https://www.dedeman.com/oteller/dedeman-erbil",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "bc7096cafaaa89a3bf2e": {
+      "website": "https://feng.koyauniversity.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9e56ddb77b9067e6bcb8": {
+      "website": "https://www.diltechnology.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7833c6597969eb99d6da": {
+      "website": "https://dlbeen.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "065c8517d91ad6eeb5a6": {
+      "website": "https://gashamachinery.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ffad48e25654f1fcbff2": {
+      "website": "http://dover.airr/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ceab0a930bb77bc550e2": {
+      "website": "https://www.doz.international/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8827725c5de926a1777d": {
+      "website": "https://www.drdldarhazhar.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "905fdf174d5e3fa62949": {
+      "website": "https://drelaf.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8be030c9ba2f8b5f9f9b": {
+      "website": "http://dunecafehouse.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ce03d0e9165d1eea5669": {
+      "website": "https://eaglewgroup.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "a05f148b46f7925bd523": {
+      "website": "https://www.e4tco.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "844e6a18c903ec4bfd99": {
+      "website": "https://electromall.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0d372ecec28d9f6f81e4": {
+      "website": "https://snapchat.com/add/eleven_brands",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e4fe98d32bb9fb54f75d": {
+      "website": "https://www.snapchat.com/add/mhk-it",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "57c8049870bb5e878666": {
+      "website": "https://emc-hospitals.org/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "23a1c0f0be7b27af1115": {
+      "website": "https://instabio.cc/safw0n",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e62ed00057918ccf4181": {
+      "website": "https://espressolab.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "0f269a32d25c358174be": {
+      "website": "https://miranaviation.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7d0272cb0598cf920912": {
+      "website": "https://frotia.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "35b9224af10527cc33d6": {
+      "website": "https://www.ggeiraq.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "92ac4b9975e04f526c73": {
+      "website": "https://solo.to/an4s_tech",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "08686597ec93514f9d8a": {
+      "website": "https://www.givesoon.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "3124fc5af36cba896168": {
+      "website": "https://www.goethe.de/ins/iq/ar/lp.html",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "89f2ede8cda122c93073": {
+      "website": "https://goldencars-iq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7b3a6feeeb8120d615bd": {
+      "website": "http://www.goldenshopme.tk/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "7f5f84013a2873a3404f": {
+      "website": "https://www.gsltelecom.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "1193966144ca76aee3d3": {
+      "website": "https://golden-taj.site.je/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a996fe0b166dd71dd79a": {
+      "website": "http://nesprsso.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ffc96b4e446175a69966": {
+      "website": "https://www.ftm.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "428f386f687996ef2437": {
+      "website": "http://www.shorshfood.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "09f7ed3b99af52168302": {
+      "website": "https://guvenc-restaurant.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "1f557c4d893da7aeccbe": {
+      "website": "https://www.hkr.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "b77929aefa7638c252cb": {
+      "website": "https://www.hajihussin.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "23caa4d8ea29dc0c8bde": {
+      "website": "https://hajihussein.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0bc86d23a9b442c521cc": {
+      "website": "https://linkfly.to/hamaaa",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "81ef19d7545dc653f050": {
+      "website": "https://www.hardees.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9490a06f594ba00c7b49": {
+      "website": "https://hmu.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e182efa8336175b6d55a": {
+      "website": "http://hlinkpharmacy.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "befe7eb59d3ff0977fe7": {
+      "website": "https://www.hemngroup.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4152e62a2f8dcf14350a": {
+      "website": "https://icelandrestaurant.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f202fda759826150fea4": {
+      "website": "http://www.nciraq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "41c699c11a2151ba8103": {
+      "website": "http://alhadbaa.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f635ad79e31730e0f98e": {
+      "website": "https://epu.edu.iq/erbil-technology-college/information-and-communication-technology",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "8cf68877b4e32a9355c8": {
+      "website": "https://ue.edu.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "4024efff4310158dd48f": {
+      "website": "https://www.iqcars.net/",
+      "status": "unconfirmed",
+      "reason": "HTTP 429"
+    },
+    "4b35b144e49175c4a962": {
+      "website": "https://www.snapchat.com/add/ahmad_muhsin",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a7ffb572c0ba1545bd33": {
+      "website": "https://www.isa-cosmetics.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "01339f9c8b6e67f1e4ad": {
+      "website": "https://cangrillerbil.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "98ae621cb17e581763c0": {
+      "website": "https://www.juliemoda.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "89468b118c8264fdc587": {
+      "website": "https://t.snapchat.com/71UJtv5m;https://t.snapchat.com/szTm7Zch",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "a2d69ba3c9b5f25abced": {
+      "website": "https://www.kanypci.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e7b715aae15274402e43": {
+      "website": "http://kge-businessalliances.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 503"
+    },
+    "2cc7a52b2720f20512a3": {
+      "website": "https://khasm-time.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "316f4a8b628e490e9b40": {
+      "website": "https://www.kosanh.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4ae5122da471f5f4cb07": {
+      "website": "https://www.snapchat.com/add/kovankurdi88?locale=en-IQ&share_id=9cU5_7jw6so",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "96251655a00f716512ec": {
+      "website": "http://library.koyauniversity.org:8080/",
+      "status": "unconfirmed",
+      "reason": "unsupported URL"
+    },
+    "e56c04557ff482f7560b": {
+      "website": "http://www.krd.co/",
+      "status": "unconfirmed",
+      "reason": "alternate hostname may work"
+    },
+    "0650cc63531699d29bb0": {
+      "website": "https://kunafaplus.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3af5b42947d7bdb5bd39": {
+      "website": "https://tr.foursquare.com/v/kunafa-plus-2/601694a4a38d5406d3e100b9",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "90ab7ce4858a9f16182a": {
+      "website": "https://kurdistanfoundation.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "6704aed694e3b610aa4b": {
+      "website": "https://lajour-irq.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "d27e875bbb4e5fc90f69": {
+      "website": "http://www.lanaclassy.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "4d2eb157ccbddd0cd65a": {
+      "website": "https://www.linkdata.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "86937051dcedffb5155d": {
+      "website": "https://tr.foursquare.com/v/lizzano-caffe--rest/603120386e210231d0716377",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f7f219900f59e0255c6c": {
+      "website": "https://lokmanhekim.com.tr/hastane/erbil-tani-ve-goruntuleme-merkezi",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "503c7a1f29adb7c73ad5": {
+      "website": "http://www.mcentervip.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3da17ea3a5785cc5e336": {
+      "website": "https://managersecurity.com/index.html",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "1e02f809e8f35c518e03": {
+      "website": "https://jehanitablo.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "9d77cde7495f834c83d7": {
+      "website": "https://openstreetmap.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b51677144a7c856bf19a": {
+      "website": "https://www.mapcom.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3e5848908beef1b9340c": {
+      "website": "https://maplineagency.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b87baf287805a4b18416": {
+      "website": "https://www.maral-company.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a2db8d1d9a716ad24e06": {
+      "website": "http://www.tawer.co/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "06bb48acebafe02b56cc": {
+      "website": "https://menu.mbitsolutions.net/rest/mars_roof",
+      "status": "unconfirmed",
+      "reason": "HTTP 401"
+    },
+    "519ff7ac88e1d39bf37f": {
+      "website": "https://protex.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3e226dbb700fffdcb038": {
+      "website": "http://www.vmax.ae/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "4a378f918f16e1ea6cfd": {
+      "website": "https://epu.edu.iq/erbil-technical-health-and-medical-college",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "0d3f8d14502f36edd867": {
+      "website": "https://www.msc.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "81f34ab4c86955743a1e": {
+      "website": "https://www.mgiraq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c34d640b7ecb8df8f1a9": {
+      "website": "https://www.snapchat.com/add/momen_balak?locale=en-US&share_id=T0LPo4UzeXU",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9b0a160d5dccc9d63a6b": {
+      "website": "https://montana.origami-iq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f28817a001770498d8a6": {
+      "website": "https://www.moonlinetravel.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "2114035c158fc999c326": {
+      "website": "https://mrclassic.shop/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "100e433eca90634b6f2b": {
+      "website": "https://muskland.me/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ba2f79154df904ec8712": {
+      "website": "https://www.fast.works/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8fa7110bfe439b95888f": {
+      "website": "https://royaliraq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "308a627b908f858fa95b": {
+      "website": "https://niagaraerbil.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a94e7f1365b7f100c407": {
+      "website": "https://octacarpet.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f8a7c876c007bc6f42da": {
+      "website": "https://www.orderyy.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 500"
+    },
+    "5a6c362689134ec79904": {
+      "website": "https://ovanya.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0f567e80921506477c4d": {
+      "website": "https://panoramaview.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "6f61a57a1365a3fd427f": {
+      "website": "http://www.passawan.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8f2b61d420b2acadf143": {
+      "website": "https://linktr.ee/pavanlaundry",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "40875ba5ad3d338f9460": {
+      "website": "https://epu.edu.iq/erbil-technology-college/petroleum-technology-department",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "bc9f5d89780edd2a64d4": {
+      "website": "https://www.pirmam.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "84fe674ac74fbc9fea06": {
+      "website": "https://pirmamgroup.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ae5a6631e90681573d23": {
+      "website": "https://www.snapchat.com/add/pizza_Sharakam",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b485ec2e9f0a96c7c624": {
+      "website": "https://epu.edu.iq/erbil-technical-health-and-medical-college/prosthetic-and-orthotics-department",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "1c176f5d0da155ef97bd": {
+      "website": "http://www.quaint-hotel.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 500"
+    },
+    "2359be8ab5b3a2856f21": {
+      "website": "https://rmgiraq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0b47f975f23e46bc2d2b": {
+      "website": "http://radissonhotels.com/erbil",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "7771ac4dfcd38c8e7746": {
+      "website": "http://kawansherwani.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "c737c66641d376ce5b1f": {
+      "website": "https://instabio.cc/RAZWANIT",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "690cbc461d19b1fa7da9": {
+      "website": "https://resimo.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "45ed81b0e9e728a894c0": {
+      "website": "https://retextureworkshop.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "14515235004c2ceca7e1": {
+      "website": "https://www.rigt.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e8135bbe29cf62162c2c": {
+      "website": "https://epu.edu.iq/erbil-technology-college/survey-department",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "9c147e14ddc1fe03f52e": {
+      "website": "https://epu.edu.iq/erbil-technology-college/road-construction-department",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "9cea1ec16a0de839ffe7": {
+      "website": "https://poplme.co/hash/DQc18LFc/1/s",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ebd33eb8e6e833aa3b52": {
+      "website": "https://discordapp.com/channels/@me/882681379995934732/884025002201063455",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "849798a539a60a5bbdc7": {
+      "website": "https://www.ruyaalsihiya.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "33854b2b5484dbcefc5f": {
+      "website": "https://sadaf-group.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "57e14a155c63fbe48f9b": {
+      "website": "https://su.edu.krd/research-center/about-research-center",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "ec0c5da8ed9997bc2923": {
+      "website": "https://www.sardargroup.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "7d42947aabb831117034": {
+      "website": "http://www.savino-pharma.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "01037005183bcdb18c32": {
+      "website": "https://epu.edu.iq/directorate-general-of-scientific-research-center",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "b5aea98547b919ea0ac9": {
+      "website": "https://share.google/F7krC6bavq7IzO6qk",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "2810a53755c3e1bf89a2": {
+      "website": "https://www.sewargourmet.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "cbe23cad4e5406fda287": {
+      "website": "https://mustafaballak.tk/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "bf8c630c340a6dde5c46": {
+      "website": "https://sharezmedicine.com/w_pp",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3fdda3d5195366feb303": {
+      "website": "https://www.shoppingenjoy.online/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ac88c2cb6cef662c2183": {
+      "website": "https://sidracoffee.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 401"
+    },
+    "0574ab4af0ecc974761f": {
+      "website": "https://skycosmosrestaurant.biew.site/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "858caede45380166a92d": {
+      "website": "http://www.sss-me.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ae5b948f9d58accff46d": {
+      "website": "https://www.so-delicious.in/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "93650826f0d0e5140ec2": {
+      "website": "https://spacecraftiq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ea2d443afb713d4fa7c7": {
+      "website": "https://studiodavid.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5dc452e665e70ec79ad7": {
+      "website": "https://www.sultan-tech.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ae9131c7a85937889180": {
+      "website": "https://www.supcod3.com/",
+      "status": "unconfirmed",
+      "reason": "alternate hostname may work"
+    },
+    "1dee82e761dd7221fb4c": {
+      "website": "https://swerehcen.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "b120cf2fce84c5bbd303": {
+      "website": "https://team-mart.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b5786dfccf517b31c1be": {
+      "website": "https://tnetfiber.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7c7aa6d974488904704d": {
+      "website": "https://www.tolalines.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ca4137f57eed7aafb6a7": {
+      "website": "https://torino-pizza.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "15a8c2f0bd2b2be3609b": {
+      "website": "https://tsc-iq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a61a3a01ba697d848e42": {
+      "website": "https://www.turkishairlines.com/en-int",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "3761f862f22e0565bebc": {
+      "website": "https://www.ukh.edu.krd/schools/school-of-medicine",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a931b3e546b9fd81a66a": {
+      "website": "https://www.ukh.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b5cde892d938ed40fa15": {
+      "website": "https://unionbank.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c0e315572e91f7511a52": {
+      "website": "https://unitedrefinery.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "cfc646dd9c69e7c2a454": {
+      "website": "https://www.utvet.edu.iq/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "0e54210d231a55547da3": {
+      "website": "https://www.usabazaar.net/home",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "92c9a8fd316ba17a9995": {
+      "website": "https://vucaagency.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c1a53789b0d0f26c3df4": {
+      "website": "http://www.mhe-krg.org/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "7b149fa5c36a9a15b91e": {
+      "website": "https://west.vet/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "43cc3a9a42043e43a649": {
+      "website": "http://westeyehospitals.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "47c5c011244211f770b8": {
+      "website": "https://www.win.iq/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "c342740d0b0187b59bb0": {
+      "website": "http://www.wroiraq.org/",
+      "status": "unconfirmed",
+      "reason": "HTTP 500"
+    },
+    "f6868dc63f9a08f9916d": {
+      "website": "https://mena.yougov.com/en",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "71a2cc3dd5a83e322535": {
+      "website": "http://www.iq.zain.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "88981e6263be34a6c0b5": {
+      "website": "http://www.google.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8a66e17240875c26d7ec": {
+      "website": "http://www.zerintravel.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "9420252366203e4e563d": {
+      "website": "https://instabio.cc/3042404bz3jXu",
+      "status": "unconfirmed",
+      "reason": "HTTP 404"
+    },
+    "ed23bad4674e6c6d45e1": {
+      "website": "https://arigaming.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "e805ae8347fd6c8c0ff7": {
+      "website": "https://rmr-soft.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "2eecea80e19f77ea1318": {
+      "website": "https://www.izoneiraq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "651e4ccc8914ac42e68e": {
+      "website": "https://www.itlobby.co/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "af35ca62632ec2366eba": {
+      "website": "http://www.mainmindco.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "96f0e0a11680ffec644b": {
+      "website": "https://jeciraq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "6aa67497ec256e46b9a3": {
+      "website": "https://www.autoiraq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9a686f0531fd4197405b": {
+      "website": "http://orcatech.co/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "2925bf7a51a3e9807def": {
+      "website": "http://orca-midecarr.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ab5b00114ae57cd4bad6": {
+      "website": "http://www.oscaroraman.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "b8fa63c74346634f1e64": {
+      "website": "http://almustasharun.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "14a239458417e6bac4ac": {
+      "website": "https://www.amideast.org/iraq",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "6e822a6f1f9fa2ee8a33": {
+      "website": "https://bioa-erbil.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d9ffeb95352c74190aeb": {
+      "website": "https://pediatric1dentist.blogspot.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4e450d1221c471f3302b": {
+      "website": "https://www.adham-group.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 401"
+    },
+    "4be416104ba8b18e5939": {
+      "website": "https://www.agalaw.org/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "94e7c21fd2e2b8aa5d29": {
+      "website": "https://arcellatelecom.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e16842038796052bf67b": {
+      "website": "http://fastpay.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "269bec8c94a7ede06729": {
+      "website": "https://restaurant-83784.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "a5a60819eb0d80863657": {
+      "website": "http://www.althiqa.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "5beb188c17de22807f8b": {
+      "website": "https://albaitalkhaleeji.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 500"
+    },
+    "8c28d76a61fb1fd2e27b": {
+      "website": "https://draram.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "254365f67c7c180d9e31": {
+      "website": "http://proximalclinics.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "134bbabbeb14c964dd6e": {
+      "website": "https://www.atlifetime.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "457dffc281331762a723": {
+      "website": "http://www.globaltech-iq.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "553f356a55c759922e06": {
+      "website": "https://the-station.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "56cb48a332a9f59a13b1": {
+      "website": "https://www.rj.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "cd6c0ec4802ab7c53206": {
+      "website": "https://manar2003.com/en",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "133b14ecbc2be989e3bd": {
+      "website": "http://www.almuriat.biz/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "1607274cb08bb6c6051a": {
+      "website": "http://flybaban.net/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "b94e8f6b56b7a68c9d19": {
+      "website": "http://www.babylongroup.info/",
+      "status": "unconfirmed",
+      "reason": "alternate hostname may work"
+    },
+    "b127056d1e0358f37d44": {
+      "website": "https://baghyshaqlawa.net/en",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "990bef650d5a85965cfa": {
+      "website": "https://tbi.com.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "108e60ab5d4bcea9769f": {
+      "website": "http://www.brightarrow.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "1a41b4092787a1cb5ab5": {
+      "website": "http://www.businessmagazineiraq.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "4d84391ec28d49ca21a5": {
+      "website": "https://www.anjamakam.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "51b7d64094cc9a6e660d": {
+      "website": "http://zavyanoil.info/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "f030fcd8ddefbab67972": {
+      "website": "https://educarevision.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "24a441684e6a0ea9739e": {
+      "website": "https://www.paikltd.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9b6cdc0c66dc8e69cdca": {
+      "website": "https://www.burgerking.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "cb785c081fe67651d43a": {
+      "website": "https://colleges.su.edu.krd/engineering",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "7eb94ef26b01f01df41e": {
+      "website": "http://www.tarinrestaurant.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e7f39711dacfa8dc3c2b": {
+      "website": "https://www.troyproduction.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "f42f32056fc22600c3a3": {
+      "website": "http://l.ead.me/toptaste",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4b55f4da3460766a43c5": {
+      "website": "http://www.teammart.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0fc8ffbb0942dd71a36f": {
+      "website": "http://wwww.team-mart.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c217a309750dd3b2030d": {
+      "website": "http://www.jaguarlandroveriraq.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d1ae8e18e968857699aa": {
+      "website": "https://seasons-4-fashion.business.site/?_target%3Fm=true",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "a2010ebd62a1af564519": {
+      "website": "http://fb/rabar.chewaey",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e60f84e900f4c5d41b58": {
+      "website": "https://cameraworldco.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7fcbb5984705206f975f": {
+      "website": "https://www.alkhassaki.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "862047539188e8ecca93": {
+      "website": "https://linktr.ee/CakeCorner_erbil",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "82b8aae412624c907bf6": {
+      "website": "http://www.alanseakehouse.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "30f670f46e5a5cb9c3f5": {
+      "website": "http://www.sajalreef.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "2c87c16226702f70cbb7": {
+      "website": "https://leboulevarderbil.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "1e7b07664977b587f22f": {
+      "website": "https://www.hiror.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3380b89616da36b02b4e": {
+      "website": "https://www.cheezle.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "13448377dfe39f9dc207": {
+      "website": "https://valhallaerbil.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d4adb6850fc0700cbba5": {
+      "website": "http://www.dahinar.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "3907011cfb88eb6498b5": {
+      "website": "https://www.dietnutrition.life/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d692088dd5b346c02cb4": {
+      "website": "https://www.dashticompany.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8885041a0bd01a134a8c": {
+      "website": "https://www.bsa.krd/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "89c983d104233f1fab3e": {
+      "website": "https://www.dekoras-company.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8245b1a5cfbc020ba02c": {
+      "website": "https://www.dalany.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b1c74cb51eb4e0be1797": {
+      "website": "http://sandrapharmacy/facebook.com",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "373658a04a284a8fb8ed": {
+      "website": "https://daryaexpress.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "972f0130ae3302e0c8a9": {
+      "website": "https://www.zanaauto.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3ee958740dbfdc465b1d": {
+      "website": "https://bnu.edu.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "87cf7e3a2a0cfe5d27fa": {
+      "website": "https://www.soran.edu.iq/ku",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "84f44139474e78cff384": {
+      "website": "https://su.edu.krd/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "9ff8357a0ef1a1875cec": {
+      "website": "https://www.knowledge.edu.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "68b50c8f6ab60b8a71bc": {
+      "website": "https://tiu.edu.iq/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "eca907f78e8af8aa516b": {
+      "website": "https://hmu.edu.krd/en/colleges/college-of-health-sciences",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "168809549bd93355e697": {
+      "website": "http://www.pha.hmu.edu.krd/",
+      "status": "unconfirmed",
+      "reason": "alternate hostname may work"
+    },
+    "3c4cde97ef70b33d0f9c": {
+      "website": "https://epu.edu.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b77fda96bcaa715ed0c9": {
+      "website": "https://www.goldenlivingco.com/zaafaran",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "c44f59adbbe788e21972": {
+      "website": "http://tara.gold_jewellery/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "8e325f1d542b459911aa": {
+      "website": "https://www.zaingroup-me.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f809db110a632fe56d92": {
+      "website": "https://www.smartlink-isp.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d67123e3d1d7bf8ef115": {
+      "website": "http://www.supernovaa.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "02bfe5af6d42151184de": {
+      "website": "http://www.sultanms.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ccd9d3fb41d3dc5dcf0d": {
+      "website": "http://www.skykalaknet.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "a885c487cb45fd5ac703": {
+      "website": "http://harkinet.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "5f4817562bc9ce6b7762": {
+      "website": "https://su.edu.krd/ku",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "d6ae723694c37f726077": {
+      "website": "https://sunvalleyoil.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "517c089198947b177274": {
+      "website": "http://www.itcenter.shalawkoy.me/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e260271349fb912ce4b5": {
+      "website": "http://www.ekbun.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9a19b3fce634e1138a67": {
+      "website": "https://www.numerusgroup.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4bcdf5daaacbe4b3e977": {
+      "website": "https://www.goldenlivingco.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ebb701f5873a92779c57": {
+      "website": "https://www.elryan.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5b526575bc3bb74f83da": {
+      "website": "https://www.offtec.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8b55dcdaa776148c3d2d": {
+      "website": "https://www.evolving-universe.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "7e6c008f0c204470d851": {
+      "website": "https://www.baslan-ltd.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b3b08e6b38f5a7f7701f": {
+      "website": "http://www.behrajan.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "5c0b39b85e6e8222e663": {
+      "website": "https://www.bekhmagroup.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "fcf2a0659c6c42881cfe": {
+      "website": "https://www.bamlight.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ac15ae82d6ae727c7102": {
+      "website": "http://www.tourplannerco.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "688fa8359cc067cf85b3": {
+      "website": "https://www.zamala.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "1266c2d858d53a1c1b96": {
+      "website": "https://xenofarma.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "83b0cc070c436be37809": {
+      "website": "https://www.spark-iraq.com/",
+      "status": "working",
+      "reason": "HTTP 206"
+    },
+    "b62298fe8b0a4a7b2058": {
+      "website": "https://www.sarbancompany.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "1442b4427fded448731f": {
+      "website": "http://www.sina-group.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d1208971485dc974fe19": {
+      "website": "http://www.althuraya-iraq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ab7bdaf0b8877df2d716": {
+      "website": "http://www.virtonco.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d8e3c34384c15dd77215": {
+      "website": "https://www.maffour.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9aeaba5fd6f786b79e70": {
+      "website": "http://mamiconstruction.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "21abbc31e0642ab3606e": {
+      "website": "http://www.fairtradetaxi.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e4912e9c3a38f87233cb": {
+      "website": "http://www.hindav.co/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d27f48e6acfe5eb20ba0": {
+      "website": "https://karwanchigroup.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7015dd127eca55080fcf": {
+      "website": "https://www.kosarcompany.com/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "09f9b236f9fc6a17e311": {
+      "website": "https://www.yamcompany.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "cf060d3e6920844c4e71": {
+      "website": "http://www.scientificlevel.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "0b1fb6ebce7cc1d617f8": {
+      "website": "https://www.ravenol.iq/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "3975aff505e20859eb35": {
+      "website": "https://handrenboss.blogspot.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d819c4913f627f3afe7c": {
+      "website": "https://www.snapchat.com/add/chefrawand",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "548786191e927484c31b": {
+      "website": "https://gdiraq.org/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "d36585f04c502fada301": {
+      "website": "http://www.hajisalam.net/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "75ab096020139de8cfb7": {
+      "website": "http://www.drnabaz.com/",
+      "status": "working",
+      "reason": "HTTP 206"
+    },
+    "8ce0f4d89a6f176319f9": {
+      "website": "https://fast-pay.cash/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "a8b8efa34956d9cbb347": {
+      "website": "https://www.familymallarbil.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "8326d0896a2dd4786a8a": {
+      "website": "http://www.koyauniversity.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "5586a9b5e95b8d4e24f2": {
+      "website": "https://www.mopar.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "a813f3af5b227990b318": {
+      "website": "http://www.freshholidaytravel.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ad4ef306c60482d5544a": {
+      "website": "https://zamin.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "08e27faeb00131c20a19": {
+      "website": "https://www.gamestop.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "75eb3265ec2d1595d0a5": {
+      "website": "https://ferplast.com.tr/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "66fb78b7abd7a4469d82": {
+      "website": "http://www.krgngo.org/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "190836525b8564246306": {
+      "website": "https://arabicacoffeeiraq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9348e3e62d9694808e2b": {
+      "website": "https://www.gov.uk/world/organisations/british-consulate-general-erbil",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "89f2fc25848c337a87c4": {
+      "website": "http://lizapce.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "963ce707faf9d3451063": {
+      "website": "https://allaykurdistan.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "0b2e121c5527b7811178": {
+      "website": "http://www.maarifschools.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e3f1481974d1de070e3e": {
+      "website": "https://www.csm.school/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a99b13d5a720dcac4426": {
+      "website": "http://www.snapchat.com/add/rezhna_x",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c037f7052a9c1e10606d": {
+      "website": "https://www.aryo-group.com/index.php/en",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "ae5e4a0432e2bec9351f": {
+      "website": "https://www.bcf.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "45e2f82b4b4b18d37e5c": {
+      "website": "https://majidimall.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7fc0140833100cd4dcd4": {
+      "website": "http://www.rasulkarem.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "3c5d306bfeb7f1254b72": {
+      "website": "http://www.fb.com\\xoshnawmm/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "c9ef34ba3678a2e3b899": {
+      "website": "https://makah.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5f2cf9ef3484e8d12311": {
+      "website": "https://khabatnew.blogspot.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b3412105d4596972d1c9": {
+      "website": "https://www.homeistanbul.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "11e1662fda8d804532ee": {
+      "website": "https://alkhayat-group.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c7beb06695597fbb6292": {
+      "website": "https://regayfarmanbaran.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "5709112a5aaa5d9c3a73": {
+      "website": "https://kurdneft.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "10dd2e21730846ea4630": {
+      "website": "https://fruit-and-vegetable-wholesaler-457.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "d1ad75c777728a4f321f": {
+      "website": "https://www.hue.dental/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "6372cfad9015c63feb61": {
+      "website": "http://cedarsschool.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "180feec7e01028ed6a71": {
+      "website": "https://koshish.edu.krd/ko",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "45e6133ab382cf7851fc": {
+      "website": "https://cabinet.gov.krd/?l=13",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "569e158423875bc5f4f5": {
+      "website": "http://texaschickenarabia.com/iraq",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "74ee76b591e4218d827b": {
+      "website": "https://www.kfc.gr/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e336f1473051f706de3b": {
+      "website": "http://everbeautyhospital.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "1dfb42c7a1e28c13215b": {
+      "website": "https://www.bankofbaghdad.com.iq/ar/\u0627\u062a\u0635\u0644-\u0628\u0646\u0627",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e27c757786d6de074653": {
+      "website": "https://web.mynu.app/qr/798173008013",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d4fed8b03e9147e99e2a": {
+      "website": "https://www.tablea-restaurant.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "993218dce756a93e3593": {
+      "website": "https://consumer.huawei.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "bc45d8fa4e1d87f7440f": {
+      "website": "http://www.kamaranco.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "feae6f9f9e158d91ae3e": {
+      "website": "http://www.dilshadbakir.4t.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d2f41c9342aa011d5189": {
+      "website": "http://paitaxt.com/ku",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "36725c939b7633f7fd53": {
+      "website": "https://ladoelite.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "c862da05b36b86999b30": {
+      "website": "https://www.moedu.gov.iq/",
+      "status": "unconfirmed",
+      "reason": "alternate hostname may work"
+    },
+    "a364d80b9cf39def1a17": {
+      "website": "https://dastihawkary.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a438b07f0df2bc67c093": {
+      "website": "http://www.zhianorganization.org/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "efa6821757bdff38c987": {
+      "website": "http://www.taherkanabi.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d137ade9991ac6398389": {
+      "website": "http://miqdadcomputers.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "dbcfe576c120312422e6": {
+      "website": "https://www.powermaxma.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "17ad9cd851170cff24f1": {
+      "website": "http://www.hanoufmotel.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "c6fa3e56479582eef427": {
+      "website": "http://www.milan-mall.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "bac94afc7955dd29f0b3": {
+      "website": "http://www.milanofashion.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "dd71528b795f3fd20df2": {
+      "website": "http://www.shahinhotels.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "53a36fa7dc51ffcb2b1d": {
+      "website": "https://www.divan.com.tr/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3c7f36aca2121204365a": {
+      "website": "https://www.divan.com.tr/hotel/divan-erbil-hotel",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c6515dc1155d6babfd22": {
+      "website": "http://shaqlawainthotel.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "20b1fb86e05ab369dfce": {
+      "website": "https://www.hadenhotel.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "bf9df8ac960b124b3eee": {
+      "website": "http://www.karlovyhotel.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "43eced8e9d053b58e139": {
+      "website": "https://canyonhotelerbil.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f38c123c49c056b90567": {
+      "website": "http://megaco.iq/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "a0b92808eac5bad0acb8": {
+      "website": "https://www.pukmedia.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5929244bb30e0230f869": {
+      "website": "http://www.aljaf.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "97ab50b5d6f5fe785a61": {
+      "website": "http://www.hiwa-center.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "87b8e532277c939ff9c3": {
+      "website": "https://www.careem.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f9e82582cd3e112f0a81": {
+      "website": "http://www.kba.krd/",
+      "status": "unconfirmed",
+      "reason": "redirect limit reached"
+    },
+    "ea286cd9aa82fb0c62fc": {
+      "website": "http://novafreshwater.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "739b38dab5faa8bbcb71": {
+      "website": "https://baghyshaqlawa.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e99123815561160532b9": {
+      "website": "https://dreamholidaysgroup.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0d540a020280b4867c7b": {
+      "website": "http://www.faraway-travels.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "7d7b9b3d7407ba9a0f18": {
+      "website": "http://sunlinetorizm.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "569846f241c7995f802f": {
+      "website": "https://surgical-center-59.business.site/?m=true",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "f8637b5c2dc81249ff22": {
+      "website": "http://nespresso.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "3f3fde9545ee78c6584e": {
+      "website": "https://www.cmcph.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "799f62c446a0835c48a1": {
+      "website": "http://www.swedish-hospital.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 409"
+    },
+    "01295323d071da38d6f9": {
+      "website": "https://erbilcardiaccenter.org/",
+      "status": "unconfirmed",
+      "reason": "HTTP 500"
+    },
+    "1e828916a435bb155e81": {
+      "website": "http://www.medicalhelphospital.net/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "af16dbf13ccfe48286e6": {
+      "website": "https://maryamanahospital.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0b6e165dbcbb322b6990": {
+      "website": "https://www.zheen-hospital.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4cce44654bc720bd4c20": {
+      "website": "http://amas-market.cf/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "a4a6f35486e1eaf2204b": {
+      "website": "http://www.chrohoney.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d195ab1b71cbd3203bbe": {
+      "website": "http://www.shawkatrepairshop.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "f6d1fd2422f246aedaec": {
+      "website": "http://www.raadphoto.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3e7e1de48c2157d4b96c": {
+      "website": "https://www.mtikrg.org/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ed0b3446c705a61d362f": {
+      "website": "https://gov.krd/moi",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "9ff0c8867b66be6aff95": {
+      "website": "https://gov.krd/mopa",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "f8d86ce1f01f27308bab": {
+      "website": "https://gov.krd/motac",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "383ed7f35b3257f9c185": {
+      "website": "http://e-shield.co/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ae2ac2a55e147de52bf1": {
+      "website": "http://poshaki.rasa/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "c270e7f2b655e22831f7": {
+      "website": "https://www.al-tafseer.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "21989cb8d11027ef2f7f": {
+      "website": "https://www.parliament.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ac80c87d27d121c0fb3d": {
+      "website": "https://aria-band-office.blogspot.com/p/blog-page_22.html",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "bbc890995e3987241052": {
+      "website": "https://www.havalbookstore.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "80491d96d23f0d0b4b00": {
+      "website": "https://www.hsti.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "2dd3dc0ceffa54422c25": {
+      "website": "http://www.nobleinst.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "bd9caf808c48c88b2066": {
+      "website": "http://pakfoodcenter.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "c0bf5095424f936999bb": {
+      "website": "https://mousanuts.store/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5dff087442d70214be8c": {
+      "website": "http://www.royalmall-erbil.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "f775d3ed35c5f12ad379": {
+      "website": "https://keto-restaurant-and-shop.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "2686df1c1ac89b168602": {
+      "website": "https://www.hlo-iq.org/ku",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0baabc1a067401466884": {
+      "website": "http://www.venomvape.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "b65c63e8da0d0a6abf21": {
+      "website": "https://www.sunpowerc.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "418208dabb6f6606a2f7": {
+      "website": "http://www.sweetruya.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "972631f48aeb7423a3b9": {
+      "website": "http://www.kurdistan3d.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "954604b4731bc3b92bd9": {
+      "website": "https://caff.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "74f7c6bdef0f4c225e1d": {
+      "website": "https://tchetchecafe.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "55ea265664675e80d01e": {
+      "website": "http://instabio.cc/21216QEP6Zi",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d351f97c96119a5bd409": {
+      "website": "https://www.cristalhospitality.com/hotels/cristal-erbil-hotel",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "e52814a8e9369c7d5400": {
+      "website": "https://qaisary.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "764e62a8e43d97d9fa04": {
+      "website": "http://wwww.k.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "9c29afd8f87e2765b9be": {
+      "website": "https://www.kurdscript.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "abb13148459861a32df9": {
+      "website": "https://gold-mass.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5c7dce48858f706cbb7c": {
+      "website": "https://www.newal.com.tr/",
+      "status": "unconfirmed",
+      "reason": "HTTP 429"
+    },
+    "0accbbb53409926f3357": {
+      "website": "https://autoalmulla.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a82c4a4eeff8bc2ab0f4": {
+      "website": "https://erbil-bk.mfa.gov.tr/",
+      "status": "unconfirmed",
+      "reason": "redirect limit reached"
+    },
+    "453a369cffb168a5657f": {
+      "website": "https://irak.diplo.de/iq-de/vertretungen/generalkonsulat1",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "33e35cfb0bd1cbcac348": {
+      "website": "https://www.mfa.gov.eg/arabic/embassies/egyptian_consulate_iraq/contactus/pages/default.aspx",
+      "status": "unconfirmed",
+      "reason": "alternate hostname may work"
+    },
+    "f46d83365e4ae03e9b75": {
+      "website": "https://www.shaqlawati.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "fbc71325a6c0669d13d3": {
+      "website": "https://colleges.su.edu.krd/finearts",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "cf5fa9aad1378fd05d69": {
+      "website": "https://colleges.su.edu.krd/basiceducation",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "0a29f1f61d71160a5cca": {
+      "website": "https://colleges.su.edu.krd/law",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "9e4a8ae646681b0c6ab4": {
+      "website": "https://www.oscarorman.site/ku",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "5abbebd2be7ebee45f1d": {
+      "website": "https://abstractmedical.net/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "18c2f796e3d5f1a8de00": {
+      "website": "https://www.erbilmanpower.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9e02be4ed8b1bfe4ffca": {
+      "website": "http://www.arbillia.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "dc6e600dd8cfe99eef6d": {
+      "website": "https://alhaidary.co/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "604994a9410ec7ecbffd": {
+      "website": "https://www.advantage-erbil.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "99dcf3c5c618f5894a37": {
+      "website": "https://www.pepsierbil.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3a42a876222814104898": {
+      "website": "http://www.gorangroup.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5a8f396ae0f021179197": {
+      "website": "https://www.dwersoft.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "6d66a0a984fa2415f5de": {
+      "website": "https://www.delsoz.com/web",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "89b5b93ab1f409c1296e": {
+      "website": "https://syawish.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "058b17825c8609168432": {
+      "website": "http://sourcemedi.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "0a8a7bdb4453bf6907ed": {
+      "website": "https://abudawood.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "764e74c4e5a99ca4457a": {
+      "website": "https://falconiraq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4442b4d92c7e397bfc89": {
+      "website": "http://www.mateensoleh.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "11a22e9d0b0fada626a4": {
+      "website": "https://www.tourmahroos.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d091ea0e2c33e23591f6": {
+      "website": "https://www.nextech.pro/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "326ba6af5fcb34a015d2": {
+      "website": "http://www.hindavtravel.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e97ba4e2af45b5aa962f": {
+      "website": "https://www.havand.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "caca44a2b4057acd5109": {
+      "website": "https://rameego.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0fcc14da9ca60b340801": {
+      "website": "http://rawandzhd.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "04d0c49ff0180744d3de": {
+      "website": "http://www.zhyria.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "4610b742cd6fd05fe6d9": {
+      "website": "http://modern-agricultureco.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "8818f71864806101de8a": {
+      "website": "https://ordinary.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d783a92ef648db223e9f": {
+      "website": "https://www.the-gw.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b31545c658f3dfdac238": {
+      "website": "https://www.icrc.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f5fa06b9181f2e5b80fa": {
+      "website": "http://www.kogaisebardan.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "4ec73c64a0d536083d54": {
+      "website": "https://www.qnet.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c9f994c8646d523b2dc7": {
+      "website": "https://grand.majidimall.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "13a1d5ef8cc3aa007fe7": {
+      "website": "https://kardogroup.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ab987e4d1843f3c80617": {
+      "website": "https://hawkary.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8da831b09e232521e388": {
+      "website": "http://www.erbilfdc.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "8ca5fb83c93c3f55cdf1": {
+      "website": "https://www.gulanmallerbil.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e18d0bdc177a7d5e4072": {
+      "website": "https://baraki.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "cbc568a0d87fa6005c6d": {
+      "website": "https://www.shorshfoods.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "921b4d7242f7ac0d6f58": {
+      "website": "https://myaccount.google.com/email",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "401b8fc94549ea075a0e": {
+      "website": "https://ukpizzaandmore.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 401"
+    },
+    "1fd7d5be525e62e30574": {
+      "website": "http://www.yellowpages.iq/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e314baf6c625a663e8b7": {
+      "website": "https://boxcafe.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "bb79bc8f68f924de40a0": {
+      "website": "https://media-college.uokirkuk.edu.iq/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "23e25dd89183fe2cd03b": {
+      "website": "https://goldenbytecenter.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "118c5878afd9b0e7da8e": {
+      "website": "https://www.wowcosmetics.net/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "d6df6deb486a0982f437": {
+      "website": "http://www.marwan.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0199ad0cf478a3c27538": {
+      "website": "https://noc-irq.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a401986cd03368cf5c5e": {
+      "website": "http://soranjeans.facbook.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ea20ce328dec324be2f3": {
+      "website": "http://bkmob.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "72728603292a3be6872e": {
+      "website": "https://www.itechkurd.net/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "70f4d209b161ddf9e082": {
+      "website": "https://tmallkirkuk.blogspot.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "758bed0f492023deaf54": {
+      "website": "https://grand.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "45e8ce974375db06f2ec": {
+      "website": "http://www.quartz.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "6adafe47369054a60f4a": {
+      "website": "https://alqalam.edu.iq/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "5c86e329012d04b7ba27": {
+      "website": "http://www.familynetwork.xyz/",
+      "status": "unconfirmed",
+      "reason": "HTTP 521"
+    },
+    "eedcbde685e768296418": {
+      "website": "https://www.masteriraq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3e6af270407b863ff908": {
+      "website": "http://shouqfajr.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "c6f46def740551507eb6": {
+      "website": "http://www.nawa-company.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "6255ae3e735355d3760d": {
+      "website": "https://loyalcosmetic.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "07fcfecac3c3e33719d7": {
+      "website": "https://www.kirkuk.gov.iq/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "169a8000909bd88fea91": {
+      "website": "https://muhamaddubzy.blogspot.com/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "9e2d2b534578f076b3ce": {
+      "website": "http://ahmedi.org/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "450de3acf002037452ad": {
+      "website": "https://www.amanfinance.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4ab4cd8540e5d0dd7d34": {
+      "website": "http://www.alkufi.com.tr/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "2b8993c73c9aa63212a4": {
+      "website": "https://rasheedbank.gov.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a78d71269303a3954e22": {
+      "website": "http://www.lgcompany.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "c0a4c84a6d3ff42a471c": {
+      "website": "http://y\u0131lmaz.mobilya.kirkuk/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "0cb2c44682202ffad44f": {
+      "website": "https://www.timecentermall.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "6d53055c23b83b02ae0c": {
+      "website": "https://m.me/alfakhim",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "216edc942069139b3bce": {
+      "website": "http://www.tappabakery.org/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "cf67510f2425903eb79b": {
+      "website": "http://www.uaucollage.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "634229c8bdb1305acd4b": {
+      "website": "https://uokirkuk.edu.iq/agriculture",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e047077b8d1c64c1a11e": {
+      "website": "http://www.sarqala.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "fc77e8ca389d14a39972": {
+      "website": "http://www.hapydc.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "f922b6dedf32d0651e67": {
+      "website": "https://www.snapchat.com/add/1mincoffee",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "c73f7b60e796e0ca728f": {
+      "website": "https://87-cafe.com/menu",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "cc0fd18b6ae92380b103": {
+      "website": "https://www.ajebstore.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "47c852c451f5717efc6e": {
+      "website": "http://anwar/haji.hssen",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e50706b9cd5568e0b47c": {
+      "website": "https://apsoft.tech/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0d9affdb972055fc4b97": {
+      "website": "https://arinacenter.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 500"
+    },
+    "679eac621375b8c5d34c": {
+      "website": "https://www.google.iq/maps/place/Barham+phone/@35.555808,45.4419378,556m/data=!3m1!1e3!4m6!3m5!1s0x40002d54e332d913:0xc1c23c1b30a6ea0f!8m2!3d35.5588451!4d45.445818!16s%2Fg%2F11h_dwjltg",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8bd2c9417966646cf4f2": {
+      "website": "https://compiled.social/bobacha",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "3268382ec73ba74c9c60": {
+      "website": "http://www.brusknet.net/en/contact.html",
+      "status": "unconfirmed",
+      "reason": "HTTP 503"
+    },
+    "6b2a0e0c683bd8ecdfaa": {
+      "website": "http://byblosbank.com.lb/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "2006ab38ec0a1f875daf": {
+      "website": "https://www.cis-kurdistan.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "957a80a865ed54ad587c": {
+      "website": "https://www.cedarsschool.com/about-3",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "eb12d59bb2fc1b4ebd65": {
+      "website": "http://www.citycentersul.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "bc079a92b194db96e1bb": {
+      "website": "https://sci.univsul.edu.iq/SCI-Depts/Computer",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "9e639660c88d6f5a5c45": {
+      "website": "https://www.millenniumhotels.com/en/sulaimani/copthorne-hotel-baranan",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "285d85f98cb85f192707": {
+      "website": "https://www.cyber-gate.co/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a3b390ce3abab2866457": {
+      "website": "https://dttracking.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "ac12c1f8a64e8075e7d0": {
+      "website": "https://www.dilnia.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a76e5b3eb7295bed172f": {
+      "website": "https://www.dukan-ti.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "1cb5dde81967f64ae384": {
+      "website": "https://fardotravel.com/",
+      "status": "unconfirmed",
+      "reason": "alternate hostname may work"
+    },
+    "f4875eaba1e4832b7f9a": {
+      "website": "https://fugamobilya.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4999a243b5fd72a6f573": {
+      "website": "https://gettytech.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7bb0b23056b2149a46a5": {
+      "website": "http://snapchat/hamagyan2020.com",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "a5342f53d159afc287d4": {
+      "website": "http://hicompany.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "5befc889d0547fc02e5e": {
+      "website": "https://www.highcresthotel.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ecc4f4b8b4b9e5586db5": {
+      "website": "https://ifir.info/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4625c887e2bff50ae5c5": {
+      "website": "https://plus.google.com/101989211603864845389",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b7d40eed574c9b1be016": {
+      "website": "https://www.isystems.tech/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c2b8d8afc10e08bee710": {
+      "website": "https://www.jancoffee.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "71c179d8b74987ba3088": {
+      "website": "https://linkp.net/kalefastfood",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "ae9a16a7954a05d3321c": {
+      "website": "http://kamaranauto.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5bc9b787ef7b79009ebf": {
+      "website": "http://www.dayholiday.co/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "6a5c1fbb05c7440b59ef": {
+      "website": "https://kubak.co/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "2f0043771c6abce35036": {
+      "website": "https://kubakgroup.com/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "79a5af98935eb31ef99d": {
+      "website": "https://lavapiano.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "aba44fbf1013ed514d34": {
+      "website": "https://www.leadersdream.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4733635672cd75752e60": {
+      "website": "https://lutka.co/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "e767c4acfe5392e74bd4": {
+      "website": "https://zarayannews.blogspot.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "68f3890e006947458308": {
+      "website": "https://maryamcouture.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 402"
+    },
+    "8e26ea6fce0680167873": {
+      "website": "https://sci.univsul.edu.iq/SCI-Depts/mathematics",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "a102ca7f64d76a3c1316": {
+      "website": "http://talaban.mohamad/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "0ce47e8bff0412f09232": {
+      "website": "https://www.mokaandmore.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "efceb609c7583ca384d2": {
+      "website": "https://fb.com/ncsupermarket",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e3a10ac697511d88444c": {
+      "website": "https://iqonline.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "eeca309dd21ee7c439b3": {
+      "website": "http://www.hatwanhospital.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "915fb678a52a74508166": {
+      "website": "https://poney.com.my/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "41c5ff25285e420bdd64": {
+      "website": "https://www.qandil.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7682aac74dd062af0a81": {
+      "website": "http://rahandcompany.rf.gd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "86e209d37ab955c4dd6f": {
+      "website": "https://ramadasulaymaniyah-salimstreet.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f1b40af5b31115ebc963": {
+      "website": "https://www.rangdan.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f6e0874e0ddf9891ffed": {
+      "website": "https://rezhwan.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a2c866a76c6497c41bf5": {
+      "website": "https://www.safracompany.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c23c3699931df876e8b7": {
+      "website": "http://saibcity.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8c8a4e13ace19a71c338": {
+      "website": "https://sangartech.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ca211d82fce1627b3e35": {
+      "website": "https://runaki.gov.krd/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "81ff87eda6f93a8d0983": {
+      "website": "https://sharpsoftco.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "488a7e6e5d74b5568b75": {
+      "website": "https://www.sherkoboreklam.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "bf3f182468ece85adfce": {
+      "website": "https://starsmartschool.org/",
+      "status": "unconfirmed",
+      "reason": "HTTP 401"
+    },
+    "7ccd68f1cdce24d4446f": {
+      "website": "https://www.trendyol.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "fa1ea46969da795d5daf": {
+      "website": "https://suly-soft.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "43a280c787cb263d832b": {
+      "website": "https://travus.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "1e8caf72270485f3f97d": {
+      "website": "https://www.usa2ku.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "563ce74e759c4ed8d1f6": {
+      "website": "http://void.krd/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "45ef626b0ea714abfc02": {
+      "website": "https://linktr.ee/Zarangary_razyar",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f31eedfe992d63feac81": {
+      "website": "https://shwti.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "327b9deb3c73f7601a76": {
+      "website": "https://www.zmcexpress.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "42903fe87ca1926dd646": {
+      "website": "https://www.groupyasman.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "031586c646546ec9027c": {
+      "website": "https://ckb.wikipedia.org/wiki/%D9%82%DB%95%D8%B2%D8%A7%DB%8C_%D8%B4%D8%A7%D8%B1%DB%95%D8%B2%D9%88%D9%88%D8%B1",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4352d90bd3129fb46c8e": {
+      "website": "https://www.wise-edu.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "1d0276172924ea2976cb": {
+      "website": "https://www.ngmovement.com/En",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "04cc60e531062268f81a": {
+      "website": "https://onlineguard.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "20fc8dbd5d0fa48d1b6f": {
+      "website": "https://khi.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "95844228df4a9e799d93": {
+      "website": "https://www.rak-group.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "8bd4c014844049eac874": {
+      "website": "http://www.bavon.co/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "8aee6ce9d3df3b7c2d62": {
+      "website": "http://dmakurdistan.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "efe5d246eae95a0b71fa": {
+      "website": "https://www.twitter.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "6e7738fe2b5474aa6b8e": {
+      "website": "https://www.appleforkurd.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "1feeafcbb2feb6f61dda": {
+      "website": "http://www.meo-krg.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "52010e55bc4466dae4fa": {
+      "website": "http://www.avera-care.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f3fcaa26cc622bc05f13": {
+      "website": "https://www.harfpromo.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "0cd3a90bea9c4fda2527": {
+      "website": "https://dr-garmyan-yawar.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "b6d1a9e9a21b2b45921e": {
+      "website": "http://www.hawzhin-gsm.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "dc306edabe6953ce0ed4": {
+      "website": "http://www.pashacafe.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "c06ed232f4fa23164273": {
+      "website": "http://www.endeshe.net/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "cb3d0272ab9efb6bb14f": {
+      "website": "https://www.admedia.agency/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "c5c54dc239df2e592829": {
+      "website": "https://fib.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "e84674033f4cbb350c02": {
+      "website": "https://plustheedge.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "2969f4e0259b107d8b8c": {
+      "website": "https://bircode.tech/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a08996fd207e5197c499": {
+      "website": "https://www.tishknet.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "69df31f77c88d899b4b5": {
+      "website": "http://www.telehome.me/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d21c02dd251cfd85aa43": {
+      "website": "https://dr-zana-qasab.webflow.io/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "e8ca051ffc15a72ccb0f": {
+      "website": "http://idontknow.com/",
+      "status": "unconfirmed",
+      "reason": "alternate hostname may work"
+    },
+    "0b11ee01d7918960ae26": {
+      "website": "https://iscsuli.sabis.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "63bd9126c7c6ef78b9df": {
+      "website": "https://www.daraltavazo.com/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "5080e31626898b4bcd5a": {
+      "website": "https://dolphinsea.co/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "a1e8078c323ca0be6746": {
+      "website": "https://www.fb.com/european.plastic.clinic",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "30ea676743fe24e6ec78": {
+      "website": "https://www.drdiyar.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "07d72efb01b9758b9467": {
+      "website": "http://www.decorumiq.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "43570b4caabacbecd338": {
+      "website": "http://zarayannews.blogspot.com/?m=1",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "34af1cd61e37e8685a7d": {
+      "website": "http://nwa.pharmacy.co.uk/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "9601e6c666d6eac38f04": {
+      "website": "https://www.jiyan-foundation.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8b51a25ee2cfabcc7608": {
+      "website": "https://www.kissr.edu.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d694c67b387740bfd0fb": {
+      "website": "https://www.auis.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "8bbd95102d13c512f8c6": {
+      "website": "https://garmian.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "deb30a68e7ef1b7b66fd": {
+      "website": "https://www.startcenter.co/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "5912cfa15d2f7520d04e": {
+      "website": "http://www.stgroup-iq.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "b076e8670ec23fd41b9d": {
+      "website": "https://www.cell-net.net/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "b28d8f4b9f3606537edd": {
+      "website": "http://www.bl-c.blogspot.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b4f068889aed0ff1df8a": {
+      "website": "http://kurdmovie.net/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "61073dc653ff2b74b88e": {
+      "website": "https://hataw.krd/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e8862f376a4a04af62ea": {
+      "website": "https://www.jibalmobile.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "00bf324e26c042cd3a41": {
+      "website": "https://www.farukmedicalcity.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "d1fed339e5c99d4793ad": {
+      "website": "https://chocolatesarayi.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "81c8869758df0979b641": {
+      "website": "http://zhyar.business.site/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "e847906c7716ef6bd960": {
+      "website": "https://www.fancynet.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4e4199d50dccb3bf7949": {
+      "website": "https://www.frulela.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9ea8e31164fbd9b95252": {
+      "website": "http://eman.photocopyng/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "2aaedbcf7f4b29526f92": {
+      "website": "http://www.vino-group.com/",
+      "status": "unconfirmed",
+      "reason": "alternate hostname may work"
+    },
+    "95a6b06697d5d928a0a5": {
+      "website": "https://www.sulypassport.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4a89acd564e79cc35723": {
+      "website": "https://lamomusic.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "c5e98b5069c74ec7de93": {
+      "website": "http://www.light-way.co/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "81a3f8fe40aee15f1117": {
+      "website": "https://slemani.majidimall.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "dec82943dce45290ddce": {
+      "website": "http://facebook/hamayk.com",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "37c9d7dadf488c961eb9": {
+      "website": "http://www.amanjhome.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "3e640168806b6d55531d": {
+      "website": "http://insta/malli.xanman",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "b96c434a711e309c7b6c": {
+      "website": "https://www.mof-eng.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "719fa99e0ab74104cf31": {
+      "website": "http://bradostceneter.iq/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "5b561c74dfcbad21162d": {
+      "website": "https://www.reach-iraq.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "43c14dade44c9cfdd058": {
+      "website": "https://www.lg.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7fdf939a0aa6d830729b": {
+      "website": "https://www.ksc-kcf.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "6d0664e341fd7b8e20d2": {
+      "website": "http://www.zankokurd.org/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "7c10657d9fd94060d789": {
+      "website": "http://www.ronyeducation.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "19e830e0445e60357601": {
+      "website": "http://www.faceboo.com/google.moble1",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "ce0563b2bb109cfd3c57": {
+      "website": "http://www.lale-zar.com/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "c5033d2e3fc362ecdcbe": {
+      "website": "https://www.jaamwater.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "94c805ad461c7fa901f4": {
+      "website": "http://www.maplekurdistan.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "190cf84105fab9ff36ef": {
+      "website": "http://www.zarayannews/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "b4488493d5f2db3d069c": {
+      "website": "http://www.halleystar.me/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "228e44c12ecb7a482a4c": {
+      "website": "https://mihrakohotel.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "4bbb0524acb6b8ae66a6": {
+      "website": "http://www.autorepairhawzhin.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "cac79ebbd3da2cb68060": {
+      "website": "https://worksitekurd.webs.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e52fc0a1450534277d82": {
+      "website": "https://fb.com/nice.photo.ku",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "027d2305589541a8f1b2": {
+      "website": "http://ebrahim-kali.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e246fb8f733815cafbd3": {
+      "website": "https://www.apple.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "617d577456ff9d274724": {
+      "website": "http://arf-law.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "1483b8f53c4878c49fa2": {
+      "website": "https://rtvi.edu.iq/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "083f416dec5de40b3eca": {
+      "website": "https://www.defermokebap.com/",
+      "status": "unconfirmed",
+      "reason": "redirect limit reached"
+    },
+    "64d15c43961240a8aede": {
+      "website": "https://www.chefeyad.net/en/sulaimani",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "588c46888a03f1209d5c": {
+      "website": "https://kurdistanvolunteers.site123.me/",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "043b0bf86fcdf8650561": {
+      "website": "https://www.reach-iraq.org/website/en/index.php",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7e6c1a265b4f3b88d159": {
+      "website": "http://faecbook./rawazphone@gmail.com",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "2bc000f82369c5e04be1": {
+      "website": "https://www.viewpioneer.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f0c5cfdaba6680fefc4a": {
+      "website": "https://speedwaybilling.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    },
+    "05c0cd638ed54253c8bc": {
+      "website": "https://www.abc.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "81ded1009ebc14eaa3ac": {
+      "website": "https://www.cafe11.pub/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "9c6a10ad1363ff9f7148": {
+      "website": "https://m.mynu.app/qr/656612",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "bf73e3cd4baac7ba0f21": {
+      "website": "https://www.fb.com/kawan.it",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "b8e0f18638e3add9056d": {
+      "website": "https://www.uor.edu.krd/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "5821336631b0dd79eac1": {
+      "website": "https://www.ihec.iq/kr",
+      "status": "dead",
+      "reason": "HTTP 404"
+    },
+    "38da3a9c8b95de914535": {
+      "website": "https://iq.group/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "f11e229200cc8f557d38": {
+      "website": "https://inforr.co.uk/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "cc057ba91ce9330ed934": {
+      "website": "http://www.pioneerpharma.org/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "bc0fcef9f3985622840d": {
+      "website": "http://www.qallaw.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "78034fd05dc65921c378": {
+      "website": "http://www.lannetco.net/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "74d0fc668fcb80a31dd8": {
+      "website": "https://www.halabjagroup.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "bbd274b6525b79ef1e1e": {
+      "website": "http://www.wannt.co/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "4f6c78d63738fbd21079": {
+      "website": "http://www.zeushard.com/",
+      "status": "dead",
+      "reason": "DNS name not found"
+    },
+    "e1ac83d0d62d984d7321": {
+      "website": "https://www.unhcr.org/",
+      "status": "unconfirmed",
+      "reason": "HTTP 403"
+    },
+    "dab7c0b66786de673ec6": {
+      "website": "https://www.extranet-iq.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "faaa248073bab14055e6": {
+      "website": "https://www.fb.com/hawkar.kitchen",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "2ac0e9a07c9c2325e3ed": {
+      "website": "http://www.grandautoservice.com/",
+      "status": "working",
+      "reason": "HTTP 200"
+    },
+    "7f64aa3b177fef15ba6f": {
+      "website": "http://www.rak-co.com/",
+      "status": "unconfirmed",
+      "reason": "connection, TLS or timeout"
+    }
+  }
+}

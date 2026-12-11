@@ -1,0 +1,5025 @@
+{
+  "start": "2026-11-07T20:05:03.542317+03:00",
+  "end": "2026-12-07T20:05:03.542317+03:00",
+  "pages": 37,
+  "counts": {
+    "pin notice": 30,
+    "expired": 371,
+    "channel announcement": 25,
+    "flagged": 1,
+    "active": 288,
+    "duplicate": 15
+  },
+  "posts": [
+    {
+      "url": "https://t.me/IJobsIQ/22777",
+      "published_at": "2026-11-07T21:00:02+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22778",
+      "published_at": "2026-11-07T22:52:23+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22779",
+      "published_at": "2026-11-07T23:16:02+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22780",
+      "published_at": "2026-11-07T23:23:46+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22781",
+      "published_at": "2026-11-08T12:45:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22782",
+      "published_at": "2026-11-08T12:49:44+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22783",
+      "published_at": "2026-11-08T12:54:09+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22784",
+      "published_at": "2026-11-08T13:20:46+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22785",
+      "published_at": "2026-11-08T13:21:28+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22786",
+      "published_at": "2026-11-08T13:25:27+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22787",
+      "published_at": "2026-11-08T14:44:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22788",
+      "published_at": "2026-11-08T14:44:51+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22789",
+      "published_at": "2026-11-08T14:45:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22790",
+      "published_at": "2026-11-08T14:45:42+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22791",
+      "published_at": "2026-11-08T14:46:15+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22792",
+      "published_at": "2026-11-08T14:46:54+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22793",
+      "published_at": "2026-11-08T14:48:20+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22794",
+      "published_at": "2026-11-08T14:49:03+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22795",
+      "published_at": "2026-11-08T14:49:27+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22796",
+      "published_at": "2026-11-08T14:52:34+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22797",
+      "published_at": "2026-11-08T14:56:20+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22798",
+      "published_at": "2026-11-08T15:10:54+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22800",
+      "published_at": "2026-11-08T16:09:33+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22801",
+      "published_at": "2026-11-08T16:17:06+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22802",
+      "published_at": "2026-11-08T16:26:00+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22803",
+      "published_at": "2026-11-08T16:30:41+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22804",
+      "published_at": "2026-11-08T17:31:15+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22805",
+      "published_at": "2026-11-08T17:39:13+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22806",
+      "published_at": "2026-11-08T17:43:49+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22807",
+      "published_at": "2026-11-08T17:44:29+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22808",
+      "published_at": "2026-11-08T17:45:16+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22809",
+      "published_at": "2026-11-08T18:45:03+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22810",
+      "published_at": "2026-11-09T10:27:59+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22811",
+      "published_at": "2026-11-09T10:34:19+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22812",
+      "published_at": "2026-11-09T10:35:10+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22813",
+      "published_at": "2026-11-09T10:37:16+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22814",
+      "published_at": "2026-11-09T10:38:00+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22815",
+      "published_at": "2026-11-09T10:38:46+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22816",
+      "published_at": "2026-11-09T11:03:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22817",
+      "published_at": "2026-11-09T11:04:08+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22818",
+      "published_at": "2026-11-09T11:21:36+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22819",
+      "published_at": "2026-11-09T16:06:45+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22820",
+      "published_at": "2026-11-09T16:07:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22821",
+      "published_at": "2026-11-09T16:07:57+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22822",
+      "published_at": "2026-11-09T16:08:20+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22823",
+      "published_at": "2026-11-09T16:08:34+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22824",
+      "published_at": "2026-11-09T16:09:17+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22825",
+      "published_at": "2026-11-09T16:12:08+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22826",
+      "published_at": "2026-11-09T16:12:33+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22827",
+      "published_at": "2026-11-09T16:13:09+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22828",
+      "published_at": "2026-11-09T17:05:59+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22829",
+      "published_at": "2026-11-09T17:07:30+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22830",
+      "published_at": "2026-11-09T17:09:41+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22831",
+      "published_at": "2026-11-09T17:57:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22832",
+      "published_at": "2026-11-09T17:58:30+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22833",
+      "published_at": "2026-11-09T18:00:06+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22835",
+      "published_at": "2026-11-09T21:00:09+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22836",
+      "published_at": "2026-11-10T14:06:49+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22837",
+      "published_at": "2026-11-10T14:11:42+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22838",
+      "published_at": "2026-11-10T14:13:16+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22839",
+      "published_at": "2026-11-10T14:14:30+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22840",
+      "published_at": "2026-11-10T14:15:02+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22841",
+      "published_at": "2026-11-10T14:15:57+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22842",
+      "published_at": "2026-11-10T14:37:14+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22843",
+      "published_at": "2026-11-10T14:37:46+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22844",
+      "published_at": "2026-11-10T14:38:08+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22845",
+      "published_at": "2026-11-10T14:40:17+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22846",
+      "published_at": "2026-11-10T14:40:40+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22847",
+      "published_at": "2026-11-10T14:41:06+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22848",
+      "published_at": "2026-11-10T14:41:57+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22849",
+      "published_at": "2026-11-10T14:42:27+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22850",
+      "published_at": "2026-11-10T14:43:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22851",
+      "published_at": "2026-11-10T15:37:10+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22852",
+      "published_at": "2026-11-10T15:38:14+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22853",
+      "published_at": "2026-11-10T15:38:57+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22854",
+      "published_at": "2026-11-10T15:46:36+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22855",
+      "published_at": "2026-11-10T15:49:31+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22856",
+      "published_at": "2026-11-10T15:51:35+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22857",
+      "published_at": "2026-11-10T17:36:37+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22858",
+      "published_at": "2026-11-10T17:39:17+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22859",
+      "published_at": "2026-11-10T17:45:04+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22861",
+      "published_at": "2026-11-10T19:45:03+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22862",
+      "published_at": "2026-11-10T22:13:19+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22863",
+      "published_at": "2026-11-10T22:44:56+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22864",
+      "published_at": "2026-11-10T22:54:15+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22865",
+      "published_at": "2026-11-11T12:48:20+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22866",
+      "published_at": "2026-11-11T12:48:54+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22867",
+      "published_at": "2026-11-11T12:50:59+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22868",
+      "published_at": "2026-11-11T12:54:42+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22869",
+      "published_at": "2026-11-11T12:57:50+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22870",
+      "published_at": "2026-11-11T12:58:26+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22871",
+      "published_at": "2026-11-11T16:06:46+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22872",
+      "published_at": "2026-11-11T16:11:44+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22873",
+      "published_at": "2026-11-11T16:12:35+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22874",
+      "published_at": "2026-11-11T16:15:05+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22875",
+      "published_at": "2026-11-11T16:15:28+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22876",
+      "published_at": "2026-11-11T16:15:50+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22877",
+      "published_at": "2026-11-11T16:20:31+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22878",
+      "published_at": "2026-11-11T16:21:14+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22879",
+      "published_at": "2026-11-11T16:21:57+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22880",
+      "published_at": "2026-11-11T16:24:12+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22881",
+      "published_at": "2026-11-11T16:24:30+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22882",
+      "published_at": "2026-11-11T16:26:42+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22883",
+      "published_at": "2026-11-11T17:35:40+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22884",
+      "published_at": "2026-11-11T17:39:34+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22885",
+      "published_at": "2026-11-11T17:45:02+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22887",
+      "published_at": "2026-11-11T20:45:03+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22888",
+      "published_at": "2026-11-12T12:38:23+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": [
+        "unreadable_deadline"
+      ]
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22889",
+      "published_at": "2026-11-12T12:39:30+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22890",
+      "published_at": "2026-11-12T12:40:27+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22891",
+      "published_at": "2026-11-12T12:41:57+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22892",
+      "published_at": "2026-11-12T12:41:59+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22893",
+      "published_at": "2026-11-12T12:47:16+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22897",
+      "published_at": "2026-11-12T12:55:39+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22900",
+      "published_at": "2026-11-12T12:56:03+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22901",
+      "published_at": "2026-11-12T12:56:17+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22902",
+      "published_at": "2026-11-12T14:02:03+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22903",
+      "published_at": "2026-11-12T14:05:41+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22904",
+      "published_at": "2026-11-12T14:25:12+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22905",
+      "published_at": "2026-11-12T16:16:32+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22906",
+      "published_at": "2026-11-12T16:17:41+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22907",
+      "published_at": "2026-11-12T16:18:33+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22908",
+      "published_at": "2026-11-12T16:20:45+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22909",
+      "published_at": "2026-11-12T16:21:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22910",
+      "published_at": "2026-11-12T16:21:43+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22911",
+      "published_at": "2026-11-12T17:59:44+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22912",
+      "published_at": "2026-11-12T18:00:13+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22913",
+      "published_at": "2026-11-12T18:00:31+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22914",
+      "published_at": "2026-11-12T20:22:36+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22915",
+      "published_at": "2026-11-12T20:24:33+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22916",
+      "published_at": "2026-11-12T20:29:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22917",
+      "published_at": "2026-11-12T21:00:02+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22919",
+      "published_at": "2026-11-13T13:14:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": [
+        "unreadable_deadline"
+      ]
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22920",
+      "published_at": "2026-11-13T13:15:55+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22921",
+      "published_at": "2026-11-13T13:16:58+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22922",
+      "published_at": "2026-11-13T13:32:19+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22923",
+      "published_at": "2026-11-13T13:32:49+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22924",
+      "published_at": "2026-11-13T13:33:06+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22925",
+      "published_at": "2026-11-13T13:34:36+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22926",
+      "published_at": "2026-11-13T13:35:30+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22927",
+      "published_at": "2026-11-13T13:36:06+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22928",
+      "published_at": "2026-11-13T13:37:17+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22929",
+      "published_at": "2026-11-13T13:37:37+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22930",
+      "published_at": "2026-11-13T13:42:58+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22931",
+      "published_at": "2026-11-13T16:10:50+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22932",
+      "published_at": "2026-11-13T16:11:35+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22933",
+      "published_at": "2026-11-13T16:11:55+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22934",
+      "published_at": "2026-11-13T16:12:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22935",
+      "published_at": "2026-11-13T16:12:34+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22936",
+      "published_at": "2026-11-13T16:15:54+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22937",
+      "published_at": "2026-11-13T17:27:55+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22938",
+      "published_at": "2026-11-13T17:28:31+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22939",
+      "published_at": "2026-11-13T17:30:21+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22941",
+      "published_at": "2026-11-13T19:30:02+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22942",
+      "published_at": "2026-11-14T13:01:07+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22943",
+      "published_at": "2026-11-14T13:02:48+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22944",
+      "published_at": "2026-11-14T13:04:49+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22945",
+      "published_at": "2026-11-14T13:09:22+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22946",
+      "published_at": "2026-11-14T13:10:04+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22947",
+      "published_at": "2026-11-14T13:10:33+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22948",
+      "published_at": "2026-11-14T13:11:00+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22949",
+      "published_at": "2026-11-14T13:11:38+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22950",
+      "published_at": "2026-11-14T13:12:00+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22951",
+      "published_at": "2026-11-14T13:12:47+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22952",
+      "published_at": "2026-11-14T13:13:11+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22953",
+      "published_at": "2026-11-14T13:19:37+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22954",
+      "published_at": "2026-11-14T16:09:00+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22955",
+      "published_at": "2026-11-14T16:09:32+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22956",
+      "published_at": "2026-11-14T16:16:29+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22957",
+      "published_at": "2026-11-14T17:27:52+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22958",
+      "published_at": "2026-11-14T17:28:56+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22959",
+      "published_at": "2026-11-14T17:33:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22960",
+      "published_at": "2026-11-14T17:49:55+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22961",
+      "published_at": "2026-11-14T17:52:47+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22962",
+      "published_at": "2026-11-14T18:00:03+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22964",
+      "published_at": "2026-11-14T20:00:02+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22965",
+      "published_at": "2026-11-15T13:01:40+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22966",
+      "published_at": "2026-11-15T13:04:27+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22967",
+      "published_at": "2026-11-15T13:05:41+03:00",
+      "status": "flagged",
+      "id": null,
+      "flags": [
+        "upfront_payment"
+      ]
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22968",
+      "published_at": "2026-11-15T13:07:33+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22969",
+      "published_at": "2026-11-15T13:16:35+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22970",
+      "published_at": "2026-11-15T13:22:15+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22971",
+      "published_at": "2026-11-15T14:17:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22972",
+      "published_at": "2026-11-15T14:17:45+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22973",
+      "published_at": "2026-11-15T14:19:03+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22974",
+      "published_at": "2026-11-15T15:45:49+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22975",
+      "published_at": "2026-11-15T15:46:08+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22976",
+      "published_at": "2026-11-15T15:46:28+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22977",
+      "published_at": "2026-11-15T16:13:50+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22978",
+      "published_at": "2026-11-15T16:15:49+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22980",
+      "published_at": "2026-11-15T16:37:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22981",
+      "published_at": "2026-11-15T17:19:32+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22982",
+      "published_at": "2026-11-15T17:36:34+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22983",
+      "published_at": "2026-11-15T17:39:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22984",
+      "published_at": "2026-11-15T17:50:36+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22985",
+      "published_at": "2026-11-15T17:53:47+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22986",
+      "published_at": "2026-11-15T18:00:05+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22989",
+      "published_at": "2026-11-15T20:15:29+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22990",
+      "published_at": "2026-11-15T20:18:28+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22991",
+      "published_at": "2026-11-15T20:30:34+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22992",
+      "published_at": "2026-11-15T23:00:09+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22993",
+      "published_at": "2026-11-16T12:47:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22994",
+      "published_at": "2026-11-16T12:50:27+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22995",
+      "published_at": "2026-11-16T12:53:20+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22996",
+      "published_at": "2026-11-16T12:55:52+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22997",
+      "published_at": "2026-11-16T12:56:25+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22998",
+      "published_at": "2026-11-16T12:57:02+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/22999",
+      "published_at": "2026-11-16T13:54:20+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23001",
+      "published_at": "2026-11-16T13:55:36+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23002",
+      "published_at": "2026-11-16T14:05:44+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23003",
+      "published_at": "2026-11-16T14:06:10+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23004",
+      "published_at": "2026-11-16T14:06:44+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23005",
+      "published_at": "2026-11-16T14:10:33+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23006",
+      "published_at": "2026-11-16T14:11:45+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23007",
+      "published_at": "2026-11-16T14:18:15+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23008",
+      "published_at": "2026-11-16T16:20:45+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23009",
+      "published_at": "2026-11-16T16:23:36+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23011",
+      "published_at": "2026-11-16T16:25:27+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23012",
+      "published_at": "2026-11-16T16:32:46+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23013",
+      "published_at": "2026-11-16T16:37:00+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23014",
+      "published_at": "2026-11-16T16:41:59+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23015",
+      "published_at": "2026-11-16T17:38:55+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23016",
+      "published_at": "2026-11-16T17:40:56+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23017",
+      "published_at": "2026-11-16T17:45:04+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23018",
+      "published_at": "2026-11-16T18:17:54+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23019",
+      "published_at": "2026-11-16T18:22:50+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23020",
+      "published_at": "2026-11-16T19:00:10+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23021",
+      "published_at": "2026-11-16T20:56:47+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23022",
+      "published_at": "2026-11-16T21:12:17+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23024",
+      "published_at": "2026-11-16T22:15:38+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23025",
+      "published_at": "2026-11-17T12:25:49+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23026",
+      "published_at": "2026-11-17T12:27:51+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23027",
+      "published_at": "2026-11-17T12:29:09+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23028",
+      "published_at": "2026-11-17T12:32:23+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23029",
+      "published_at": "2026-11-17T12:32:46+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23030",
+      "published_at": "2026-11-17T12:33:19+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23031",
+      "published_at": "2026-11-17T12:35:09+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23032",
+      "published_at": "2026-11-17T12:36:46+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23033",
+      "published_at": "2026-11-17T12:38:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23035",
+      "published_at": "2026-11-17T12:50:31+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23036",
+      "published_at": "2026-11-17T12:51:59+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23037",
+      "published_at": "2026-11-17T12:52:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": [
+        "unreadable_deadline"
+      ]
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23039",
+      "published_at": "2026-11-17T14:24:48+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23040",
+      "published_at": "2026-11-17T14:54:19+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23041",
+      "published_at": "2026-11-17T14:55:04+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23042",
+      "published_at": "2026-11-17T15:39:36+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23043",
+      "published_at": "2026-11-17T15:40:27+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23044",
+      "published_at": "2026-11-17T15:40:52+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23045",
+      "published_at": "2026-11-17T15:41:22+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23046",
+      "published_at": "2026-11-17T15:41:54+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23047",
+      "published_at": "2026-11-17T15:42:42+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23048",
+      "published_at": "2026-11-17T17:18:56+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23049",
+      "published_at": "2026-11-17T17:21:22+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23050",
+      "published_at": "2026-11-17T17:30:07+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23052",
+      "published_at": "2026-11-17T19:30:05+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23053",
+      "published_at": "2026-11-18T12:22:59+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23054",
+      "published_at": "2026-11-18T12:24:00+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23055",
+      "published_at": "2026-11-18T12:26:19+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23056",
+      "published_at": "2026-11-18T13:11:01+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23057",
+      "published_at": "2026-11-18T13:11:37+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23058",
+      "published_at": "2026-11-18T13:12:50+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23059",
+      "published_at": "2026-11-18T13:15:23+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23060",
+      "published_at": "2026-11-18T13:16:00+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23061",
+      "published_at": "2026-11-18T13:16:45+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23062",
+      "published_at": "2026-11-18T13:17:08+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23063",
+      "published_at": "2026-11-18T13:17:27+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23064",
+      "published_at": "2026-11-18T13:17:46+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23065",
+      "published_at": "2026-11-18T13:18:03+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23066",
+      "published_at": "2026-11-18T13:23:44+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23067",
+      "published_at": "2026-11-18T13:29:32+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23068",
+      "published_at": "2026-11-18T14:55:47+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23069",
+      "published_at": "2026-11-18T14:59:06+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23070",
+      "published_at": "2026-11-18T15:18:33+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23071",
+      "published_at": "2026-11-18T17:51:47+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23072",
+      "published_at": "2026-11-18T17:54:40+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23073",
+      "published_at": "2026-11-18T18:00:03+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23075",
+      "published_at": "2026-11-18T21:00:03+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23076",
+      "published_at": "2026-11-18T22:22:21+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23078",
+      "published_at": "2026-11-18T22:23:37+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23079",
+      "published_at": "2026-11-18T22:49:33+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23080",
+      "published_at": "2026-11-19T12:18:55+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23081",
+      "published_at": "2026-11-19T12:19:13+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23082",
+      "published_at": "2026-11-19T12:19:41+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23083",
+      "published_at": "2026-11-19T12:20:38+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23084",
+      "published_at": "2026-11-19T12:21:03+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23085",
+      "published_at": "2026-11-19T12:31:13+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23086",
+      "published_at": "2026-11-19T12:32:14+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23087",
+      "published_at": "2026-11-19T12:32:47+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23088",
+      "published_at": "2026-11-19T12:33:08+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23089",
+      "published_at": "2026-11-19T12:35:21+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23090",
+      "published_at": "2026-11-19T12:37:49+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23091",
+      "published_at": "2026-11-19T12:39:41+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": [
+        "unreadable_deadline"
+      ]
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23092",
+      "published_at": "2026-11-19T14:59:31+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23093",
+      "published_at": "2026-11-19T16:23:55+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23094",
+      "published_at": "2026-11-19T16:24:23+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23095",
+      "published_at": "2026-11-19T16:34:50+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23096",
+      "published_at": "2026-11-19T16:35:14+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23097",
+      "published_at": "2026-11-19T16:36:03+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23098",
+      "published_at": "2026-11-19T17:43:21+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23099",
+      "published_at": "2026-11-19T17:44:30+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23100",
+      "published_at": "2026-11-19T17:45:07+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23101",
+      "published_at": "2026-11-19T19:04:22+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23102",
+      "published_at": "2026-11-19T20:25:36+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23103",
+      "published_at": "2026-11-19T21:31:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23104",
+      "published_at": "2026-11-19T21:45:02+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23105",
+      "published_at": "2026-11-20T13:27:12+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23106",
+      "published_at": "2026-11-20T13:30:20+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23107",
+      "published_at": "2026-11-20T13:32:02+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23108",
+      "published_at": "2026-11-20T13:36:42+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23109",
+      "published_at": "2026-11-20T13:37:09+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23111",
+      "published_at": "2026-11-20T13:43:26+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23112",
+      "published_at": "2026-11-20T13:43:43+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23113",
+      "published_at": "2026-11-20T13:44:06+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23114",
+      "published_at": "2026-11-20T13:44:36+03:00",
+      "status": "active",
+      "id": 17,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23115",
+      "published_at": "2026-11-20T13:45:52+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23116",
+      "published_at": "2026-11-20T13:46:39+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23117",
+      "published_at": "2026-11-20T14:23:02+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23118",
+      "published_at": "2026-11-20T14:23:38+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23119",
+      "published_at": "2026-11-20T14:36:32+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23120",
+      "published_at": "2026-11-20T15:20:17+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23122",
+      "published_at": "2026-11-20T15:21:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23123",
+      "published_at": "2026-11-20T15:31:16+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23124",
+      "published_at": "2026-11-20T17:04:23+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23125",
+      "published_at": "2026-11-20T17:07:43+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23126",
+      "published_at": "2026-11-20T17:10:04+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23127",
+      "published_at": "2026-11-20T19:00:05+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23128",
+      "published_at": "2026-11-21T12:22:35+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23129",
+      "published_at": "2026-11-21T12:26:39+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23130",
+      "published_at": "2026-11-21T12:27:00+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23131",
+      "published_at": "2026-11-21T12:30:39+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23132",
+      "published_at": "2026-11-21T12:32:20+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23133",
+      "published_at": "2026-11-21T12:34:41+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23135",
+      "published_at": "2026-11-21T15:37:55+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23136",
+      "published_at": "2026-11-21T15:38:08+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23137",
+      "published_at": "2026-11-21T15:38:37+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23138",
+      "published_at": "2026-11-21T15:44:55+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23139",
+      "published_at": "2026-11-21T15:45:20+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23140",
+      "published_at": "2026-11-21T15:45:36+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23141",
+      "published_at": "2026-11-21T15:45:58+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23142",
+      "published_at": "2026-11-21T15:46:12+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23143",
+      "published_at": "2026-11-21T15:48:02+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23144",
+      "published_at": "2026-11-21T15:52:27+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23145",
+      "published_at": "2026-11-21T15:52:52+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23146",
+      "published_at": "2026-11-21T15:53:16+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23147",
+      "published_at": "2026-11-21T16:08:07+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23148",
+      "published_at": "2026-11-21T16:16:43+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23149",
+      "published_at": "2026-11-21T17:46:35+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23150",
+      "published_at": "2026-11-21T17:50:34+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23151",
+      "published_at": "2026-11-21T17:53:07+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23152",
+      "published_at": "2026-11-21T18:00:03+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23154",
+      "published_at": "2026-11-21T19:34:54+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23155",
+      "published_at": "2026-11-21T20:33:48+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23156",
+      "published_at": "2026-11-21T20:38:05+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23157",
+      "published_at": "2026-11-21T22:00:04+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23158",
+      "published_at": "2026-11-22T12:12:13+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23159",
+      "published_at": "2026-11-22T12:14:01+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23160",
+      "published_at": "2026-11-22T12:14:57+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23161",
+      "published_at": "2026-11-22T12:22:20+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23162",
+      "published_at": "2026-11-22T12:23:01+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23163",
+      "published_at": "2026-11-22T12:23:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23164",
+      "published_at": "2026-11-22T12:23:49+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23165",
+      "published_at": "2026-11-22T12:24:10+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23166",
+      "published_at": "2026-11-22T13:12:35+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23167",
+      "published_at": "2026-11-22T13:13:04+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23168",
+      "published_at": "2026-11-22T13:13:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23169",
+      "published_at": "2026-11-22T13:29:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23170",
+      "published_at": "2026-11-22T17:01:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23171",
+      "published_at": "2026-11-22T17:01:59+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23172",
+      "published_at": "2026-11-22T17:02:30+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23173",
+      "published_at": "2026-11-22T17:03:00+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23174",
+      "published_at": "2026-11-22T17:03:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23175",
+      "published_at": "2026-11-22T17:05:01+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23177",
+      "published_at": "2026-11-22T17:43:24+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23178",
+      "published_at": "2026-11-22T17:44:06+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23179",
+      "published_at": "2026-11-22T17:45:04+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23180",
+      "published_at": "2026-11-22T19:00:05+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23181",
+      "published_at": "2026-11-23T08:59:54+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23182",
+      "published_at": "2026-11-23T13:09:48+03:00",
+      "status": "active",
+      "id": 18,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23183",
+      "published_at": "2026-11-23T13:13:08+03:00",
+      "status": "active",
+      "id": 19,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23184",
+      "published_at": "2026-11-23T13:16:35+03:00",
+      "status": "active",
+      "id": 20,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23185",
+      "published_at": "2026-11-23T13:18:12+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23187",
+      "published_at": "2026-11-23T13:18:56+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23188",
+      "published_at": "2026-11-23T13:19:52+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23192",
+      "published_at": "2026-11-23T13:45:54+03:00",
+      "status": "active",
+      "id": 21,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23194",
+      "published_at": "2026-11-23T13:46:08+03:00",
+      "status": "active",
+      "id": 22,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23195",
+      "published_at": "2026-11-23T14:36:25+03:00",
+      "status": "active",
+      "id": 23,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23196",
+      "published_at": "2026-11-23T14:36:50+03:00",
+      "status": "active",
+      "id": 24,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23197",
+      "published_at": "2026-11-23T14:37:21+03:00",
+      "status": "active",
+      "id": 25,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23198",
+      "published_at": "2026-11-23T14:37:59+03:00",
+      "status": "active",
+      "id": 26,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23199",
+      "published_at": "2026-11-23T14:38:21+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23200",
+      "published_at": "2026-11-23T14:38:45+03:00",
+      "status": "active",
+      "id": 27,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23201",
+      "published_at": "2026-11-23T14:59:46+03:00",
+      "status": "active",
+      "id": 28,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23202",
+      "published_at": "2026-11-23T16:16:27+03:00",
+      "status": "active",
+      "id": 29,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23203",
+      "published_at": "2026-11-23T16:45:08+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23204",
+      "published_at": "2026-11-23T17:32:08+03:00",
+      "status": "active",
+      "id": 30,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23205",
+      "published_at": "2026-11-23T17:33:54+03:00",
+      "status": "active",
+      "id": 31,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23206",
+      "published_at": "2026-11-23T17:35:53+03:00",
+      "status": "active",
+      "id": 32,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23207",
+      "published_at": "2026-11-23T17:53:42+03:00",
+      "status": "active",
+      "id": 33,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23208",
+      "published_at": "2026-11-23T17:55:59+03:00",
+      "status": "active",
+      "id": 34,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23209",
+      "published_at": "2026-11-23T18:00:02+03:00",
+      "status": "active",
+      "id": 35,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23210",
+      "published_at": "2026-11-23T19:00:03+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23211",
+      "published_at": "2026-11-24T12:11:57+03:00",
+      "status": "active",
+      "id": 36,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23212",
+      "published_at": "2026-11-24T12:16:00+03:00",
+      "status": "active",
+      "id": 37,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23213",
+      "published_at": "2026-11-24T12:17:46+03:00",
+      "status": "active",
+      "id": 38,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23214",
+      "published_at": "2026-11-24T12:19:24+03:00",
+      "status": "active",
+      "id": 39,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23215",
+      "published_at": "2026-11-24T12:19:47+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23216",
+      "published_at": "2026-11-24T12:20:23+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23217",
+      "published_at": "2026-11-24T12:24:46+03:00",
+      "status": "active",
+      "id": 40,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23218",
+      "published_at": "2026-11-24T12:26:35+03:00",
+      "status": "active",
+      "id": 41,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23219",
+      "published_at": "2026-11-24T12:33:49+03:00",
+      "status": "active",
+      "id": 42,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23220",
+      "published_at": "2026-11-24T12:57:00+03:00",
+      "status": "active",
+      "id": 43,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23221",
+      "published_at": "2026-11-24T13:05:24+03:00",
+      "status": "active",
+      "id": 44,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23222",
+      "published_at": "2026-11-24T13:16:04+03:00",
+      "status": "active",
+      "id": 45,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23223",
+      "published_at": "2026-11-24T13:43:57+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23224",
+      "published_at": "2026-11-24T13:55:24+03:00",
+      "status": "active",
+      "id": 46,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23226",
+      "published_at": "2026-11-24T14:12:08+03:00",
+      "status": "active",
+      "id": 47,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23227",
+      "published_at": "2026-11-24T15:44:54+03:00",
+      "status": "active",
+      "id": 48,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23228",
+      "published_at": "2026-11-24T15:57:00+03:00",
+      "status": "active",
+      "id": 49,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23229",
+      "published_at": "2026-11-24T16:24:06+03:00",
+      "status": "active",
+      "id": 50,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23230",
+      "published_at": "2026-11-24T17:18:45+03:00",
+      "status": "active",
+      "id": 51,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23231",
+      "published_at": "2026-11-24T17:20:45+03:00",
+      "status": "active",
+      "id": 52,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23232",
+      "published_at": "2026-11-24T17:37:56+03:00",
+      "status": "active",
+      "id": 53,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23233",
+      "published_at": "2026-11-24T17:39:34+03:00",
+      "status": "active",
+      "id": 54,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23234",
+      "published_at": "2026-11-24T17:41:59+03:00",
+      "status": "active",
+      "id": 55,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23235",
+      "published_at": "2026-11-24T18:00:09+03:00",
+      "status": "active",
+      "id": 56,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23237",
+      "published_at": "2026-11-24T20:50:18+03:00",
+      "status": "active",
+      "id": 57,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23238",
+      "published_at": "2026-11-24T21:18:28+03:00",
+      "status": "active",
+      "id": 58,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23239",
+      "published_at": "2026-11-24T21:27:33+03:00",
+      "status": "active",
+      "id": 59,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23240",
+      "published_at": "2026-11-24T22:00:02+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23241",
+      "published_at": "2026-11-25T13:26:49+03:00",
+      "status": "active",
+      "id": 60,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23242",
+      "published_at": "2026-11-25T13:32:24+03:00",
+      "status": "active",
+      "id": 61,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23243",
+      "published_at": "2026-11-25T13:34:52+03:00",
+      "status": "active",
+      "id": 62,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23244",
+      "published_at": "2026-11-25T13:37:32+03:00",
+      "status": "active",
+      "id": 63,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23245",
+      "published_at": "2026-11-25T13:39:16+03:00",
+      "status": "active",
+      "id": 64,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23246",
+      "published_at": "2026-11-25T13:40:05+03:00",
+      "status": "active",
+      "id": 65,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23247",
+      "published_at": "2026-11-25T16:04:47+03:00",
+      "status": "active",
+      "id": 66,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23248",
+      "published_at": "2026-11-25T16:05:10+03:00",
+      "status": "active",
+      "id": 67,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23249",
+      "published_at": "2026-11-25T16:05:33+03:00",
+      "status": "active",
+      "id": 68,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23250",
+      "published_at": "2026-11-25T16:05:49+03:00",
+      "status": "active",
+      "id": 69,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23251",
+      "published_at": "2026-11-25T16:06:19+03:00",
+      "status": "active",
+      "id": 70,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23252",
+      "published_at": "2026-11-25T16:06:45+03:00",
+      "status": "active",
+      "id": 71,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23253",
+      "published_at": "2026-11-25T16:07:16+03:00",
+      "status": "active",
+      "id": 72,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23254",
+      "published_at": "2026-11-25T16:07:55+03:00",
+      "status": "active",
+      "id": 73,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23255",
+      "published_at": "2026-11-25T16:09:28+03:00",
+      "status": "active",
+      "id": 74,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23256",
+      "published_at": "2026-11-25T16:38:17+03:00",
+      "status": "duplicate",
+      "id": 41,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23257",
+      "published_at": "2026-11-25T16:57:26+03:00",
+      "status": "active",
+      "id": 75,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23258",
+      "published_at": "2026-11-25T16:57:46+03:00",
+      "status": "active",
+      "id": 76,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23259",
+      "published_at": "2026-11-25T17:56:22+03:00",
+      "status": "duplicate",
+      "id": 30,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23260",
+      "published_at": "2026-11-25T17:57:52+03:00",
+      "status": "active",
+      "id": 77,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23261",
+      "published_at": "2026-11-25T18:00:03+03:00",
+      "status": "active",
+      "id": 78,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23262",
+      "published_at": "2026-11-25T20:00:04+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23263",
+      "published_at": "2026-11-26T13:00:01+03:00",
+      "status": "active",
+      "id": 79,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23264",
+      "published_at": "2026-11-26T13:03:41+03:00",
+      "status": "active",
+      "id": 80,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23265",
+      "published_at": "2026-11-26T13:04:46+03:00",
+      "status": "active",
+      "id": 81,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23267",
+      "published_at": "2026-11-26T13:08:12+03:00",
+      "status": "active",
+      "id": 82,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23268",
+      "published_at": "2026-11-26T13:08:39+03:00",
+      "status": "active",
+      "id": 83,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23269",
+      "published_at": "2026-11-26T13:09:03+03:00",
+      "status": "active",
+      "id": 84,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23271",
+      "published_at": "2026-11-26T13:09:31+03:00",
+      "status": "active",
+      "id": 85,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23272",
+      "published_at": "2026-11-26T13:11:48+03:00",
+      "status": "active",
+      "id": 86,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23273",
+      "published_at": "2026-11-26T13:12:48+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23274",
+      "published_at": "2026-11-26T16:31:12+03:00",
+      "status": "active",
+      "id": 87,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23275",
+      "published_at": "2026-11-26T16:31:43+03:00",
+      "status": "active",
+      "id": 88,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23276",
+      "published_at": "2026-11-26T16:32:09+03:00",
+      "status": "active",
+      "id": 89,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23277",
+      "published_at": "2026-11-26T16:32:58+03:00",
+      "status": "active",
+      "id": 90,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23278",
+      "published_at": "2026-11-26T16:33:30+03:00",
+      "status": "active",
+      "id": 91,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23279",
+      "published_at": "2026-11-26T16:33:54+03:00",
+      "status": "active",
+      "id": 92,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23280",
+      "published_at": "2026-11-26T16:34:44+03:00",
+      "status": "active",
+      "id": 93,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23281",
+      "published_at": "2026-11-26T16:34:59+03:00",
+      "status": "active",
+      "id": 94,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23282",
+      "published_at": "2026-11-26T16:35:15+03:00",
+      "status": "duplicate",
+      "id": 25,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23283",
+      "published_at": "2026-11-26T17:31:11+03:00",
+      "status": "active",
+      "id": 95,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23284",
+      "published_at": "2026-11-26T17:34:21+03:00",
+      "status": "active",
+      "id": 96,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23285",
+      "published_at": "2026-11-26T17:45:05+03:00",
+      "status": "duplicate",
+      "id": 47,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23288",
+      "published_at": "2026-11-26T21:45:03+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23289",
+      "published_at": "2026-11-27T12:20:42+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23290",
+      "published_at": "2026-11-27T12:22:50+03:00",
+      "status": "active",
+      "id": 97,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23291",
+      "published_at": "2026-11-27T12:37:27+03:00",
+      "status": "active",
+      "id": 98,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23292",
+      "published_at": "2026-11-27T12:37:59+03:00",
+      "status": "active",
+      "id": 99,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23293",
+      "published_at": "2026-11-27T12:38:44+03:00",
+      "status": "active",
+      "id": 100,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23294",
+      "published_at": "2026-11-27T12:39:07+03:00",
+      "status": "active",
+      "id": 101,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23296",
+      "published_at": "2026-11-27T12:47:17+03:00",
+      "status": "active",
+      "id": 102,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23297",
+      "published_at": "2026-11-27T13:10:51+03:00",
+      "status": "active",
+      "id": 103,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23298",
+      "published_at": "2026-11-27T13:11:09+03:00",
+      "status": "active",
+      "id": 104,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23299",
+      "published_at": "2026-11-27T14:25:26+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23300",
+      "published_at": "2026-11-27T14:26:57+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23301",
+      "published_at": "2026-11-27T14:29:55+03:00",
+      "status": "active",
+      "id": 105,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23302",
+      "published_at": "2026-11-27T17:15:09+03:00",
+      "status": "active",
+      "id": 106,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23303",
+      "published_at": "2026-11-27T17:15:58+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23304",
+      "published_at": "2026-11-27T17:18:23+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23305",
+      "published_at": "2026-11-27T17:38:19+03:00",
+      "status": "active",
+      "id": 107,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23306",
+      "published_at": "2026-11-27T17:38:42+03:00",
+      "status": "active",
+      "id": 108,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23307",
+      "published_at": "2026-11-27T17:40:10+03:00",
+      "status": "active",
+      "id": 109,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23308",
+      "published_at": "2026-11-27T18:14:11+03:00",
+      "status": "active",
+      "id": 110,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23309",
+      "published_at": "2026-11-27T18:17:55+03:00",
+      "status": "duplicate",
+      "id": 73,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23310",
+      "published_at": "2026-11-27T18:30:04+03:00",
+      "status": "active",
+      "id": 111,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23312",
+      "published_at": "2026-11-27T20:30:05+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23313",
+      "published_at": "2026-11-28T13:15:34+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23314",
+      "published_at": "2026-11-28T13:17:34+03:00",
+      "status": "active",
+      "id": 112,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23315",
+      "published_at": "2026-11-28T13:19:56+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23316",
+      "published_at": "2026-11-28T13:30:00+03:00",
+      "status": "active",
+      "id": 113,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23317",
+      "published_at": "2026-11-28T13:30:39+03:00",
+      "status": "duplicate",
+      "id": 113,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23318",
+      "published_at": "2026-11-28T13:39:36+03:00",
+      "status": "active",
+      "id": 114,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23319",
+      "published_at": "2026-11-28T15:36:10+03:00",
+      "status": "active",
+      "id": 115,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23320",
+      "published_at": "2026-11-28T15:36:37+03:00",
+      "status": "active",
+      "id": 116,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23321",
+      "published_at": "2026-11-28T15:37:21+03:00",
+      "status": "active",
+      "id": 117,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23322",
+      "published_at": "2026-11-28T15:38:26+03:00",
+      "status": "active",
+      "id": 118,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23323",
+      "published_at": "2026-11-28T15:38:59+03:00",
+      "status": "active",
+      "id": 119,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23324",
+      "published_at": "2026-11-28T15:41:00+03:00",
+      "status": "active",
+      "id": 120,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23325",
+      "published_at": "2026-11-28T15:44:38+03:00",
+      "status": "active",
+      "id": 121,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23326",
+      "published_at": "2026-11-28T15:45:08+03:00",
+      "status": "active",
+      "id": 122,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23327",
+      "published_at": "2026-11-28T15:45:25+03:00",
+      "status": "active",
+      "id": 123,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23328",
+      "published_at": "2026-11-28T15:47:26+03:00",
+      "status": "active",
+      "id": 124,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23329",
+      "published_at": "2026-11-28T15:47:56+03:00",
+      "status": "active",
+      "id": 125,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23332",
+      "published_at": "2026-11-28T16:35:52+03:00",
+      "status": "active",
+      "id": 126,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23333",
+      "published_at": "2026-11-28T17:44:04+03:00",
+      "status": "active",
+      "id": 127,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23334",
+      "published_at": "2026-11-28T17:46:12+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23335",
+      "published_at": "2026-11-28T18:00:03+03:00",
+      "status": "active",
+      "id": 128,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23337",
+      "published_at": "2026-11-28T22:00:06+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23338",
+      "published_at": "2026-11-29T13:31:50+03:00",
+      "status": "active",
+      "id": 129,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23339",
+      "published_at": "2026-11-29T13:33:49+03:00",
+      "status": "active",
+      "id": 130,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23340",
+      "published_at": "2026-11-29T13:35:56+03:00",
+      "status": "active",
+      "id": 131,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23341",
+      "published_at": "2026-11-29T13:42:53+03:00",
+      "status": "active",
+      "id": 132,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23342",
+      "published_at": "2026-11-29T13:43:48+03:00",
+      "status": "active",
+      "id": 133,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23343",
+      "published_at": "2026-11-29T13:45:36+03:00",
+      "status": "active",
+      "id": 134,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23344",
+      "published_at": "2026-11-29T13:46:43+03:00",
+      "status": "active",
+      "id": 135,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23345",
+      "published_at": "2026-11-29T13:47:08+03:00",
+      "status": "active",
+      "id": 136,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23347",
+      "published_at": "2026-11-29T13:50:10+03:00",
+      "status": "active",
+      "id": 137,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23348",
+      "published_at": "2026-11-29T14:55:56+03:00",
+      "status": "active",
+      "id": 138,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23349",
+      "published_at": "2026-11-29T14:56:19+03:00",
+      "status": "active",
+      "id": 139,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23350",
+      "published_at": "2026-11-29T14:56:58+03:00",
+      "status": "active",
+      "id": 140,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23351",
+      "published_at": "2026-11-29T16:49:22+03:00",
+      "status": "active",
+      "id": 141,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23352",
+      "published_at": "2026-11-29T16:49:40+03:00",
+      "status": "active",
+      "id": 142,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23353",
+      "published_at": "2026-11-29T16:52:29+03:00",
+      "status": "active",
+      "id": 143,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23354",
+      "published_at": "2026-11-29T17:18:54+03:00",
+      "status": "active",
+      "id": 144,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23355",
+      "published_at": "2026-11-29T17:20:23+03:00",
+      "status": "active",
+      "id": 145,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23356",
+      "published_at": "2026-11-29T17:21:40+03:00",
+      "status": "active",
+      "id": 146,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23357",
+      "published_at": "2026-11-29T17:50:30+03:00",
+      "status": "active",
+      "id": 147,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23358",
+      "published_at": "2026-11-29T17:52:22+03:00",
+      "status": "active",
+      "id": 148,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23359",
+      "published_at": "2026-11-29T18:00:09+03:00",
+      "status": "active",
+      "id": 149,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23360",
+      "published_at": "2026-11-29T19:00:03+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23361",
+      "published_at": "2026-11-30T12:18:19+03:00",
+      "status": "active",
+      "id": 150,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23362",
+      "published_at": "2026-11-30T12:19:40+03:00",
+      "status": "active",
+      "id": 151,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23363",
+      "published_at": "2026-11-30T12:20:44+03:00",
+      "status": "active",
+      "id": 152,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23364",
+      "published_at": "2026-11-30T12:21:45+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23365",
+      "published_at": "2026-11-30T12:22:20+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23366",
+      "published_at": "2026-11-30T12:22:47+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23367",
+      "published_at": "2026-11-30T12:31:55+03:00",
+      "status": "active",
+      "id": 153,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23368",
+      "published_at": "2026-11-30T12:32:34+03:00",
+      "status": "active",
+      "id": 154,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23369",
+      "published_at": "2026-11-30T12:35:01+03:00",
+      "status": "duplicate",
+      "id": 48,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23370",
+      "published_at": "2026-11-30T17:16:20+03:00",
+      "status": "active",
+      "id": 155,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23371",
+      "published_at": "2026-11-30T17:16:59+03:00",
+      "status": "duplicate",
+      "id": 155,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23372",
+      "published_at": "2026-11-30T17:17:19+03:00",
+      "status": "active",
+      "id": 156,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23373",
+      "published_at": "2026-11-30T17:18:46+03:00",
+      "status": "active",
+      "id": 157,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23374",
+      "published_at": "2026-11-30T17:19:21+03:00",
+      "status": "active",
+      "id": 158,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23375",
+      "published_at": "2026-11-30T17:21:15+03:00",
+      "status": "active",
+      "id": 159,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23376",
+      "published_at": "2026-11-30T17:22:27+03:00",
+      "status": "duplicate",
+      "id": 119,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23377",
+      "published_at": "2026-11-30T17:22:51+03:00",
+      "status": "active",
+      "id": 160,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23378",
+      "published_at": "2026-11-30T17:24:12+03:00",
+      "status": "active",
+      "id": 161,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23379",
+      "published_at": "2026-11-30T17:32:36+03:00",
+      "status": "active",
+      "id": 162,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23380",
+      "published_at": "2026-11-30T17:33:01+03:00",
+      "status": "active",
+      "id": 163,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23381",
+      "published_at": "2026-11-30T17:33:21+03:00",
+      "status": "active",
+      "id": 164,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23382",
+      "published_at": "2026-11-30T18:23:49+03:00",
+      "status": "duplicate",
+      "id": 99,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23383",
+      "published_at": "2026-11-30T18:25:13+03:00",
+      "status": "active",
+      "id": 165,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23384",
+      "published_at": "2026-11-30T18:30:05+03:00",
+      "status": "active",
+      "id": 166,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23385",
+      "published_at": "2026-11-30T19:30:03+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23386",
+      "published_at": "2026-12-01T13:16:34+03:00",
+      "status": "active",
+      "id": 167,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23387",
+      "published_at": "2026-12-01T13:20:11+03:00",
+      "status": "active",
+      "id": 168,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23388",
+      "published_at": "2026-12-01T13:23:09+03:00",
+      "status": "active",
+      "id": 169,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23389",
+      "published_at": "2026-12-01T13:25:12+03:00",
+      "status": "duplicate",
+      "id": 39,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23390",
+      "published_at": "2026-12-01T13:26:21+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23391",
+      "published_at": "2026-12-01T13:27:02+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23392",
+      "published_at": "2026-12-01T14:11:16+03:00",
+      "status": "active",
+      "id": 170,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23393",
+      "published_at": "2026-12-01T14:11:45+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23394",
+      "published_at": "2026-12-01T14:12:09+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23395",
+      "published_at": "2026-12-01T14:12:54+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23396",
+      "published_at": "2026-12-01T14:19:09+03:00",
+      "status": "active",
+      "id": 171,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23397",
+      "published_at": "2026-12-01T14:20:54+03:00",
+      "status": "active",
+      "id": 172,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23398",
+      "published_at": "2026-12-01T16:47:41+03:00",
+      "status": "active",
+      "id": 173,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23399",
+      "published_at": "2026-12-01T16:48:07+03:00",
+      "status": "active",
+      "id": 174,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23400",
+      "published_at": "2026-12-01T16:48:28+03:00",
+      "status": "active",
+      "id": 175,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23401",
+      "published_at": "2026-12-01T17:27:51+03:00",
+      "status": "active",
+      "id": 176,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23402",
+      "published_at": "2026-12-01T17:28:05+03:00",
+      "status": "active",
+      "id": 177,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23403",
+      "published_at": "2026-12-01T17:28:24+03:00",
+      "status": "active",
+      "id": 178,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23404",
+      "published_at": "2026-12-01T17:29:26+03:00",
+      "status": "active",
+      "id": 179,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23405",
+      "published_at": "2026-12-01T17:29:42+03:00",
+      "status": "active",
+      "id": 180,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23406",
+      "published_at": "2026-12-01T17:30:28+03:00",
+      "status": "active",
+      "id": 181,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23407",
+      "published_at": "2026-12-01T17:54:01+03:00",
+      "status": "active",
+      "id": 182,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23408",
+      "published_at": "2026-12-01T17:57:11+03:00",
+      "status": "active",
+      "id": 183,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23409",
+      "published_at": "2026-12-01T18:00:02+03:00",
+      "status": "active",
+      "id": 184,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23410",
+      "published_at": "2026-12-01T19:41:07+03:00",
+      "status": "active",
+      "id": 185,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23412",
+      "published_at": "2026-12-01T20:09:58+03:00",
+      "status": "active",
+      "id": 186,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23413",
+      "published_at": "2026-12-01T20:10:18+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23414",
+      "published_at": "2026-12-01T21:00:02+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23415",
+      "published_at": "2026-12-02T13:13:38+03:00",
+      "status": "active",
+      "id": 187,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23416",
+      "published_at": "2026-12-02T13:19:50+03:00",
+      "status": "active",
+      "id": 188,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23417",
+      "published_at": "2026-12-02T13:20:23+03:00",
+      "status": "active",
+      "id": 189,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23418",
+      "published_at": "2026-12-02T13:30:27+03:00",
+      "status": "active",
+      "id": 190,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23421",
+      "published_at": "2026-12-02T13:32:41+03:00",
+      "status": "active",
+      "id": 191,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23422",
+      "published_at": "2026-12-02T13:34:56+03:00",
+      "status": "active",
+      "id": 192,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23423",
+      "published_at": "2026-12-02T13:37:19+03:00",
+      "status": "active",
+      "id": 193,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23424",
+      "published_at": "2026-12-02T13:40:11+03:00",
+      "status": "active",
+      "id": 194,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23425",
+      "published_at": "2026-12-02T13:45:52+03:00",
+      "status": "active",
+      "id": 195,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23426",
+      "published_at": "2026-12-02T15:19:24+03:00",
+      "status": "active",
+      "id": 196,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23427",
+      "published_at": "2026-12-02T15:19:46+03:00",
+      "status": "active",
+      "id": 197,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23428",
+      "published_at": "2026-12-02T15:20:27+03:00",
+      "status": "active",
+      "id": 198,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23429",
+      "published_at": "2026-12-02T15:22:54+03:00",
+      "status": "active",
+      "id": 199,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23430",
+      "published_at": "2026-12-02T15:24:46+03:00",
+      "status": "active",
+      "id": 200,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23431",
+      "published_at": "2026-12-02T15:26:29+03:00",
+      "status": "active",
+      "id": 201,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23432",
+      "published_at": "2026-12-02T17:13:14+03:00",
+      "status": "active",
+      "id": 202,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23433",
+      "published_at": "2026-12-02T17:13:41+03:00",
+      "status": "active",
+      "id": 203,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23436",
+      "published_at": "2026-12-02T17:14:35+03:00",
+      "status": "active",
+      "id": 204,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23437",
+      "published_at": "2026-12-02T18:43:16+03:00",
+      "status": "active",
+      "id": 205,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23438",
+      "published_at": "2026-12-02T18:47:23+03:00",
+      "status": "duplicate",
+      "id": 34,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23439",
+      "published_at": "2026-12-02T19:00:02+03:00",
+      "status": "active",
+      "id": 206,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23440",
+      "published_at": "2026-12-02T20:00:03+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23441",
+      "published_at": "2026-12-03T12:22:04+03:00",
+      "status": "active",
+      "id": 207,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23442",
+      "published_at": "2026-12-03T12:24:43+03:00",
+      "status": "active",
+      "id": 208,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23443",
+      "published_at": "2026-12-03T12:25:54+03:00",
+      "status": "active",
+      "id": 209,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23444",
+      "published_at": "2026-12-03T12:56:14+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23445",
+      "published_at": "2026-12-03T12:57:50+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23446",
+      "published_at": "2026-12-03T12:58:35+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23449",
+      "published_at": "2026-12-03T12:59:12+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23450",
+      "published_at": "2026-12-03T12:59:26+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23451",
+      "published_at": "2026-12-03T16:27:11+03:00",
+      "status": "active",
+      "id": 210,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23452",
+      "published_at": "2026-12-03T16:27:59+03:00",
+      "status": "active",
+      "id": 211,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23453",
+      "published_at": "2026-12-03T16:28:45+03:00",
+      "status": "active",
+      "id": 212,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23454",
+      "published_at": "2026-12-03T16:29:09+03:00",
+      "status": "active",
+      "id": 213,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23455",
+      "published_at": "2026-12-03T17:35:15+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23456",
+      "published_at": "2026-12-03T17:35:33+03:00",
+      "status": "expired",
+      "id": null,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23457",
+      "published_at": "2026-12-03T17:35:53+03:00",
+      "status": "active",
+      "id": 214,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23458",
+      "published_at": "2026-12-03T17:36:14+03:00",
+      "status": "active",
+      "id": 215,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23459",
+      "published_at": "2026-12-03T17:36:29+03:00",
+      "status": "active",
+      "id": 216,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23460",
+      "published_at": "2026-12-03T17:37:12+03:00",
+      "status": "active",
+      "id": 217,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23461",
+      "published_at": "2026-12-03T17:57:54+03:00",
+      "status": "active",
+      "id": 218,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23462",
+      "published_at": "2026-12-03T17:58:49+03:00",
+      "status": "active",
+      "id": 219,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23463",
+      "published_at": "2026-12-03T18:00:03+03:00",
+      "status": "active",
+      "id": 220,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23464",
+      "published_at": "2026-12-03T19:00:04+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23465",
+      "published_at": "2026-12-04T13:59:00+03:00",
+      "status": "active",
+      "id": 221,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23466",
+      "published_at": "2026-12-04T14:01:54+03:00",
+      "status": "active",
+      "id": 222,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23467",
+      "published_at": "2026-12-04T14:02:42+03:00",
+      "status": "active",
+      "id": 223,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23468",
+      "published_at": "2026-12-04T14:16:04+03:00",
+      "status": "active",
+      "id": 224,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23469",
+      "published_at": "2026-12-04T14:16:29+03:00",
+      "status": "active",
+      "id": 225,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23470",
+      "published_at": "2026-12-04T14:19:14+03:00",
+      "status": "active",
+      "id": 226,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23471",
+      "published_at": "2026-12-04T16:36:07+03:00",
+      "status": "active",
+      "id": 227,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23472",
+      "published_at": "2026-12-04T16:36:28+03:00",
+      "status": "active",
+      "id": 228,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23473",
+      "published_at": "2026-12-04T16:36:54+03:00",
+      "status": "active",
+      "id": 229,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23474",
+      "published_at": "2026-12-04T16:37:14+03:00",
+      "status": "active",
+      "id": 230,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23476",
+      "published_at": "2026-12-04T16:41:41+03:00",
+      "status": "active",
+      "id": 231,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23477",
+      "published_at": "2026-12-04T16:41:59+03:00",
+      "status": "active",
+      "id": 232,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23478",
+      "published_at": "2026-12-04T16:46:59+03:00",
+      "status": "active",
+      "id": 233,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23479",
+      "published_at": "2026-12-04T16:47:21+03:00",
+      "status": "active",
+      "id": 234,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23480",
+      "published_at": "2026-12-04T16:47:41+03:00",
+      "status": "active",
+      "id": 235,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23481",
+      "published_at": "2026-12-04T16:48:02+03:00",
+      "status": "active",
+      "id": 236,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23482",
+      "published_at": "2026-12-04T16:48:18+03:00",
+      "status": "active",
+      "id": 237,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23483",
+      "published_at": "2026-12-04T16:48:36+03:00",
+      "status": "active",
+      "id": 238,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23484",
+      "published_at": "2026-12-04T17:48:15+03:00",
+      "status": "active",
+      "id": 239,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23485",
+      "published_at": "2026-12-04T17:52:46+03:00",
+      "status": "active",
+      "id": 240,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23486",
+      "published_at": "2026-12-04T18:00:03+03:00",
+      "status": "active",
+      "id": 241,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23487",
+      "published_at": "2026-12-04T19:00:15+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23488",
+      "published_at": "2026-12-05T13:31:48+03:00",
+      "status": "active",
+      "id": 242,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23489",
+      "published_at": "2026-12-05T13:34:37+03:00",
+      "status": "active",
+      "id": 243,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23490",
+      "published_at": "2026-12-05T13:37:16+03:00",
+      "status": "active",
+      "id": 244,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23492",
+      "published_at": "2026-12-05T13:47:29+03:00",
+      "status": "active",
+      "id": 245,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23494",
+      "published_at": "2026-12-05T13:48:00+03:00",
+      "status": "active",
+      "id": 246,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23495",
+      "published_at": "2026-12-05T13:50:09+03:00",
+      "status": "active",
+      "id": 247,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23496",
+      "published_at": "2026-12-05T15:42:41+03:00",
+      "status": "active",
+      "id": 248,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23497",
+      "published_at": "2026-12-05T15:43:18+03:00",
+      "status": "active",
+      "id": 249,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23498",
+      "published_at": "2026-12-05T15:44:26+03:00",
+      "status": "active",
+      "id": 250,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23499",
+      "published_at": "2026-12-05T15:46:13+03:00",
+      "status": "active",
+      "id": 251,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23500",
+      "published_at": "2026-12-05T15:48:34+03:00",
+      "status": "active",
+      "id": 252,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23501",
+      "published_at": "2026-12-05T15:50:11+03:00",
+      "status": "active",
+      "id": 253,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23502",
+      "published_at": "2026-12-05T15:52:17+03:00",
+      "status": "active",
+      "id": 254,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23503",
+      "published_at": "2026-12-05T15:54:42+03:00",
+      "status": "active",
+      "id": 255,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23504",
+      "published_at": "2026-12-05T15:59:46+03:00",
+      "status": "active",
+      "id": 256,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23505",
+      "published_at": "2026-12-05T17:22:00+03:00",
+      "status": "active",
+      "id": 257,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23506",
+      "published_at": "2026-12-05T17:24:04+03:00",
+      "status": "active",
+      "id": 258,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23507",
+      "published_at": "2026-12-05T18:14:17+03:00",
+      "status": "active",
+      "id": 259,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23508",
+      "published_at": "2026-12-05T18:47:00+03:00",
+      "status": "active",
+      "id": 260,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23509",
+      "published_at": "2026-12-05T18:50:08+03:00",
+      "status": "active",
+      "id": 261,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23510",
+      "published_at": "2026-12-05T19:00:13+03:00",
+      "status": "active",
+      "id": 262,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23511",
+      "published_at": "2026-12-05T20:00:04+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23512",
+      "published_at": "2026-12-06T13:36:47+03:00",
+      "status": "active",
+      "id": 263,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23513",
+      "published_at": "2026-12-06T13:39:08+03:00",
+      "status": "active",
+      "id": 264,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23515",
+      "published_at": "2026-12-06T13:40:41+03:00",
+      "status": "active",
+      "id": 265,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23516",
+      "published_at": "2026-12-06T13:45:47+03:00",
+      "status": "active",
+      "id": 266,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23517",
+      "published_at": "2026-12-06T13:48:58+03:00",
+      "status": "active",
+      "id": 267,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23518",
+      "published_at": "2026-12-06T13:59:38+03:00",
+      "status": "duplicate",
+      "id": 194,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23519",
+      "published_at": "2026-12-06T15:58:10+03:00",
+      "status": "active",
+      "id": 268,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23520",
+      "published_at": "2026-12-06T16:12:55+03:00",
+      "status": "active",
+      "id": 269,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23521",
+      "published_at": "2026-12-06T16:37:28+03:00",
+      "status": "active",
+      "id": 270,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23522",
+      "published_at": "2026-12-06T16:41:54+03:00",
+      "status": "active",
+      "id": 271,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23523",
+      "published_at": "2026-12-06T16:42:19+03:00",
+      "status": "active",
+      "id": 272,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23524",
+      "published_at": "2026-12-06T16:42:34+03:00",
+      "status": "active",
+      "id": 273,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23525",
+      "published_at": "2026-12-06T16:42:51+03:00",
+      "status": "active",
+      "id": 274,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23526",
+      "published_at": "2026-12-06T16:56:21+03:00",
+      "status": "active",
+      "id": 275,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23527",
+      "published_at": "2026-12-06T16:57:06+03:00",
+      "status": "active",
+      "id": 276,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23528",
+      "published_at": "2026-12-06T17:32:07+03:00",
+      "status": "active",
+      "id": 277,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23529",
+      "published_at": "2026-12-06T17:32:44+03:00",
+      "status": "active",
+      "id": 278,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23530",
+      "published_at": "2026-12-06T17:35:58+03:00",
+      "status": "active",
+      "id": 279,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23531",
+      "published_at": "2026-12-06T17:52:14+03:00",
+      "status": "active",
+      "id": 280,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23532",
+      "published_at": "2026-12-06T17:52:57+03:00",
+      "status": "active",
+      "id": 281,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23533",
+      "published_at": "2026-12-06T18:00:14+03:00",
+      "status": "active",
+      "id": 282,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23535",
+      "published_at": "2026-12-06T19:44:10+03:00",
+      "status": "active",
+      "id": 283,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23536",
+      "published_at": "2026-12-06T20:11:45+03:00",
+      "status": "active",
+      "id": 284,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23537",
+      "published_at": "2026-12-06T20:27:47+03:00",
+      "status": "active",
+      "id": 285,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23538",
+      "published_at": "2026-12-06T22:00:02+03:00",
+      "status": "pin notice"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23539",
+      "published_at": "2026-12-07T13:12:52+03:00",
+      "status": "active",
+      "id": 286,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23540",
+      "published_at": "2026-12-07T13:22:30+03:00",
+      "status": "active",
+      "id": 287,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23541",
+      "published_at": "2026-12-07T13:24:06+03:00",
+      "status": "active",
+      "id": 288,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23542",
+      "published_at": "2026-12-07T13:30:16+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23543",
+      "published_at": "2026-12-07T13:31:04+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23544",
+      "published_at": "2026-12-07T13:31:36+03:00",
+      "status": "channel announcement"
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23545",
+      "published_at": "2026-12-07T13:37:13+03:00",
+      "status": "active",
+      "id": 289,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23546",
+      "published_at": "2026-12-07T13:39:06+03:00",
+      "status": "active",
+      "id": 290,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23547",
+      "published_at": "2026-12-07T13:41:10+03:00",
+      "status": "active",
+      "id": 291,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23548",
+      "published_at": "2026-12-07T13:51:29+03:00",
+      "status": "active",
+      "id": 292,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23549",
+      "published_at": "2026-12-07T13:53:10+03:00",
+      "status": "active",
+      "id": 293,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23551",
+      "published_at": "2026-12-07T14:21:46+03:00",
+      "status": "duplicate",
+      "id": 219,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23552",
+      "published_at": "2026-12-07T14:56:13+03:00",
+      "status": "active",
+      "id": 294,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23554",
+      "published_at": "2026-12-07T14:58:35+03:00",
+      "status": "active",
+      "id": 295,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23555",
+      "published_at": "2026-12-07T15:19:52+03:00",
+      "status": "active",
+      "id": 296,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23556",
+      "published_at": "2026-12-07T16:37:32+03:00",
+      "status": "active",
+      "id": 297,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23557",
+      "published_at": "2026-12-07T16:59:38+03:00",
+      "status": "active",
+      "id": 298,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23558",
+      "published_at": "2026-12-07T17:02:28+03:00",
+      "status": "active",
+      "id": 299,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23559",
+      "published_at": "2026-12-07T17:17:10+03:00",
+      "status": "active",
+      "id": 300,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23560",
+      "published_at": "2026-12-07T17:26:08+03:00",
+      "status": "active",
+      "id": 301,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23562",
+      "published_at": "2026-12-07T17:40:54+03:00",
+      "status": "active",
+      "id": 302,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23563",
+      "published_at": "2026-12-07T17:59:54+03:00",
+      "status": "duplicate",
+      "id": 209,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23564",
+      "published_at": "2026-12-07T18:00:10+03:00",
+      "status": "active",
+      "id": 303,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23566",
+      "published_at": "2026-12-07T18:00:45+03:00",
+      "status": "active",
+      "id": 304,
+      "flags": []
+    },
+    {
+      "url": "https://t.me/IJobsIQ/23567",
+      "published_at": "2026-12-07T19:00:03+03:00",
+      "status": "pin notice"
+    }
+  ]
+}
